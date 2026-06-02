@@ -1,0 +1,40 @@
+# Ocarina
+
+> Ocarina is a U.S. based web design studio that designs and builds custom, high-converting websites for businesses and organizations nationwide. The studio offers business websites, landing pages, enterprise builds, and redesigns, with fixed quotes up front and most sites launching in about two weeks.
+
+Ocarina ("ocarina.digital") is a fully remote web design studio serving clients across the United States. Every site is custom-designed and hand-built (no templates), engineered to convert visitors into customers, and ships with technical SEO, fast performance, and mobile-responsive design as standard. Pricing starts at $750 for landing pages, around $1,500 for business websites, and around $3,000+ for enterprise builds; every project receives a clear, fixed quote before work begins. Contact: free quote within one business day via the contact form at https://ocarina.digital/#contact.
+
+## Services
+
+- [Business Website Design](https://ocarina.digital/business-website-design.html): Custom, mobile-first business websites built to convert visitors into customers. Starts around $1,500; typically launches in about two weeks.
+- [Landing Page Design](https://ocarina.digital/landing-page-design.html): High-converting, single-goal landing pages for launches, ads, and campaigns. Starts at $750; ships in days.
+- [Enterprise Web Design](https://ocarina.digital/enterprise-web-design.html): Advanced, large-scale builds with custom features, web apps, e-commerce, and integrations. Starts around $3,000+.
+- [Website Redesign & Care](https://ocarina.digital/website-redesign.html): Rebuilds of outdated sites that preserve existing SEO, plus ongoing maintenance and care plans.
+
+## Industries
+
+- [Small Business Web Design](https://ocarina.digital/small-business-web-design.html): Affordable custom websites for small and local businesses.
+- [Retail & E-Commerce Web Design](https://ocarina.digital/retail-ecommerce-web-design.html): Online stores and retail websites with smooth checkout.
+- [Restaurant Web Design](https://ocarina.digital/restaurant-web-design.html): Mobile-first restaurant sites with menus, reservations, and online ordering.
+- [Salon & Spa Web Design](https://ocarina.digital/salon-spa-web-design.html): Beauty business websites with easy online booking.
+- [Fitness & Gym Web Design](https://ocarina.digital/fitness-web-design.html): Gym and studio sites with schedules, memberships, and signup.
+- [Healthcare Web Design](https://ocarina.digital/healthcare-web-design.html): Accessible, trustworthy websites for clinics, practices, and providers with appointment booking.
+- [Contractor & Trades Web Design](https://ocarina.digital/contractor-web-design.html): Lead-generating sites for construction, home services, and trades.
+- [Automotive Web Design](https://ocarina.digital/automotive-web-design.html): Sites for auto repair shops, dealers, and detailers with service booking.
+- [Real Estate Web Design](https://ocarina.digital/real-estate-web-design.html): Photo-forward sites for agents and brokerages with listings and lead capture.
+- [Law Firm Web Design](https://ocarina.digital/law-firm-web-design.html): Credible attorney and law firm websites that turn searches into consultations.
+- [Education & Tutoring Web Design](https://ocarina.digital/education-web-design.html): Websites for schools, tutors, and course creators with easy enrollment.
+- [Nonprofit Web Design](https://ocarina.digital/nonprofit-web-design.html): Mission-driven sites for nonprofits and organizations with easy donations and volunteer signup.
+- [Startup & SaaS Web Design](https://ocarina.digital/startup-saas-web-design.html): Fast, modern product websites and landing pages that drive signups.
+
+## Company & Info
+
+- [Home](https://ocarina.digital/): Ocarina web design studio overview, portfolio, pricing, and contact.
+- [Pricing](https://ocarina.digital/#pricing): Landing pages from $750, business websites from $1,500, enterprise from $3,000; fixed quotes up front.
+- [FAQ](https://ocarina.digital/#faq): Common questions on cost, timelines, SEO, maintenance, and nationwide service.
+- [Portfolio](https://ocarina.digital/#work): Selected client work, including David Naumann Law.
+- [Get a Quote / Contact](https://ocarina.digital/#contact): Request a free, no-pressure quote within one business day.
+
+## Optional
+
+- [XML Sitemap](https://ocarina.digital/sitemap.xml): Full list of indexable pages.
