@@ -23,7 +23,9 @@
 <meta name="twitter:description" content="Fast online stores and retail websites with smooth checkout. U.S. based studio. Get a free quote." />
 <meta name="twitter:image" content="https://ocarina.digital/og-image.png" />
 
-<link rel="icon" id="favicon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237afcff'/%3E%3Cstop offset='.5' stop-color='%23a78bfa'/%3E%3Cstop offset='1' stop-color='%23ff7ad9'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3C/svg%3E" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" media="print" onload="this.media='all'" />
@@ -77,30 +79,11 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What is the difference between a retail website and an online store?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "A retail website showcases your shop, brand, and products and may drive in-store visits, while an online store adds full e-commerce so customers can buy directly. We build either, or both together."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How much does a retail or e-commerce website cost?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Simple retail sites start around $1,500, while full online stores with catalogs and payments typically start around $3,000. You get a fixed quote up front."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Which e-commerce platform is best?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "It depends on your catalog and goals. Shopify is a reliable default for its checkout and ecosystem; a custom build makes sense for bespoke needs. We recommend the right fit during discovery."
-      }
-    }
+    { "@type": "Question", "name": "Shopify or custom?", "acceptedAnswer": { "@type": "Answer", "text": "Shopify fits the large majority of stores and we get you the most out of it. If your catalog, integrations, or content needs outgrow it, we build custom or headless — and we tell you honestly which you actually need." } },
+    { "@type": "Question", "name": "Can you migrate my existing store?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We migrate products, customers, and order history, set up redirects so you keep your SEO, and QA the whole catalog before launch." } },
+    { "@type": "Question", "name": "How do you improve conversion rate?", "acceptedAnswer": { "@type": "Answer", "text": "Speed, trust, and friction. Faster pages, clearer product info and reviews, express checkout, and honest shipping — then we measure and refine against real analytics." } },
+    { "@type": "Question", "name": "Do you handle SEO for products?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — product and collection SEO, structured data for rich results, and a clean site architecture so search engines can crawl and rank your catalog." } },
+    { "@type": "Question", "name": "How much does an online store cost?", "acceptedAnswer": { "@type": "Answer", "text": "Most stores start around $3,000 and scale with catalog size, custom features, and integrations. You get a fixed quote up front." } }
   ]
 }
 </script>
@@ -117,6 +100,7 @@
   <nav id="nav">
     <a href="index.html" class="logo" data-cursor><span class="gem"></span>ocarina</a>
     <div class="nav-links" id="navLinks">
+      <a href="index.html" data-cursor>Home</a>
       <div class="nav-item has-menu">
         <a href="index.html#services" data-cursor>Services</a>
         <div class="nav-menu">
@@ -150,7 +134,7 @@
     </div>
     <span class="nav-div" aria-hidden="true"></span>
     <div class="nav-right">
-      <a href="index.html#contact" class="nav-cta" data-cursor>Get a quote</a>
+      <a href="quote.html" class="nav-cta" data-cursor>Get a quote</a>
       <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </nav>
@@ -162,7 +146,7 @@
       <h1 class="reveal">Retail websites and online stores that sell.</h1>
       <p class="lede reveal">Whether you sell in a shop, online, or both, your website is your busiest storefront. Ocarina builds fast, beautiful retail and e-commerce websites with clean product pages and a checkout that feels effortless, so browsers become buyers, day and night.</p>
       <div class="hero-actions reveal">
-        <a href="index.html#contact" class="btn btn-primary" data-cursor>Get my free quote →</a>
+        <a href="quote.html" class="btn btn-primary" data-cursor>Get my free quote →</a>
         <a href="index.html#work" class="btn btn-ghost" data-cursor>See our work</a>
       </div>
     </div>
@@ -170,16 +154,27 @@
 
   <section>
     <div class="wrap prose">
-      <h2 class="reveal">Built to turn browsers into buyers</h2>
-      <p class="reveal">Retail lives on trust and speed. We design product-forward pages that load instantly and make buying, in store or online, the easy and obvious next step.</p>
-      <div class="feature-grid reveal">
-        <div class="feature"><h3>Frictionless checkout</h3><p>Fewer steps and clear trust signals so more carts become orders.</p></div>
-        <div class="feature"><h3>Product-forward design</h3><p>Layouts that make your products look their best and easy to browse.</p></div>
-        <div class="feature"><h3>Right platform</h3><p>Shopify or custom, chosen around your catalog and how you sell.</p></div>
-        <div class="feature"><h3>In-store &amp; online</h3><p>A site that supports pickup, delivery, and everything between.</p></div>
-      </div>
-      <h2 class="reveal">From boutique to full catalog</h2>
-      <p class="reveal">We tailor each build to how you sell, from a focused boutique to a large catalog. For advanced stores with custom features and integrations, see our <a href="enterprise-web-design.html">enterprise web design</a>; smaller shops often start with our <a href="small-business-web-design.html">small business web design</a>.</p>
+      <h2 class="reveal">Every extra second costs you a sale</h2>
+      <p class="lead reveal">Online shoppers are ruthless: a slow product page, a clunky checkout, or a surprise shipping cost and they are gone &mdash; usually to a competitor with a smoother flow. Selling online is won in the details, and most stores leak revenue at the exact moments that matter: search, product, cart, and checkout.</p>
+      <ul class="reveal"><li>Pages that load slowly, especially image-heavy collections on mobile</li><li>Checkout that asks for too much, too soon, with surprise shipping at the end</li><li>Weak product pages &mdash; thin descriptions, small photos, no reviews or trust signals</li><li>No search or filtering, so shoppers cannot find what they came to buy</li></ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="head reveal"><h2>A store built to convert</h2><p>From the first tap to the thank-you page, designed around the buyer&rsquo;s decision.</p></div>
+      <div class="feature-grid reveal"><div class="feature"><h3>The right platform</h3><p>Shopify for most, custom or headless when you have outgrown it &mdash; chosen for your catalog, not our convenience.</p></div><div class="feature"><h3>Product pages that sell</h3><p>Fast galleries, clear pricing, trust signals, and reviews positioned where they tip the decision.</p></div><div class="feature"><h3>Frictionless checkout</h3><p>Express pay (Apple Pay, Shop Pay, PayPal), honest shipping, and as few steps as the sale allows.</p></div><div class="feature"><h3>Search &amp; filtering</h3><p>Find-as-you-type search and smart collection filters so shoppers reach the right product fast.</p></div><div class="feature"><h3>Built for speed</h3><p>Optimized images, lean code, and Core Web Vitals tuned &mdash; because speed is conversion.</p></div><div class="feature"><h3>Bricks and clicks</h3><p>Local SEO, store hours, and in-store pickup so your website drives foot traffic too.</p></div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap prose">
+      <h2 class="reveal">From catalog to checkout</h2>
+      <p class="reveal">Whether you are launching your first store or replacing a slow one, we build around the metrics that move revenue &mdash; conversion rate, average order value, and repeat purchases. A typical build includes:</p>
+      <ul class="reveal"><li>Theme or custom storefront set up for your catalog, with clean product and collection templates</li><li>Payments, taxes, and shipping configured correctly from day one</li><li>Product schema and SEO so your items show in Google Shopping and search</li><li>Email capture and post-purchase flows wired to Klaviyo or your ESP</li><li>Analytics and conversion tracking so you can see and fix where shoppers drop</li></ul>
+      <p class="reveal" style="margin-top:34px"><strong>Platforms we build on &amp; integrate</strong></p>
+      <div class="toolset reveal"><span>Shopify</span><span>Stripe</span><span>Shop Pay</span><span>Apple Pay</span><span>Klaviyo</span><span>Google Merchant Center</span></div>
+      
     </div>
   </section>
 
@@ -187,25 +182,17 @@
     <div class="wrap">
       <div class="kick reveal">FAQ</div>
       <div class="head reveal"><h2>Retail <span class="opal-text">questions.</span></h2></div>
-      <div class="faq reveal">
-        <details><summary>What is the difference between a retail website and an online store?</summary><div class="a">A retail website showcases your shop, brand, and products and may drive in-store visits, while an online store adds full e-commerce so customers can buy directly. We build either, or both together.</div></details>
-        <details><summary>How much does a retail or e-commerce website cost?</summary><div class="a">Simple retail sites start around $1,500, while full online stores with catalogs and payments typically start around $3,000. You get a fixed quote up front.</div></details>
-        <details><summary>Which e-commerce platform is best?</summary><div class="a">It depends on your catalog and goals. Shopify is a reliable default for its checkout and ecosystem; a custom build makes sense for bespoke needs. We recommend the right fit during discovery.</div></details>
-      </div>
+      <div class="faq reveal"><details><summary>Shopify or custom?</summary><div class="a">Shopify fits the large majority of stores and we get you the most out of it. If your catalog, integrations, or content needs outgrow it, we build custom or headless &mdash; and we tell you honestly which you actually need.</div></details><details><summary>Can you migrate my existing store?</summary><div class="a">Yes. We migrate products, customers, and order history, set up redirects so you keep your SEO, and QA the whole catalog before launch.</div></details><details><summary>How do you improve conversion rate?</summary><div class="a">Speed, trust, and friction. Faster pages, clearer product info and reviews, express checkout, and honest shipping &mdash; then we measure and refine against real analytics.</div></details><details><summary>Do you handle SEO for products?</summary><div class="a">Yes &mdash; product and collection SEO, structured data for rich results, and a clean site architecture so search engines can crawl and rank your catalog.</div></details><details><summary>How much does an online store cost?</summary><div class="a">Most stores start around $3,000 and scale with catalog size, custom features, and integrations. You get a fixed quote up front.</div></details></div>
     </div>
   </section>
 
   <section>
     <div class="wrap">
       <div class="cta-band reveal">
-        <h2>Let's grow your retail sales.</h2>
-        <p>Tell us about your shop or brand and we'll send a free, no-pressure quote within one business day.</p>
-        <a href="index.html#contact" class="btn btn-primary" data-cursor>Get my free quote →</a>
-        <div class="related" style="justify-content:center">
-          <a href="enterprise-web-design.html" data-cursor>Enterprise</a>
-          <a href="small-business-web-design.html" data-cursor>Small business</a>
-          <a href="business-website-design.html" data-cursor>Business websites</a>
-        </div>
+        <h2>Let&rsquo;s build a store that sells.</h2>
+        <p>Tell us about your products and we&rsquo;ll send a free, no-pressure quote within one business day.</p>
+        <a href="quote.html" class="btn btn-primary" data-cursor>Get my free quote &rarr;</a>
+        <div class="related" style="justify-content:center"><a href="small-business-web-design.html" data-cursor>Small business</a><a href="enterprise-web-design.html" data-cursor>Enterprise</a><a href="restaurant-web-design.html" data-cursor>Restaurants</a></div>
       </div>
     </div>
   </section>
@@ -248,14 +235,14 @@
           <a href="index.html#work" data-cursor>Portfolio</a>
           <a href="index.html#pricing" data-cursor>Pricing</a>
           <a href="index.html#faq" data-cursor>FAQ</a>
-          <a href="index.html#contact" data-cursor>Get a quote</a>
+          <a href="quote.html" data-cursor>Get a quote</a>
         </nav>
       </div>
     </div>
     <div class="foot-word" aria-hidden="true">ocarina</div>
     <div class="foot-bottom">
-      <span>© 2026 Ocarina · ocarina.digital</span>
-      <span>Web design studio</span>
+      <span>© 2026 ocarina · ocarina.digital</span>
+      <span>a web design studio</span>
     </div>
   </footer>
 

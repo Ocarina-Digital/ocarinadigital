@@ -15,13 +15,43 @@
   }
   addEventListener('scroll',onScroll,{passive:true});onScroll();
 
-  // mobile menu toggle
+  // mobile menu: hamburger toggle + accordion submenus + dimmed backdrop + scroll lock
   const navToggle=document.getElementById('navToggle'),navLinks=document.getElementById('navLinks');
   if(navToggle&&navLinks){
-    const setOpen=o=>{nav.classList.toggle('open',o);navToggle.setAttribute('aria-expanded',o);};
+    const isMobile=()=>matchMedia('(max-width:760px)').matches;
+    let backdrop=null;
+    const collapseAll=()=>nav.querySelectorAll('.nav-item.open').forEach(i=>i.classList.remove('open'));
+    const setOpen=o=>{
+      nav.classList.toggle('open',o);
+      navToggle.setAttribute('aria-expanded',o);
+      document.body.classList.toggle('nav-lock',o);
+      if(o){
+        if(!backdrop){backdrop=document.createElement('div');backdrop.className='nav-backdrop';backdrop.addEventListener('click',()=>setOpen(false));document.body.appendChild(backdrop);}
+        requestAnimationFrame(()=>backdrop.classList.add('show'));
+      }else{
+        if(backdrop) backdrop.classList.remove('show');
+        collapseAll();
+      }
+    };
     navToggle.addEventListener('click',e=>{e.stopPropagation();setOpen(!nav.classList.contains('open'));});
-    navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setOpen(false)));
-    document.addEventListener('click',e=>{if(!nav.contains(e.target))setOpen(false);});
+    // Services / Industries become tap-to-expand accordions on mobile (desktop keeps hover dropdowns + section links)
+    nav.querySelectorAll('.nav-item.has-menu > a').forEach(a=>{
+      a.addEventListener('click',e=>{
+        if(!isMobile()) return;
+        e.preventDefault();
+        const item=a.parentElement, open=item.classList.contains('open');
+        nav.querySelectorAll('.nav-item.open').forEach(i=>{if(i!==item)i.classList.remove('open');});
+        item.classList.toggle('open',!open);
+      });
+    });
+    // tapping a real destination link closes the menu (skip the accordion parent labels)
+    navLinks.querySelectorAll('a').forEach(a=>{
+      const p=a.parentElement;
+      if(p.classList.contains('has-menu') && p.firstElementChild===a) return;
+      a.addEventListener('click',()=>setOpen(false));
+    });
+    document.addEventListener('click',e=>{if(!nav.contains(e.target) && !(backdrop&&backdrop.contains(e.target))) setOpen(false);});
+    addEventListener('resize',()=>{ if(!isMobile() && nav.classList.contains('open')) setOpen(false); });
   }
 
   // scroll-spy: highlight the nav link for the section in view
@@ -52,6 +82,29 @@
   } else {
     cur.style.display='none';
     document.documentElement.style.cursor='auto';
+  }
+
+  // ===== magnetic buttons — signature micro-interaction (desktop, motion-safe) =====
+  if(fine && !reduce){
+    const CAP=12, PULL=0.32;                       // max px travel + pull strength
+    document.querySelectorAll('.btn, .nav-cta').forEach(el=>{
+      let hov=false, down=false, x=0, y=0;
+      const lift=()=> el.classList.contains('nav-cta') ? -1 : (el.classList.contains('btn-ghost')||el.classList.contains('btn-primary') ? -2 : 0);
+      const render=()=>{ el.style.transform = 'translate('+x.toFixed(2)+'px,'+(y+(hov?lift():0)).toFixed(2)+'px) scale('+(down?0.96:1)+')'; };
+      el.addEventListener('pointerenter',e=>{ if(e.pointerType==='touch') return; hov=true; });
+      el.addEventListener('pointermove',e=>{
+        if(e.pointerType==='touch' || !hov) return;
+        const r=el.getBoundingClientRect();
+        let dx=(e.clientX-(r.left+r.width/2))*PULL, dy=(e.clientY-(r.top+r.height/2))*PULL;
+        x=Math.max(-CAP,Math.min(CAP,dx)); y=Math.max(-CAP,Math.min(CAP,dy));
+        render();
+      });
+      el.addEventListener('pointerdown',e=>{ if(e.pointerType==='touch') return; down=true; render(); });
+      const up=()=>{ down=false; if(hov) render(); };
+      el.addEventListener('pointerup',up);
+      el.addEventListener('pointercancel',up);
+      el.addEventListener('pointerleave',()=>{ hov=false; down=false; x=0; y=0; el.style.transform=''; }); // springs back via CSS transition
+    });
   }
 
   // card spotlight follow (glow tracks the cursor - no transform, so it never shakes)
@@ -140,103 +193,7 @@
     });
   });
 
-  // ===== UI sound — techy terminal bleep on click + premium typewriter while typing the quote form =====
-  // Fires on pointer-down so clicks always play before navigation; kept short so a navigating click
-  // never cuts it off; one-time silent-buffer unlock keeps it consistent on the first and every click.
-  (function(){
-    const AC = window.AudioContext || window.webkitAudioContext;
-    if(!AC) return;
-    let actx, unlocked = false;
-    try{ actx = new AC({latencyHint:'interactive'}); }catch(e){}   // create early so the audio device is warm before the first click
-    function ensure(){
-      try{ if(!actx) actx = new AC({latencyHint:'interactive'}); }catch(e){ return null; }
-      if(actx.state === 'suspended'){ try{ actx.resume(); }catch(e){} }
-      if(!unlocked){
-        try{
-          const b = actx.createBuffer(1, 1, actx.sampleRate);
-          const s = actx.createBufferSource(); s.buffer = b; s.connect(actx.destination); s.start(0);
-          unlocked = true;
-        }catch(e){}
-      }
-      return actx;
-    }
-
-    // --- click bleep ---
-    function bleep(){
-      const a = ensure(); if(!a) return;
-      const t = a.currentTime;
-      const bp = a.createBiquadFilter(); bp.type = 'bandpass'; bp.frequency.value = 1500; bp.Q.value = 0.9;
-      const master = a.createGain(); master.gain.value = 0.85;
-      bp.connect(master); master.connect(a.destination);
-      const tone = (freq, peak, start, dur) => {
-        const o = a.createOscillator(), g = a.createGain();
-        o.type = 'square'; o.frequency.setValueAtTime(freq, t + start);
-        g.gain.setValueAtTime(0.0001, t + start);
-        g.gain.exponentialRampToValueAtTime(peak, t + start + 0.003);
-        g.gain.exponentialRampToValueAtTime(0.0001, t + start + dur);
-        o.connect(g).connect(bp);
-        o.start(t + start); o.stop(t + start + dur + 0.02);
-      };
-      tone(2100, 0.05, 0, 0.016);
-      tone(1040, 0.17, 0, 0.055);
-    }
-    const sel = 'a,button,summary,[role="button"],input[type="submit"],label,.btn,.card,.ind,.tile,.nav-toggle,.plan,details';
-    ['pointerdown','keydown','touchstart'].forEach(ev =>
-      addEventListener(ev, ensure, {once:true, capture:true, passive:true}));
-    addEventListener('pointerdown', e => { if(e.target.closest(sel)) bleep(); }, true);
-
-    // --- premium typewriter on the contact form ---
-    let noiseBuf = null;
-    function noise(a){
-      if(noiseBuf) return noiseBuf;
-      const n = Math.ceil(a.sampleRate * 0.04);
-      noiseBuf = a.createBuffer(1, n, a.sampleRate);
-      const ch = noiseBuf.getChannelData(0);
-      for(let i = 0; i < n; i++){ ch[i] = (Math.random()*2 - 1) * Math.pow(1 - i/n, 2.2); }
-      return noiseBuf;
-    }
-    function strike(kind){
-      const a = ensure(); if(!a) return;
-      const t = a.currentTime;
-      const r = 0.92 + Math.random()*0.16;
-      const src = a.createBufferSource(); src.buffer = noise(a);
-      const bp = a.createBiquadFilter(); bp.type = 'bandpass';
-      bp.frequency.value = (kind === 'space' ? 1500 : kind === 'back' ? 2600 : 2100) * r; bp.Q.value = 0.8;
-      const ng = a.createGain(); ng.gain.value = (kind === 'back' ? 0.28 : 0.42);
-      src.connect(bp); bp.connect(ng); ng.connect(a.destination); src.start(t);
-      const o = a.createOscillator(), g = a.createGain();
-      o.type = 'triangle';
-      const f0 = (kind === 'space' ? 150 : 188) * r;
-      o.frequency.setValueAtTime(f0, t);
-      o.frequency.exponentialRampToValueAtTime(f0*0.5, t + 0.05);
-      g.gain.setValueAtTime(0.0001, t);
-      g.gain.exponentialRampToValueAtTime(kind === 'space' ? 0.14 : 0.11, t + 0.004);
-      g.gain.exponentialRampToValueAtTime(0.0001, t + 0.07);
-      o.connect(g); g.connect(a.destination); o.start(t); o.stop(t + 0.09);
-    }
-    function bell(){
-      const a = ensure(); if(!a) return;
-      const t = a.currentTime;
-      const ring = (freq, peak) => {
-        const o = a.createOscillator(), g = a.createGain();
-        o.type = 'sine'; o.frequency.value = freq;
-        g.gain.setValueAtTime(0.0001, t);
-        g.gain.exponentialRampToValueAtTime(peak, t + 0.004);
-        g.gain.exponentialRampToValueAtTime(0.0001, t + 0.42);
-        o.connect(g); g.connect(a.destination); o.start(t); o.stop(t + 0.46);
-      };
-      ring(1760, 0.12); ring(2640, 0.05);
-    }
-    addEventListener('keydown', e => {
-      const el = e.target;
-      if(!el || !el.matches || !el.matches('.form input, .form textarea')) return;
-      const k = e.key;
-      if(k === 'Enter'){ bell(); }
-      else if(k === 'Backspace' || k === 'Delete'){ strike('back'); }
-      else if(k === ' ' || k === 'Spacebar'){ strike('space'); }
-      else if(k && k.length === 1){ strike('key'); }
-    }, true);
-  })();
+  // (UI click/typing sounds removed)
 
   async function handleSubmit(e){
     e.preventDefault();
@@ -251,3 +208,30 @@
     setTimeout(()=>{btn.disabled=false; btn.textContent=label;},3200);
     return false;
   }
+
+
+  // ===== reliable fragment landing =====
+  // When a page loads with a #hash (e.g. a "Get my free quote" button on another
+  // page links to index.html#contact), browsers can fail to scroll to it because
+  // smooth-scroll, the cross-page view transition, and the async font swap all
+  // fight each other. We land on the target explicitly: once after layout settles,
+  // and again once fonts finish (which can shift positions) — both instant, so it's
+  // a clean arrival with no extra motion.
+  function landOnHash(){
+    if(!location.hash || location.hash.length < 2) return;
+    let el; try{ el=document.getElementById(decodeURIComponent(location.hash.slice(1))); }catch(e){ return; }
+    if(!el) return;
+    const land=()=>{
+      const root=document.documentElement, prev=root.style.scrollBehavior;
+      root.style.scrollBehavior='auto';
+      // reveal the destination instantly so you arrive on a fully-visible form,
+      // not on content still waiting for the scroll-reveal observer
+      el.classList.remove('pre');
+      el.querySelectorAll && el.querySelectorAll('.pre').forEach(n=>n.classList.remove('pre'));
+      el.scrollIntoView();
+      root.style.scrollBehavior=prev;
+    };
+    requestAnimationFrame(()=>requestAnimationFrame(land));
+    if(document.fonts && document.fonts.ready) document.fonts.ready.then(land).catch(()=>{});
+  }
+  addEventListener('pageshow', landOnHash);  // fresh load / cross-page arrival (in-page clicks keep native smooth scroll)

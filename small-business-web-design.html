@@ -23,7 +23,9 @@
 <meta name="twitter:description" content="Fast, custom, affordable websites for small and local businesses. U.S. based studio." />
 <meta name="twitter:image" content="https://ocarina.digital/og-image.png" />
 
-<link rel="icon" id="favicon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237afcff'/%3E%3Cstop offset='.5' stop-color='%23a78bfa'/%3E%3Cstop offset='1' stop-color='%23ff7ad9'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3C/svg%3E" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" media="print" onload="this.media='all'" />
@@ -55,9 +57,11 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "How much does a small business website cost?", "acceptedAnswer": { "@type": "Answer", "text": "Most small business websites start around $1,500, and a focused one-page site can start at $750. Ocarina gives every project a fixed quote up front, with no hourly billing." } },
-    { "@type": "Question", "name": "Do small businesses really need a custom website?", "acceptedAnswer": { "@type": "Answer", "text": "A custom site builds far more trust than a generic template and is faster, easier to find on Google, and built around how you actually win customers. For most small businesses it pays for itself in new leads." } },
-    { "@type": "Question", "name": "How long does a small business website take?", "acceptedAnswer": { "@type": "Answer", "text": "Most small business sites launch in about two weeks. Simple one-page sites can go live in days. We confirm a clear timeline before we begin." } }
+    { "@type": "Question", "name": "How many pages do I need?", "acceptedAnswer": { "@type": "Answer", "text": "Most small businesses do best with four to six focused pages. More is not better — clarity and speed are. We recommend exactly what your business needs and nothing it does not." } },
+    { "@type": "Question", "name": "Will this help me show up on Google?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every build includes technical SEO, local schema, and Google Business Profile optimization so you are set up to rank for the services and areas you care about." } },
+    { "@type": "Question", "name": "Do I own the website?", "acceptedAnswer": { "@type": "Answer", "text": "Completely. You own the site, the domain, and the content. No proprietary builder lock-in and no holding your site hostage." } },
+    { "@type": "Question", "name": "Can you update my existing site instead of starting over?", "acceptedAnswer": { "@type": "Answer", "text": "Often, yes. If the bones are good we can refresh it; if it is fighting you, a rebuild is usually cheaper in the long run. Our redesign service covers both." } },
+    { "@type": "Question", "name": "How much does it cost?", "acceptedAnswer": { "@type": "Answer", "text": "Most small-business sites start around $1,500 with a fixed quote up front, scaled to the pages and features you need." } }
   ]
 }
 </script>
@@ -74,6 +78,7 @@
   <nav id="nav">
     <a href="index.html" class="logo" data-cursor><span class="gem"></span>ocarina</a>
     <div class="nav-links" id="navLinks">
+      <a href="index.html" data-cursor>Home</a>
       <div class="nav-item has-menu">
         <a href="index.html#services" data-cursor>Services</a>
         <div class="nav-menu">
@@ -107,7 +112,7 @@
     </div>
     <span class="nav-div" aria-hidden="true"></span>
     <div class="nav-right">
-      <a href="index.html#contact" class="nav-cta" data-cursor>Get a quote</a>
+      <a href="quote.html" class="nav-cta" data-cursor>Get a quote</a>
       <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </nav>
@@ -119,7 +124,7 @@
       <h1 class="reveal">Web design for small businesses that punches above its weight.</h1>
       <p class="lede reveal">Your website is often the first impression a customer gets, and for a small business that first impression decides whether they call you or your competitor. Ocarina builds fast, custom, affordable websites for small and local businesses across the U.S., designed to build instant trust and turn visitors into customers, without the bloated agency price tag.</p>
       <div class="hero-actions reveal">
-        <a href="index.html#contact" class="btn btn-primary" data-cursor>Get my free quote →</a>
+        <a href="quote.html" class="btn btn-primary" data-cursor>Get my free quote →</a>
         <a href="index.html#work" class="btn btn-ghost" data-cursor>See our work</a>
       </div>
     </div>
@@ -127,47 +132,45 @@
 
   <section>
     <div class="wrap prose">
-      <h2 class="reveal">Why small businesses choose Ocarina</h2>
-      <p class="reveal">Big enough to deliver agency-quality work, small enough to actually care. We skip the templates and the runaround, and build you a site that looks like you've made it, even if you're just getting started.</p>
-      <div class="feature-grid reveal">
-        <div class="feature"><h3>Looks established</h3><p>Custom design that makes a small team look credible and professional.</p></div>
-        <div class="feature"><h3>Found locally</h3><p>SEO fundamentals so customers searching for what you do can find you.</p></div>
-        <div class="feature"><h3>Affordable &amp; fixed</h3><p>Clear pricing from $750, with a fixed quote and no hourly surprises.</p></div>
-        <div class="feature"><h3>Easy to run</h3><p>An optional CMS so you can update hours, photos, and offers yourself.</p></div>
-      </div>
+      <h2 class="reveal">Your website is the employee that never clocks out</h2>
+      <p class="lead reveal">For a small business, your site has a job around the clock: answering &ldquo;what do you do, can I trust you, and how do I reach you&rdquo; before a single person picks up the phone. Most small-business sites fumble that job &mdash; not because they are ugly, but because they make the visitor work to find the one thing they came for.</p>
+      <ul class="reveal"><li>No clear, one-line answer to &ldquo;what you do and who you do it for&rdquo; above the fold</li><li>The phone number and &ldquo;get in touch&rdquo; hidden instead of everywhere</li><li>Invisible on Google Maps because the site and Google Business Profile are not aligned</li><li>Stock-photo soup that looks like every other site in town</li></ul>
+    </div>
+  </section>
 
-      <h2 class="reveal">Built around how you win customers</h2>
-      <p class="reveal">Every small business is different, so we start by understanding how you actually get work, whether that's calls, bookings, quote requests, or walk-ins, and design the site to drive that one action. Most small business sites use our <a href="business-website-design.html">business website design</a>, and a single-offer promotion may only need a <a href="landing-page-design.html">landing page</a>.</p>
+  <section>
+    <div class="wrap">
+      <div class="head reveal"><h2>What earns a small business trust and calls</h2><p>The fundamentals, done properly &mdash; because for local buyers, fundamentals are everything.</p></div>
+      <div class="feature-grid reveal"><div class="feature"><h3>Instant clarity</h3><p>A headline a stranger understands in three seconds: what you do, where, and for whom.</p></div><div class="feature"><h3>Local SEO foundations</h3><p>Optimized Google Business Profile, local schema, and location pages so you show up in the map pack and &ldquo;near me&rdquo; searches.</p></div><div class="feature"><h3>Reviews up front</h3><p>Google and Facebook reviews pulled onto the page where they actually influence the decision.</p></div><div class="feature"><h3>Click-to-call everywhere</h3><p>A tap-to-call button that follows the visitor down the page on mobile &mdash; most local leads are phone calls.</p></div><div class="feature"><h3>A form that converts</h3><p>Short, friendly, and spam-protected, sending straight to your inbox.</p></div><div class="feature"><h3>Fast and yours</h3><p>A quick, secure site you own &mdash; no bloated builder, no monthly hostage fees.</p></div></div>
+    </div>
+  </section>
 
-      <h2 class="reveal">Industries we serve</h2>
-      <p class="reveal">We build for shops, salons, cafés, trades, clinics, studios, and owner-run teams of every kind. A few specialties: <a href="restaurant-web-design.html">restaurants</a>, <a href="law-firm-web-design.html">law firms</a>, <a href="healthcare-web-design.html">healthcare</a>, <a href="real-estate-web-design.html">real estate</a>, and <a href="fitness-web-design.html">fitness studios</a>.</p>
+  <section>
+    <div class="wrap prose">
+      <h2 class="reveal">A right-sized site, built to be found</h2>
+      <p class="reveal">Most small businesses are best served by a focused four-to-six-page site that loads fast and ranks locally. A typical build includes:</p>
+      <ul class="reveal"><li>Home, Services, About, and Contact &mdash; each written to answer a real customer question</li><li>Google Business Profile optimization and consistent name, address, and phone across the web</li><li>On-page SEO for the services and towns you actually want to win</li><li>A contact form, click-to-call, and a map that make getting in touch effortless</li><li>Analytics so you can see what is bringing in calls</li></ul>
+      <p class="reveal" style="margin-top:34px"><strong>Platforms we build on &amp; integrate</strong></p>
+      <div class="toolset reveal"><span>Google Business Profile</span><span>Google Analytics</span><span>Search Console</span><span>reCAPTCHA</span><span>Calendly</span></div>
+      
     </div>
   </section>
 
   <section id="faq">
     <div class="wrap">
       <div class="kick reveal">FAQ</div>
-      <div class="head reveal"><h2>Small business <span class="opal-text">questions.</span></h2></div>
-      <div class="faq reveal">
-        <details><summary>How much does a small business website cost?</summary><div class="a">Most small business websites start around $1,500, and a focused one-page site can start at $750. Every project gets a fixed quote up front, with no hourly billing.</div></details>
-        <details><summary>Do small businesses really need a custom website?</summary><div class="a">A custom site builds far more trust than a generic template and is faster, easier to find on Google, and built around how you actually win customers. For most small businesses it pays for itself in new leads.</div></details>
-        <details><summary>How long does a small business website take?</summary><div class="a">Most small business sites launch in about two weeks. Simple one-page sites can go live in days. We confirm a clear timeline before we begin.</div></details>
-      </div>
+      <div class="head reveal"><h2>Small Business <span class="opal-text">questions.</span></h2></div>
+      <div class="faq reveal"><details><summary>How many pages do I need?</summary><div class="a">Most small businesses do best with four to six focused pages. More is not better &mdash; clarity and speed are. We recommend exactly what your business needs and nothing it does not.</div></details><details><summary>Will this help me show up on Google?</summary><div class="a">Yes. Every build includes technical SEO, local schema, and Google Business Profile optimization so you are set up to rank for the services and areas you care about.</div></details><details><summary>Do I own the website?</summary><div class="a">Completely. You own the site, the domain, and the content. No proprietary builder lock-in and no holding your site hostage.</div></details><details><summary>Can you update my existing site instead of starting over?</summary><div class="a">Often, yes. If the bones are good we can refresh it; if it is fighting you, a rebuild is usually cheaper in the long run. Our redesign service covers both.</div></details><details><summary>How much does it cost?</summary><div class="a">Most small-business sites start around $1,500 with a fixed quote up front, scaled to the pages and features you need.</div></details></div>
     </div>
   </section>
 
   <section>
     <div class="wrap">
       <div class="cta-band reveal">
-        <h2>Let's grow your small business online.</h2>
-        <p>Tell us about your business and we'll send a free, no-pressure quote within one business day.</p>
-        <a href="index.html#contact" class="btn btn-primary" data-cursor>Get my free quote →</a>
-        <div class="related" style="justify-content:center">
-          <a href="business-website-design.html" data-cursor>Business websites</a>
-          <a href="restaurant-web-design.html" data-cursor>Restaurants</a>
-          <a href="law-firm-web-design.html" data-cursor>Law firms</a>
-          <a href="healthcare-web-design.html" data-cursor>Healthcare</a>
-        </div>
+        <h2>Let&rsquo;s turn your site into your best salesperson.</h2>
+        <p>Tell us about your business and we&rsquo;ll send a free, no-pressure quote within one business day.</p>
+        <a href="quote.html" class="btn btn-primary" data-cursor>Get my free quote &rarr;</a>
+        <div class="related" style="justify-content:center"><a href="business-website-design.html" data-cursor>Business websites</a><a href="restaurant-web-design.html" data-cursor>Restaurants</a><a href="contractor-web-design.html" data-cursor>Trades &amp; contractors</a></div>
       </div>
     </div>
   </section>
@@ -210,14 +213,14 @@
           <a href="index.html#work" data-cursor>Portfolio</a>
           <a href="index.html#pricing" data-cursor>Pricing</a>
           <a href="index.html#faq" data-cursor>FAQ</a>
-          <a href="index.html#contact" data-cursor>Get a quote</a>
+          <a href="quote.html" data-cursor>Get a quote</a>
         </nav>
       </div>
     </div>
     <div class="foot-word" aria-hidden="true">ocarina</div>
     <div class="foot-bottom">
-      <span>© 2026 Ocarina · ocarina.digital</span>
-      <span>Web design studio</span>
+      <span>© 2026 ocarina · ocarina.digital</span>
+      <span>a web design studio</span>
     </div>
   </footer>
 

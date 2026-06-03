@@ -23,7 +23,9 @@
 <meta name="twitter:description" content="Fast, modern websites and product landing pages for founders and SaaS teams. Get a free quote." />
 <meta name="twitter:image" content="https://ocarina.digital/og-image.png" />
 
-<link rel="icon" id="favicon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237afcff'/%3E%3Cstop offset='.5' stop-color='%23a78bfa'/%3E%3Cstop offset='1' stop-color='%23ff7ad9'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3C/svg%3E" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" media="print" onload="this.media='all'" />
@@ -77,30 +79,11 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What should a SaaS website include?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "A clear value proposition above the fold, how-it-works and features, social proof, pricing, and a strong primary call to action like start free or book a demo. We design around conversion."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How fast can you build a startup website?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "A focused product site or landing page can ship in days to about two weeks. We move at startup speed and confirm a timeline up front."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How much does a startup or SaaS website cost?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most startup sites start around $1,500, with landing pages from $750 and custom product builds quoted higher. You get a fixed quote up front."
-      }
-    }
+    { "@type": "Question", "name": "What matters most on a SaaS site?", "acceptedAnswer": { "@type": "Answer", "text": "Instant clarity and proof. A headline that says exactly what you do, a way to see the product, transparent pricing, and a frictionless path to a trial or demo. We design the whole page around that one decision." } },
+    { "@type": "Question", "name": "Should we show pricing?", "acceptedAnswer": { "@type": "Answer", "text": "In most cases, yes — even a starting price or “how it works” builds trust and filters for fit. For complex enterprise sales we design a “book a demo” path instead. We recommend the right call for your motion." } },
+    { "@type": "Question", "name": "Can you build on our stack (Next.js, Webflow)?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We build on a fast modern stack — Next.js on Vercel, or Webflow when your team wants to own content — instrumented for analytics and experimentation from day one." } },
+    { "@type": "Question", "name": "Can you support SEO and content growth?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We architect for programmatic SEO — integration, use-case, and comparison pages — and hand you a CMS your team can scale content with." } },
+    { "@type": "Question", "name": "How much does a startup or SaaS site cost?", "acceptedAnswer": { "@type": "Answer", "text": "Most start around $3,000 and scale with custom design, interactivity, and integrations. You get a fixed quote up front." } }
   ]
 }
 </script>
@@ -117,6 +100,7 @@
   <nav id="nav">
     <a href="index.html" class="logo" data-cursor><span class="gem"></span>ocarina</a>
     <div class="nav-links" id="navLinks">
+      <a href="index.html" data-cursor>Home</a>
       <div class="nav-item has-menu">
         <a href="index.html#services" data-cursor>Services</a>
         <div class="nav-menu">
@@ -150,7 +134,7 @@
     </div>
     <span class="nav-div" aria-hidden="true"></span>
     <div class="nav-right">
-      <a href="index.html#contact" class="nav-cta" data-cursor>Get a quote</a>
+      <a href="quote.html" class="nav-cta" data-cursor>Get a quote</a>
       <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </nav>
@@ -162,7 +146,7 @@
       <h1 class="reveal">Startup and SaaS websites that convert.</h1>
       <p class="lede reveal">For a startup, your website is the product's first demo. Ocarina builds fast, modern, conversion-focused websites and product landing pages for founders and SaaS teams that explain what you do in seconds and turn visitors into signups, demos, and trials.</p>
       <div class="hero-actions reveal">
-        <a href="index.html#contact" class="btn btn-primary" data-cursor>Get my free quote →</a>
+        <a href="quote.html" class="btn btn-primary" data-cursor>Get my free quote →</a>
         <a href="index.html#work" class="btn btn-ghost" data-cursor>See our work</a>
       </div>
     </div>
@@ -170,16 +154,27 @@
 
   <section>
     <div class="wrap prose">
-      <h2 class="reveal">Built to convert and explain</h2>
-      <p class="reveal">We translate your product into a clear story and a crisp interface, with the primary action, sign up, start a trial, or book a demo, front and center.</p>
-      <div class="feature-grid reveal">
-        <div class="feature"><h3>Conversion-focused</h3><p>Messaging and CTAs built around signups, trials, and demos.</p></div>
-        <div class="feature"><h3>Product clarity</h3><p>Pages that explain features and value without the jargon.</p></div>
-        <div class="feature"><h3>Fast &amp; modern</h3><p>Lean, polished builds that match the quality of your product.</p></div>
-        <div class="feature"><h3>Built to iterate</h3><p>A foundation you can update and A/B test as you grow.</p></div>
-      </div>
-      <h2 class="reveal">From pre-launch to scale-up</h2>
-      <p class="reveal">Whether you're launching an MVP or scaling a funded product, we tailor the site to your stage. A focused launch or campaign can run on a <a href="landing-page-design.html">landing page</a>, while a product that needs custom functionality fits our <a href="enterprise-web-design.html">enterprise web design</a>.</p>
+      <h2 class="reveal">You have one scroll to make the value obvious</h2>
+      <p class="lead reveal">SaaS and startup buyers are smart, busy, and skeptical. They land on your site, give you about one scroll, and decide whether you are worth a demo or a trial. The product might be brilliant, but if the value is not instantly clear &mdash; what it does, who it is for, why it is better &mdash; they bounce. Conversion is a design problem as much as a product one.</p>
+      <ul class="reveal"><li>A vague, clever headline that does not say what the product actually does</li><li>No way to see it &mdash; no demo, screenshots, or interactive preview</li><li>Hidden or confusing pricing that adds friction instead of trust</li><li>Features listed without the benefit, so the value never lands</li></ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="head reveal"><h2>What converts visitors to signups</h2><p>Clarity, proof, and a frictionless path to &ldquo;try it.&rdquo;</p></div>
+      <div class="feature-grid reveal"><div class="feature"><h3>A value prop that lands</h3><p>A headline and hero that say exactly what you do and for whom &mdash; in one scroll.</p></div><div class="feature"><h3>Show the product</h3><p>Screenshots, product video, or an interactive demo so visitors get it instantly.</p></div><div class="feature"><h3>Pricing that builds trust</h3><p>Clear plans and a frictionless trial or demo path &mdash; the fewer steps to value, the better.</p></div><div class="feature"><h3>Proof that reassures</h3><p>Logos, testimonials, metrics, and integrations that de-risk the decision.</p></div><div class="feature"><h3>Conversion-tuned &amp; fast</h3><p>Built on a fast modern stack, instrumented for analytics and A/B testing from day one.</p></div><div class="feature"><h3>Docs &amp; integrations</h3><p>Clean docs, changelog, and integration pages that support buyers and SEO.</p></div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap prose">
+      <h2 class="reveal">Engineered for growth</h2>
+      <p class="reveal">From pre-launch to Series-and-beyond, we build a marketing site that converts and scales. A typical build includes:</p>
+      <ul class="reveal"><li>A conversion-focused home, product, and pricing architecture</li><li>Demo/trial signup flows wired to your product and CRM</li><li>Analytics, event tracking, and A/B testing instrumented from launch</li><li>A fast modern stack (Next.js or similar) with a CMS your team can run</li><li>Programmatic SEO for integrations, use cases, and comparison pages</li></ul>
+      <p class="reveal" style="margin-top:34px"><strong>Platforms we build on &amp; integrate</strong></p>
+      <div class="toolset reveal"><span>Next.js</span><span>Webflow</span><span>Vercel</span><span>HubSpot</span><span>Segment</span><span>Stripe</span></div>
+      
     </div>
   </section>
 
@@ -187,25 +182,17 @@
     <div class="wrap">
       <div class="kick reveal">FAQ</div>
       <div class="head reveal"><h2>Startup &amp; SaaS <span class="opal-text">questions.</span></h2></div>
-      <div class="faq reveal">
-        <details><summary>What should a SaaS website include?</summary><div class="a">A clear value proposition above the fold, how-it-works and features, social proof, pricing, and a strong primary call to action like start free or book a demo. We design around conversion.</div></details>
-        <details><summary>How fast can you build a startup website?</summary><div class="a">A focused product site or landing page can ship in days to about two weeks. We move at startup speed and confirm a timeline up front.</div></details>
-        <details><summary>How much does a startup or SaaS website cost?</summary><div class="a">Most startup sites start around $1,500, with landing pages from $750 and custom product builds quoted higher. You get a fixed quote up front.</div></details>
-      </div>
+      <div class="faq reveal"><details><summary>What matters most on a SaaS site?</summary><div class="a">Instant clarity and proof. A headline that says exactly what you do, a way to see the product, transparent pricing, and a frictionless path to a trial or demo. We design the whole page around that one decision.</div></details><details><summary>Should we show pricing?</summary><div class="a">In most cases, yes &mdash; even a starting price or &ldquo;how it works&rdquo; builds trust and filters for fit. For complex enterprise sales we design a &ldquo;book a demo&rdquo; path instead. We recommend the right call for your motion.</div></details><details><summary>Can you build on our stack (Next.js, Webflow)?</summary><div class="a">Yes. We build on a fast modern stack &mdash; Next.js on Vercel, or Webflow when your team wants to own content &mdash; instrumented for analytics and experimentation from day one.</div></details><details><summary>Can you support SEO and content growth?</summary><div class="a">Yes. We architect for programmatic SEO &mdash; integration, use-case, and comparison pages &mdash; and hand you a CMS your team can scale content with.</div></details><details><summary>How much does a startup or SaaS site cost?</summary><div class="a">Most start around $3,000 and scale with custom design, interactivity, and integrations. You get a fixed quote up front.</div></details></div>
     </div>
   </section>
 
   <section>
     <div class="wrap">
       <div class="cta-band reveal">
-        <h2>Let's launch something great.</h2>
-        <p>Tell us about your product and we'll send a free, no-pressure quote within one business day.</p>
-        <a href="index.html#contact" class="btn btn-primary" data-cursor>Get my free quote →</a>
-        <div class="related" style="justify-content:center">
-          <a href="landing-page-design.html" data-cursor>Landing pages</a>
-          <a href="enterprise-web-design.html" data-cursor>Enterprise</a>
-          <a href="business-website-design.html" data-cursor>Business websites</a>
-        </div>
+        <h2>Let&rsquo;s build a site that converts.</h2>
+        <p>Tell us about your product and we&rsquo;ll send a free, no-pressure quote within one business day.</p>
+        <a href="quote.html" class="btn btn-primary" data-cursor>Get my free quote &rarr;</a>
+        <div class="related" style="justify-content:center"><a href="enterprise-web-design.html" data-cursor>Enterprise</a><a href="retail-ecommerce-web-design.html" data-cursor>Retail &amp; e-commerce</a><a href="small-business-web-design.html" data-cursor>Small business</a></div>
       </div>
     </div>
   </section>
@@ -248,14 +235,14 @@
           <a href="index.html#work" data-cursor>Portfolio</a>
           <a href="index.html#pricing" data-cursor>Pricing</a>
           <a href="index.html#faq" data-cursor>FAQ</a>
-          <a href="index.html#contact" data-cursor>Get a quote</a>
+          <a href="quote.html" data-cursor>Get a quote</a>
         </nav>
       </div>
     </div>
     <div class="foot-word" aria-hidden="true">ocarina</div>
     <div class="foot-bottom">
-      <span>© 2026 Ocarina · ocarina.digital</span>
-      <span>Web design studio</span>
+      <span>© 2026 ocarina · ocarina.digital</span>
+      <span>a web design studio</span>
     </div>
   </footer>
 

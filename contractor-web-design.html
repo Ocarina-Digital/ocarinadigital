@@ -23,7 +23,9 @@
 <meta name="twitter:description" content="Fast, trustworthy websites for contractors and home services with easy quote requests. Get a free quote." />
 <meta name="twitter:image" content="https://ocarina.digital/og-image.png" />
 
-<link rel="icon" id="favicon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237afcff'/%3E%3Cstop offset='.5' stop-color='%23a78bfa'/%3E%3Cstop offset='1' stop-color='%23ff7ad9'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3C/svg%3E" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" media="print" onload="this.media='all'" />
@@ -77,30 +79,11 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What should a contractor website include?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Photos of past projects, clear services and service areas, reviews and licensing details, and an easy quote request or click-to-call. We design around generating leads."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Will my contractor website help me get found locally?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. We build in local SEO and structured data so you appear when nearby customers search for your trade."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How much does a contractor website cost?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most contractor and trades websites start around $1,500, scaling with pages and features. You get a fixed quote up front."
-      }
-    }
+    { "@type": "Question", "name": "What is the most important thing on a contractor website?", "acceptedAnswer": { "@type": "Answer", "text": "The phone number and a click-to-call button, above the fold and on every page. Most trade leads are calls, often urgent, so we make calling you the easiest thing on the site." } },
+    { "@type": "Question", "name": "Will it help me rank in my service area?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We build location and service pages, optimize your Google Business Profile, and add local schema so you compete in the map pack and “near me” searches for each town you serve." } },
+    { "@type": "Question", "name": "Can homeowners request a quote online?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We add short quote-request forms — with photo upload so they can show the job — that send straight to your phone or job-management tool like Jobber or ServiceTitan." } },
+    { "@type": "Question", "name": "Do you show that I am licensed and insured?", "acceptedAnswer": { "@type": "Answer", "text": "Absolutely. Trust badges, license numbers, reviews, and real project photos are front and center, because that is what wins a cautious homeowner." } },
+    { "@type": "Question", "name": "How much does a contractor website cost?", "acceptedAnswer": { "@type": "Answer", "text": "Most start around $1,500 and scale with the number of services, locations, and integrations. You get a fixed quote up front." } }
   ]
 }
 </script>
@@ -117,6 +100,7 @@
   <nav id="nav">
     <a href="index.html" class="logo" data-cursor><span class="gem"></span>ocarina</a>
     <div class="nav-links" id="navLinks">
+      <a href="index.html" data-cursor>Home</a>
       <div class="nav-item has-menu">
         <a href="index.html#services" data-cursor>Services</a>
         <div class="nav-menu">
@@ -150,7 +134,7 @@
     </div>
     <span class="nav-div" aria-hidden="true"></span>
     <div class="nav-right">
-      <a href="index.html#contact" class="nav-cta" data-cursor>Get a quote</a>
+      <a href="quote.html" class="nav-cta" data-cursor>Get a quote</a>
       <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </nav>
@@ -162,7 +146,7 @@
       <h1 class="reveal">Contractor websites that book more jobs.</h1>
       <p class="lede reveal">When someone needs a contractor, they want proof you do great work and an easy way to reach you. Ocarina builds fast, trustworthy websites for construction and home-service businesses that show your projects, build credibility, and turn visitors into quote requests and calls.</p>
       <div class="hero-actions reveal">
-        <a href="index.html#contact" class="btn btn-primary" data-cursor>Get my free quote →</a>
+        <a href="quote.html" class="btn btn-primary" data-cursor>Get my free quote →</a>
         <a href="index.html#work" class="btn btn-ghost" data-cursor>See our work</a>
       </div>
     </div>
@@ -170,16 +154,27 @@
 
   <section>
     <div class="wrap prose">
-      <h2 class="reveal">Built to win the call</h2>
-      <p class="reveal">Trades win on trust and responsiveness. We put your best work, reviews, and service area front and center, with a quote request or click-to-call never more than a tap away.</p>
-      <div class="feature-grid reveal">
-        <div class="feature"><h3>Quote requests</h3><p>Forms and click-to-call that route leads straight to your phone.</p></div>
-        <div class="feature"><h3>Project galleries</h3><p>Before-and-after photos that prove the quality of your work.</p></div>
-        <div class="feature"><h3>Service &amp; area</h3><p>Clear services and the areas you cover so the right jobs find you.</p></div>
-        <div class="feature"><h3>Found on Google</h3><p>Local SEO so you show up when people search for your trade.</p></div>
-      </div>
-      <h2 class="reveal">For every trade</h2>
-      <p class="reveal">General contractors, builders, plumbers, electricians, HVAC, landscapers, and more, we tailor the site to the jobs you want most. Most trades use our <a href="small-business-web-design.html">small business web design</a> as a base, and a single promotion can run on a <a href="landing-page-design.html">landing page</a>.</p>
+      <h2 class="reveal">When something breaks, they call the first name they trust</h2>
+      <p class="lead reveal">Trade work is bought in a hurry and on a phone &mdash; a burst pipe, a dead AC, a panel that will not reset. The homeowner searches, taps two or three results, and calls whoever looks legit and answers fastest. Your website&rsquo;s only job in that moment is to win the call, and most contractor sites quietly lose it.</p>
+      <ul class="reveal"><li>No phone number above the fold &mdash; the one thing an emergency caller needs</li><li>No service area, so visitors cannot tell if you even cover them</li><li>No reviews or real project photos to prove you are the trustworthy choice</li><li>Slow to load and hard to use one-handed on a phone</li></ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="head reveal"><h2>Built to win the call</h2><p>Mobile-first, trust-forward, and engineered for local search.</p></div>
+      <div class="feature-grid reveal"><div class="feature"><h3>Tap-to-call, everywhere</h3><p>A sticky call button and quote form on every page &mdash; most trade leads are phone calls, so we make calling effortless.</p></div><div class="feature"><h3>Service area, made obvious</h3><p>The towns and zip codes you cover, with location pages that rank for each one.</p></div><div class="feature"><h3>Proof you can trust</h3><p>Google reviews and before/after project galleries positioned to close the deal.</p></div><div class="feature"><h3>Quote requests that convert</h3><p>Short forms with photo upload so homeowners can describe the job in seconds.</p></div><div class="feature"><h3>Emergency-ready</h3><p>A clear 24/7 path for urgent jobs, when winning the call matters most.</p></div><div class="feature"><h3>Financing &amp; offers</h3><p>Financing options and seasonal promotions surfaced for big-ticket installs.</p></div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap prose">
+      <h2 class="reveal">Engineered for local leads</h2>
+      <p class="reveal">Trades live and die by local search and reputation. We build around both. A typical build includes:</p>
+      <ul class="reveal"><li>A fast, mobile-first site with click-to-call and quote forms on every page</li><li>Service and location pages targeting each trade and town you want to win</li><li>Google Business Profile optimization and a review-generation strategy</li><li>Before/after galleries and trust badges (licensed, insured, bonded)</li><li>Local schema so you show up in the map pack and &ldquo;near me&rdquo; searches</li></ul>
+      <p class="reveal" style="margin-top:34px"><strong>Platforms we build on &amp; integrate</strong></p>
+      <div class="toolset reveal"><span>Google Business Profile</span><span>Jobber</span><span>ServiceTitan</span><span>Housecall Pro</span><span>Local Services Ads</span></div>
+      
     </div>
   </section>
 
@@ -187,25 +182,17 @@
     <div class="wrap">
       <div class="kick reveal">FAQ</div>
       <div class="head reveal"><h2>Contractor <span class="opal-text">questions.</span></h2></div>
-      <div class="faq reveal">
-        <details><summary>What should a contractor website include?</summary><div class="a">Photos of past projects, clear services and service areas, reviews and licensing details, and an easy quote request or click-to-call. We design around generating leads.</div></details>
-        <details><summary>Will my contractor website help me get found locally?</summary><div class="a">Yes. We build in local SEO and structured data so you appear when nearby customers search for your trade.</div></details>
-        <details><summary>How much does a contractor website cost?</summary><div class="a">Most contractor and trades websites start around $1,500, scaling with pages and features. You get a fixed quote up front.</div></details>
-      </div>
+      <div class="faq reveal"><details><summary>What is the most important thing on a contractor website?</summary><div class="a">The phone number and a click-to-call button, above the fold and on every page. Most trade leads are calls, often urgent, so we make calling you the easiest thing on the site.</div></details><details><summary>Will it help me rank in my service area?</summary><div class="a">Yes. We build location and service pages, optimize your Google Business Profile, and add local schema so you compete in the map pack and &ldquo;near me&rdquo; searches for each town you serve.</div></details><details><summary>Can homeowners request a quote online?</summary><div class="a">Yes. We add short quote-request forms &mdash; with photo upload so they can show the job &mdash; that send straight to your phone or job-management tool like Jobber or ServiceTitan.</div></details><details><summary>Do you show that I am licensed and insured?</summary><div class="a">Absolutely. Trust badges, license numbers, reviews, and real project photos are front and center, because that is what wins a cautious homeowner.</div></details><details><summary>How much does a contractor website cost?</summary><div class="a">Most start around $1,500 and scale with the number of services, locations, and integrations. You get a fixed quote up front.</div></details></div>
     </div>
   </section>
 
   <section>
     <div class="wrap">
       <div class="cta-band reveal">
-        <h2>Let's book you more jobs.</h2>
-        <p>Tell us about your trade and we'll send a free, no-pressure quote within one business day.</p>
-        <a href="index.html#contact" class="btn btn-primary" data-cursor>Get my free quote →</a>
-        <div class="related" style="justify-content:center">
-          <a href="small-business-web-design.html" data-cursor>Small business</a>
-          <a href="automotive-web-design.html" data-cursor>Automotive</a>
-          <a href="real-estate-web-design.html" data-cursor>Real estate</a>
-        </div>
+        <h2>Let&rsquo;s win you more calls.</h2>
+        <p>Tell us about your trade and service area, and we&rsquo;ll send a free, no-pressure quote within one business day.</p>
+        <a href="quote.html" class="btn btn-primary" data-cursor>Get my free quote &rarr;</a>
+        <div class="related" style="justify-content:center"><a href="small-business-web-design.html" data-cursor>Small business</a><a href="automotive-web-design.html" data-cursor>Automotive</a><a href="real-estate-web-design.html" data-cursor>Real estate</a></div>
       </div>
     </div>
   </section>
@@ -248,14 +235,14 @@
           <a href="index.html#work" data-cursor>Portfolio</a>
           <a href="index.html#pricing" data-cursor>Pricing</a>
           <a href="index.html#faq" data-cursor>FAQ</a>
-          <a href="index.html#contact" data-cursor>Get a quote</a>
+          <a href="quote.html" data-cursor>Get a quote</a>
         </nav>
       </div>
     </div>
     <div class="foot-word" aria-hidden="true">ocarina</div>
     <div class="foot-bottom">
-      <span>© 2026 Ocarina · ocarina.digital</span>
-      <span>Web design studio</span>
+      <span>© 2026 ocarina · ocarina.digital</span>
+      <span>a web design studio</span>
     </div>
   </footer>
 

@@ -23,7 +23,9 @@
 <meta name="twitter:description" content="Clear, accessible websites for schools, tutors, and courses with easy enrollment. Get a free quote." />
 <meta name="twitter:image" content="https://ocarina.digital/og-image.png" />
 
-<link rel="icon" id="favicon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237afcff'/%3E%3Cstop offset='.5' stop-color='%23a78bfa'/%3E%3Cstop offset='1' stop-color='%23ff7ad9'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3C/svg%3E" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" media="print" onload="this.media='all'" />
@@ -77,30 +79,11 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What should an education or tutoring website include?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Clear program and pricing information, instructor bios and credentials, testimonials and results, and an easy way to enroll or inquire, all on a fast, accessible site."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can students enroll or book sessions online?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. We add enrollment and inquiry forms, or integrate your scheduling and payment tools, so students can sign up directly."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How much does an education website cost?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most school and tutoring websites start around $1,500, scaling with the number of programs and features. You get a fixed quote up front."
-      }
-    }
+    { "@type": "Question", "name": "Can families apply or enroll online?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We build inquiry, application, and enrollment flows and connect them to your student information system, LMS, or CRM (Blackbaud, FACTS, Canvas, and similar)." } },
+    { "@type": "Question", "name": "Will the site be accessible (ADA / Section 508)?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We build to WCAG 2.1 AA so the site works with screen readers, keyboard navigation, and proper contrast — important for inclusion and for the accessibility obligations many schools carry." } },
+    { "@type": "Question", "name": "Can staff keep the calendar and news updated?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We set up an easy-to-manage events calendar and news area so term dates, open houses, and announcements stay current without a developer." } },
+    { "@type": "Question", "name": "Can you link to our portals and LMS?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We provide clean, obvious access to parent, student, and LMS portals you already use, so families never go hunting for a login." } },
+    { "@type": "Question", "name": "How much does an education website cost?", "acceptedAnswer": { "@type": "Answer", "text": "Most start around $1,500 and scale with the number of programs, integrations, and accessibility scope. You get a fixed quote up front." } }
   ]
 }
 </script>
@@ -117,6 +100,7 @@
   <nav id="nav">
     <a href="index.html" class="logo" data-cursor><span class="gem"></span>ocarina</a>
     <div class="nav-links" id="navLinks">
+      <a href="index.html" data-cursor>Home</a>
       <div class="nav-item has-menu">
         <a href="index.html#services" data-cursor>Services</a>
         <div class="nav-menu">
@@ -150,7 +134,7 @@
     </div>
     <span class="nav-div" aria-hidden="true"></span>
     <div class="nav-right">
-      <a href="index.html#contact" class="nav-cta" data-cursor>Get a quote</a>
+      <a href="quote.html" class="nav-cta" data-cursor>Get a quote</a>
       <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </nav>
@@ -162,7 +146,7 @@
       <h1 class="reveal">Education websites that enroll students.</h1>
       <p class="lede reveal">Parents and students decide quickly whether a program is right for them. Ocarina builds clear, welcoming, accessible websites for schools, tutors, and course creators that explain your programs, build trust, and make enrolling or inquiring simple.</p>
       <div class="hero-actions reveal">
-        <a href="index.html#contact" class="btn btn-primary" data-cursor>Get my free quote →</a>
+        <a href="quote.html" class="btn btn-primary" data-cursor>Get my free quote →</a>
         <a href="index.html#work" class="btn btn-ghost" data-cursor>See our work</a>
       </div>
     </div>
@@ -170,16 +154,27 @@
 
   <section>
     <div class="wrap prose">
-      <h2 class="reveal">Built to grow enrollment</h2>
-      <p class="reveal">We make your programs easy to understand and the next step, enroll, apply, or inquire, impossible to miss, on a fast site that works for every family.</p>
-      <div class="feature-grid reveal">
-        <div class="feature"><h3>Easy enrollment</h3><p>Inquiry and enrollment forms that route straight to you.</p></div>
-        <div class="feature"><h3>Clear programs</h3><p>Well-structured pages for courses, classes, and offerings.</p></div>
-        <div class="feature"><h3>Trust &amp; results</h3><p>Testimonials, outcomes, and credentials that reassure families.</p></div>
-        <div class="feature"><h3>Accessible</h3><p>Readable, mobile-friendly, and built with accessibility in mind.</p></div>
-      </div>
-      <h2 class="reveal">For schools, tutors, and course creators</h2>
-      <p class="reveal">From private tutors and test-prep to schools and online course creators, we tailor the site to how you enroll. Independent educators often start with our <a href="small-business-web-design.html">small business web design</a>, and a course launch can run on a <a href="landing-page-design.html">landing page</a>.</p>
+      <h2 class="reveal">Families and students decide with their hearts and their checklists</h2>
+      <p class="lead reveal">Whether it is a private school, a tutoring center, or an online course, the audience is doing two things at once: feeling whether they belong here, and checking whether the practical details line up &mdash; programs, cost, schedule, how to enroll. The institutions that convert make both the emotional and the logistical answers effortless to find.</p>
+      <ul class="reveal"><li>Enrollment or application buried instead of being the obvious next step</li><li>Programs and curriculum described vaguely, leaving families guessing</li><li>An out-of-date calendar that erodes trust in everything else</li><li>Inaccessible to students and families using assistive technology</li></ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="head reveal"><h2>What moves families to enroll</h2><p>Warm, clear, accessible, and organized around the decision.</p></div>
+      <div class="feature-grid reveal"><div class="feature"><h3>Programs &amp; curriculum</h3><p>Clear program pages that answer what is taught, for whom, and what outcomes to expect.</p></div><div class="feature"><h3>Enrollment made obvious</h3><p>Apply, inquire, and enroll flows front and center, connected to your SIS or CRM.</p></div><div class="feature"><h3>Accessibility first</h3><p>WCAG 2.1 AA and Section 508-minded builds so every student and family can use the site.</p></div><div class="feature"><h3>Always-current calendar</h3><p>Events, term dates, and open houses that are easy to keep accurate.</p></div><div class="feature"><h3>Faculty &amp; community</h3><p>Faculty bios and student life that let families feel the culture before they visit.</p></div><div class="feature"><h3>Portals &amp; logins</h3><p>Clean links to parent, student, and LMS portals you already run.</p></div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap prose">
+      <h2 class="reveal">Built for trust and access</h2>
+      <p class="reveal">From K&ndash;12 and higher ed to tutoring and online courses, we design around the enrollment journey and accessibility obligations. A typical build includes:</p>
+      <ul class="reveal"><li>Program, admissions, and faculty pages written for families and search</li><li>Inquiry and application flows connected to your SIS, LMS, or CRM</li><li>Accessibility (WCAG 2.1 AA / Section 508) built in from the start</li><li>An events calendar and news area you can manage yourself</li><li>Local and program SEO so the right families find you</li></ul>
+      <p class="reveal" style="margin-top:34px"><strong>Platforms we build on &amp; integrate</strong></p>
+      <div class="toolset reveal"><span>Blackbaud</span><span>FACTS</span><span>Canvas</span><span>Google Workspace for Education</span><span>Calendly</span></div>
+      <div class="note reveal"><b>A note on accessibility:</b> educational institutions often carry ADA and Section 508 obligations. We build to WCAG 2.1 AA so the site works with assistive technology &mdash; supporting both inclusion and compliance &mdash; and align with your institution&rsquo;s specific accessibility requirements.</div>
     </div>
   </section>
 
@@ -187,25 +182,17 @@
     <div class="wrap">
       <div class="kick reveal">FAQ</div>
       <div class="head reveal"><h2>Education <span class="opal-text">questions.</span></h2></div>
-      <div class="faq reveal">
-        <details><summary>What should an education or tutoring website include?</summary><div class="a">Clear program and pricing information, instructor bios and credentials, testimonials and results, and an easy way to enroll or inquire, all on a fast, accessible site.</div></details>
-        <details><summary>Can students enroll or book sessions online?</summary><div class="a">Yes. We add enrollment and inquiry forms, or integrate your scheduling and payment tools, so students can sign up directly.</div></details>
-        <details><summary>How much does an education website cost?</summary><div class="a">Most school and tutoring websites start around $1,500, scaling with the number of programs and features. You get a fixed quote up front.</div></details>
-      </div>
+      <div class="faq reveal"><details><summary>Can families apply or enroll online?</summary><div class="a">Yes. We build inquiry, application, and enrollment flows and connect them to your student information system, LMS, or CRM (Blackbaud, FACTS, Canvas, and similar).</div></details><details><summary>Will the site be accessible (ADA / Section 508)?</summary><div class="a">Yes. We build to WCAG 2.1 AA so the site works with screen readers, keyboard navigation, and proper contrast &mdash; important for inclusion and for the accessibility obligations many schools carry.</div></details><details><summary>Can staff keep the calendar and news updated?</summary><div class="a">Yes. We set up an easy-to-manage events calendar and news area so term dates, open houses, and announcements stay current without a developer.</div></details><details><summary>Can you link to our portals and LMS?</summary><div class="a">Yes. We provide clean, obvious access to parent, student, and LMS portals you already use, so families never go hunting for a login.</div></details><details><summary>How much does an education website cost?</summary><div class="a">Most start around $1,500 and scale with the number of programs, integrations, and accessibility scope. You get a fixed quote up front.</div></details></div>
     </div>
   </section>
 
   <section>
     <div class="wrap">
       <div class="cta-band reveal">
-        <h2>Let's grow your enrollment.</h2>
-        <p>Tell us about your program and we'll send a free, no-pressure quote within one business day.</p>
-        <a href="index.html#contact" class="btn btn-primary" data-cursor>Get my free quote →</a>
-        <div class="related" style="justify-content:center">
-          <a href="small-business-web-design.html" data-cursor>Small business</a>
-          <a href="nonprofit-web-design.html" data-cursor>Nonprofits</a>
-          <a href="startup-saas-web-design.html" data-cursor>Startups</a>
-        </div>
+        <h2>Let&rsquo;s grow your enrollment.</h2>
+        <p>Tell us about your school or program and we&rsquo;ll send a free, no-pressure quote within one business day.</p>
+        <a href="quote.html" class="btn btn-primary" data-cursor>Get my free quote &rarr;</a>
+        <div class="related" style="justify-content:center"><a href="nonprofit-web-design.html" data-cursor>Nonprofits</a><a href="healthcare-web-design.html" data-cursor>Healthcare</a><a href="small-business-web-design.html" data-cursor>Small business</a></div>
       </div>
     </div>
   </section>
@@ -248,14 +235,14 @@
           <a href="index.html#work" data-cursor>Portfolio</a>
           <a href="index.html#pricing" data-cursor>Pricing</a>
           <a href="index.html#faq" data-cursor>FAQ</a>
-          <a href="index.html#contact" data-cursor>Get a quote</a>
+          <a href="quote.html" data-cursor>Get a quote</a>
         </nav>
       </div>
     </div>
     <div class="foot-word" aria-hidden="true">ocarina</div>
     <div class="foot-bottom">
-      <span>© 2026 Ocarina · ocarina.digital</span>
-      <span>Web design studio</span>
+      <span>© 2026 ocarina · ocarina.digital</span>
+      <span>a web design studio</span>
     </div>
   </footer>
 

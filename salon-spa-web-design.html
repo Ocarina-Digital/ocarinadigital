@@ -23,7 +23,9 @@
 <meta name="twitter:description" content="Beautiful, mobile-first websites for salons, spas, and stylists with easy online booking. Get a free quote." />
 <meta name="twitter:image" content="https://ocarina.digital/og-image.png" />
 
-<link rel="icon" id="favicon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237afcff'/%3E%3Cstop offset='.5' stop-color='%23a78bfa'/%3E%3Cstop offset='1' stop-color='%23ff7ad9'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3C/svg%3E" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" media="print" onload="this.media='all'" />
@@ -77,30 +79,11 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Can clients book appointments on the website?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. We integrate your booking or scheduling tool, or add a booking request form, so clients can book or request a time directly from the site."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What should a salon or spa website include?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Strong photos of your work, a clear service and price menu, your location and hours, reviews, and an obvious way to book. We design around getting more bookings."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How much does a salon website cost?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most salon and spa websites start around $1,500, depending on booking integrations and gallery size. You get a fixed quote up front."
-      }
-    }
+    { "@type": "Question", "name": "Can clients book without calling?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — that is the whole point. We embed your booking platform (Vagaro, Booksy, Square, Mindbody, Fresha) so clients self-book 24/7 and your chair time fills itself." } },
+    { "@type": "Question", "name": "Should I show my prices?", "acceptedAnswer": { "@type": "Answer", "text": "In most cases, yes. Price transparency pre-qualifies clients, reduces no-shows and awkward calls, and builds trust. We help you present pricing in a way that protects your value." } },
+    { "@type": "Question", "name": "Can you make my work look as good online as it does in person?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We build photography-forward layouts and give you art-direction guidance — and if your current photos are holding you back, we will tell you." } },
+    { "@type": "Question", "name": "Do you handle multiple stylists or locations?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We build team and location pages with individual booking links, so clients reach the right person at the right spot." } },
+    { "@type": "Question", "name": "How much does a salon or spa website cost?", "acceptedAnswer": { "@type": "Answer", "text": "Most start around $1,500, depending on booking integrations and gallery size. You get a fixed quote up front." } }
   ]
 }
 </script>
@@ -117,6 +100,7 @@
   <nav id="nav">
     <a href="index.html" class="logo" data-cursor><span class="gem"></span>ocarina</a>
     <div class="nav-links" id="navLinks">
+      <a href="index.html" data-cursor>Home</a>
       <div class="nav-item has-menu">
         <a href="index.html#services" data-cursor>Services</a>
         <div class="nav-menu">
@@ -150,7 +134,7 @@
     </div>
     <span class="nav-div" aria-hidden="true"></span>
     <div class="nav-right">
-      <a href="index.html#contact" class="nav-cta" data-cursor>Get a quote</a>
+      <a href="quote.html" class="nav-cta" data-cursor>Get a quote</a>
       <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </nav>
@@ -162,7 +146,7 @@
       <h1 class="reveal">Salon and spa websites that fill the calendar.</h1>
       <p class="lede reveal">In beauty, looks matter, and so does how easy you are to book. Ocarina builds polished, mobile-first websites for salons, spas, barbers, and stylists that show your work, your services, and your prices, and let clients book in a couple of taps.</p>
       <div class="hero-actions reveal">
-        <a href="index.html#contact" class="btn btn-primary" data-cursor>Get my free quote →</a>
+        <a href="quote.html" class="btn btn-primary" data-cursor>Get my free quote →</a>
         <a href="index.html#work" class="btn btn-ghost" data-cursor>See our work</a>
       </div>
     </div>
@@ -170,16 +154,27 @@
 
   <section>
     <div class="wrap prose">
-      <h2 class="reveal">Designed to look as good as your work</h2>
-      <p class="reveal">Your website is your first impression. We make it photography-forward and effortless to use, with booking always one tap away.</p>
-      <div class="feature-grid reveal">
-        <div class="feature"><h3>Easy online booking</h3><p>Integrated scheduling so clients book themselves, day or night.</p></div>
-        <div class="feature"><h3>Photo-forward design</h3><p>Galleries that show off your work and set expectations.</p></div>
-        <div class="feature"><h3>Services &amp; pricing</h3><p>Clear menus of services and prices that reduce back-and-forth.</p></div>
-        <div class="feature"><h3>Mobile-first</h3><p>Fast and beautiful on the phones your clients actually use.</p></div>
-      </div>
-      <h2 class="reveal">For every chair and treatment room</h2>
-      <p class="reveal">From a solo stylist to a multi-chair salon or day spa, we tailor the site to how you take bookings and grow. Many beauty businesses start with our <a href="small-business-web-design.html">small business web design</a> as a foundation.</p>
+      <h2 class="reveal">If they cannot book in two taps, they book elsewhere</h2>
+      <p class="lead reveal">In beauty, the decision is emotional and the booking is impulsive. Someone sees your work, wants in, and reaches for their phone &mdash; at 9pm, long after you have closed. If booking means calling tomorrow, that impulse is gone by morning. The salons that stay full make booking instant and make their work impossible to ignore.</p>
+      <ul class="reveal"><li>Booking that forces a phone call during business hours instead of self-service, 24/7</li><li>No service menu or prices, so clients cannot picture the visit or the cost</li><li>A gallery that does not do your work justice &mdash; or is not there at all</li><li>No way to show the stylists and personalities clients are really choosing</li></ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="head reveal"><h2>What keeps the calendar full</h2><p>Built around booking, photographed to sell, and easy to keep current.</p></div>
+      <div class="feature-grid reveal"><div class="feature"><h3>Online booking, embedded</h3><p>Vagaro, Booksy, Square Appointments, Mindbody, or Fresha wired in so clients self-book any hour of the day.</p></div><div class="feature"><h3>Service &amp; price menu</h3><p>Clear services, durations, and prices that cut the back-and-forth and pre-qualify clients.</p></div><div class="feature"><h3>A gallery that sells</h3><p>Photo-forward layouts for your best work, with art-direction guidance so it looks as good as the real thing.</p></div><div class="feature"><h3>Meet the team</h3><p>Stylist and therapist bios that let clients choose the person, not just the service.</p></div><div class="feature"><h3>Reviews that reassure</h3><p>Google and booking-platform reviews surfaced where they nudge the booking.</p></div><div class="feature"><h3>Found locally</h3><p>Local SEO and Google Business Profile so &ldquo;balayage near me&rdquo; finds you first.</p></div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap prose">
+      <h2 class="reveal">Designed to book, easy to run</h2>
+      <p class="reveal">Whether you are a solo stylist, a multi-chair salon, or a day spa, we tailor the site to how you take appointments and grow. A typical build includes:</p>
+      <ul class="reveal"><li>A mobile-first home page with &ldquo;Book now&rdquo; always within reach</li><li>Booking integration connected to the platform you already use</li><li>Service menu, gallery, and team pages you can keep current yourself</li><li>Local SEO and Google Business Profile optimization for your neighborhood</li><li>Gift card and promotion links for slow seasons and the holidays</li></ul>
+      <p class="reveal" style="margin-top:34px"><strong>Platforms we build on &amp; integrate</strong></p>
+      <div class="toolset reveal"><span>Vagaro</span><span>Booksy</span><span>Square Appointments</span><span>Mindbody</span><span>Fresha</span><span>Google Business Profile</span></div>
+      
     </div>
   </section>
 
@@ -187,25 +182,17 @@
     <div class="wrap">
       <div class="kick reveal">FAQ</div>
       <div class="head reveal"><h2>Salon &amp; spa <span class="opal-text">questions.</span></h2></div>
-      <div class="faq reveal">
-        <details><summary>Can clients book appointments on the website?</summary><div class="a">Yes. We integrate your booking or scheduling tool, or add a booking request form, so clients can book or request a time directly from the site.</div></details>
-        <details><summary>What should a salon or spa website include?</summary><div class="a">Strong photos of your work, a clear service and price menu, your location and hours, reviews, and an obvious way to book. We design around getting more bookings.</div></details>
-        <details><summary>How much does a salon website cost?</summary><div class="a">Most salon and spa websites start around $1,500, depending on booking integrations and gallery size. You get a fixed quote up front.</div></details>
-      </div>
+      <div class="faq reveal"><details><summary>Can clients book without calling?</summary><div class="a">Yes &mdash; that is the whole point. We embed your booking platform (Vagaro, Booksy, Square, Mindbody, Fresha) so clients self-book 24/7 and your chair time fills itself.</div></details><details><summary>Should I show my prices?</summary><div class="a">In most cases, yes. Price transparency pre-qualifies clients, reduces no-shows and awkward calls, and builds trust. We help you present pricing in a way that protects your value.</div></details><details><summary>Can you make my work look as good online as it does in person?</summary><div class="a">Yes. We build photography-forward layouts and give you art-direction guidance &mdash; and if your current photos are holding you back, we will tell you.</div></details><details><summary>Do you handle multiple stylists or locations?</summary><div class="a">Yes. We build team and location pages with individual booking links, so clients reach the right person at the right spot.</div></details><details><summary>How much does a salon or spa website cost?</summary><div class="a">Most start around $1,500, depending on booking integrations and gallery size. You get a fixed quote up front.</div></details></div>
     </div>
   </section>
 
   <section>
     <div class="wrap">
       <div class="cta-band reveal">
-        <h2>Let's fill your calendar.</h2>
-        <p>Tell us about your salon or spa and we'll send a free, no-pressure quote within one business day.</p>
-        <a href="index.html#contact" class="btn btn-primary" data-cursor>Get my free quote →</a>
-        <div class="related" style="justify-content:center">
-          <a href="small-business-web-design.html" data-cursor>Small business</a>
-          <a href="fitness-web-design.html" data-cursor>Fitness</a>
-          <a href="healthcare-web-design.html" data-cursor>Healthcare</a>
-        </div>
+        <h2>Let&rsquo;s fill your calendar.</h2>
+        <p>Tell us about your salon or spa and we&rsquo;ll send a free, no-pressure quote within one business day.</p>
+        <a href="quote.html" class="btn btn-primary" data-cursor>Get my free quote &rarr;</a>
+        <div class="related" style="justify-content:center"><a href="fitness-web-design.html" data-cursor>Fitness</a><a href="healthcare-web-design.html" data-cursor>Healthcare</a><a href="small-business-web-design.html" data-cursor>Small business</a></div>
       </div>
     </div>
   </section>
@@ -248,14 +235,14 @@
           <a href="index.html#work" data-cursor>Portfolio</a>
           <a href="index.html#pricing" data-cursor>Pricing</a>
           <a href="index.html#faq" data-cursor>FAQ</a>
-          <a href="index.html#contact" data-cursor>Get a quote</a>
+          <a href="quote.html" data-cursor>Get a quote</a>
         </nav>
       </div>
     </div>
     <div class="foot-word" aria-hidden="true">ocarina</div>
     <div class="foot-bottom">
-      <span>© 2026 Ocarina · ocarina.digital</span>
-      <span>Web design studio</span>
+      <span>© 2026 ocarina · ocarina.digital</span>
+      <span>a web design studio</span>
     </div>
   </footer>
 

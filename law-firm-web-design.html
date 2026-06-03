@@ -23,7 +23,9 @@
 <meta name="twitter:description" content="Credible, fast websites for attorneys and law firms that turn searches into consultations." />
 <meta name="twitter:image" content="https://ocarina.digital/og-image.png" />
 
-<link rel="icon" id="favicon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237afcff'/%3E%3Cstop offset='.5' stop-color='%23a78bfa'/%3E%3Cstop offset='1' stop-color='%23ff7ad9'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3C/svg%3E" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" media="print" onload="this.media='all'" />
@@ -55,9 +57,11 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "What makes a good law firm website?", "acceptedAnswer": { "@type": "Answer", "text": "Credibility and clarity. A strong law firm site quickly conveys trust, lists practice areas plainly, makes attorney credentials and results easy to find, and gives prospective clients an obvious way to request a consultation." } },
-    { "@type": "Question", "name": "Can you help my law firm get found on Google?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We build in technical SEO and clean structure for your practice areas so the right clients can find you, and we can create dedicated pages for each practice area to improve visibility." } },
-    { "@type": "Question", "name": "How much does a law firm website cost?", "acceptedAnswer": { "@type": "Answer", "text": "Most law firm websites start around $1,500 and scale with the number of practice-area pages and attorney profiles. You get a fixed quote up front." } }
+    { "@type": "Question", "name": "How do I get more consultations from my site?", "acceptedAnswer": { "@type": "Answer", "text": "Make reaching out effortless and reassuring: clear practice areas, strong attorney bios, prominent click-to-call and consultation requests, and optional live chat. Responding first wins a large share of legal clients, so we build for speed." } },
+    { "@type": "Question", "name": "Can I show case results and testimonials?", "acceptedAnswer": { "@type": "Answer", "text": "Often, within limits. Attorney advertising rules vary by state bar — on testimonials, results, and disclaimers. We build the site to accommodate your jurisdiction’s requirements and work from your firm’s guidance." } },
+    { "@type": "Question", "name": "Will the intake forms be secure and confidential?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We build privacy-minded intake forms with appropriate disclaimers, and can integrate with intake tools like Clio Grow so inquiries reach the right person securely." } },
+    { "@type": "Question", "name": "Can you help me rank for my practice areas?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Practice-area pages, local SEO, and high-intent content help you rank for the specific cases and jurisdictions you want." } },
+    { "@type": "Question", "name": "How much does a law firm website cost?", "acceptedAnswer": { "@type": "Answer", "text": "Most start around $1,500 and scale with the number of practice areas, attorneys, and integrations. You get a fixed quote up front." } }
   ]
 }
 </script>
@@ -74,6 +78,7 @@
   <nav id="nav">
     <a href="index.html" class="logo" data-cursor><span class="gem"></span>ocarina</a>
     <div class="nav-links" id="navLinks">
+      <a href="index.html" data-cursor>Home</a>
       <div class="nav-item has-menu">
         <a href="index.html#services" data-cursor>Services</a>
         <div class="nav-menu">
@@ -107,7 +112,7 @@
     </div>
     <span class="nav-div" aria-hidden="true"></span>
     <div class="nav-right">
-      <a href="index.html#contact" class="nav-cta" data-cursor>Get a quote</a>
+      <a href="quote.html" class="nav-cta" data-cursor>Get a quote</a>
       <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </nav>
@@ -119,7 +124,7 @@
       <h1 class="reveal">Law firm websites that win clients' trust.</h1>
       <p class="lede reveal">When someone needs a lawyer, they're anxious and they're comparing. Your website has seconds to signal that your firm is credible, capable, and the safe choice. Ocarina builds polished, fast websites for attorneys and law firms that clearly present your practice areas and results, and make requesting a consultation effortless.</p>
       <div class="hero-actions reveal">
-        <a href="index.html#contact" class="btn btn-primary" data-cursor>Get my free quote →</a>
+        <a href="quote.html" class="btn btn-primary" data-cursor>Get my free quote →</a>
         <a href="https://davidnaumannlaw.com" target="_blank" rel="noopener" class="btn btn-ghost" data-cursor>See a law firm site we built</a>
       </div>
     </div>
@@ -127,43 +132,45 @@
 
   <section>
     <div class="wrap prose">
-      <h2 class="reveal">Designed to convert anxious searchers into consultations</h2>
-      <p class="reveal">Legal clients buy on trust. We lead with the signals that earn it, experience, results, credentials, and clear answers, then remove every obstacle between a worried prospect and a phone call.</p>
-      <div class="feature-grid reveal">
-        <div class="feature"><h3>Instant credibility</h3><p>Professional design and trust signals that reassure prospective clients fast.</p></div>
-        <div class="feature"><h3>Clear practice areas</h3><p>Dedicated, well-structured pages for each area of law you handle.</p></div>
-        <div class="feature"><h3>Easy consultations</h3><p>Prominent calls to action and forms that route inquiries straight to you.</p></div>
-        <div class="feature"><h3>Found on Google</h3><p>Technical SEO and practice-area pages so the right clients find you.</p></div>
-      </div>
+      <h2 class="reveal">People hire the firm that feels both capable and human</h2>
+      <p class="lead reveal">Someone looking for a lawyer is usually stressed, often urgent, and always wary. They are weighing competence against approachability, and they decide fast &mdash; frequently choosing the firm that responds first. Your website has to do two things at once: signal real authority, and make reaching out feel easy and safe.</p>
+      <ul class="reveal"><li>No clear practice areas, so a visitor cannot tell if you handle their problem</li><li>Thin attorney bios that fail to establish credibility and trust</li><li>A slow, formal intake process when prospects want to talk now</li><li>Generic &ldquo;lawyer template&rdquo; design that signals nothing distinctive</li></ul>
+    </div>
+  </section>
 
-      <h2 class="reveal">Proven with real firms</h2>
-      <p class="reveal">We rebuilt the website for David Naumann &amp; Associates, and new client leads grew after launch. That's the goal for every legal site: a design that finally matches the quality of the firm's work. Need ongoing updates? Our <a href="website-redesign.html">redesign and care</a> service keeps your site current, and most firms use our core <a href="business-website-design.html">business website design</a>.</p>
+  <section>
+    <div class="wrap">
+      <div class="head reveal"><h2>What turns a visitor into a consultation</h2><p>Authority and accessibility, balanced &mdash; and built to convert intake.</p></div>
+      <div class="feature-grid reveal"><div class="feature"><h3>Clear practice areas</h3><p>Plain-language pages for each area you practice, so the right clients self-identify fast.</p></div><div class="feature"><h3>Attorney credibility</h3><p>Substantial bios &mdash; credentials, bar admissions, results, and the human behind them.</p></div><div class="feature"><h3>Frictionless intake</h3><p>Consultation requests, click-to-call, and optional live chat so prospects reach you in the moment.</p></div><div class="feature"><h3>Trust signals</h3><p>Awards, ratings (Avvo, Super Lawyers), and testimonials where your jurisdiction permits.</p></div><div class="feature"><h3>Built to be found</h3><p>Local SEO and practice-area content that ranks for high-intent legal searches.</p></div><div class="feature"><h3>Confidential by design</h3><p>Secure, privacy-minded intake forms with appropriate disclaimers.</p></div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap prose">
+      <h2 class="reveal">Authority that converts</h2>
+      <p class="reveal">From a solo practitioner to a multi-partner firm, we build around credibility and intake. A typical build includes:</p>
+      <ul class="reveal"><li>Practice-area and attorney pages written for clients and for search</li><li>Consultation intake, click-to-call, and optional live chat or chatbot</li><li>Trust signals &mdash; ratings, awards, testimonials &mdash; placed to reassure</li><li>Local and practice-area SEO for the cases you want</li><li>Secure intake forms with the disclaimers your jurisdiction requires</li></ul>
+      <p class="reveal" style="margin-top:34px"><strong>Platforms we build on &amp; integrate</strong></p>
+      <div class="toolset reveal"><span>Clio</span><span>Clio Grow</span><span>Calendly</span><span>Avvo</span><span>Google Business Profile</span></div>
+      <div class="note reveal"><b>A note on bar compliance:</b> attorney advertising is governed by your state bar&rsquo;s rules &mdash; on testimonials, results, disclaimers, and more. We build to accommodate those requirements and work from your guidance, but we are your web partner, not your ethics counsel; final review of advertising content should sit with the firm.</div>
     </div>
   </section>
 
   <section id="faq">
     <div class="wrap">
       <div class="kick reveal">FAQ</div>
-      <div class="head reveal"><h2>Law firm <span class="opal-text">questions.</span></h2></div>
-      <div class="faq reveal">
-        <details><summary>What makes a good law firm website?</summary><div class="a">Credibility and clarity. A strong law firm site quickly conveys trust, lists practice areas plainly, makes attorney credentials and results easy to find, and gives prospective clients an obvious way to request a consultation.</div></details>
-        <details><summary>Can you help my law firm get found on Google?</summary><div class="a">Yes. We build in technical SEO and clean structure for your practice areas so the right clients can find you, and we can create dedicated pages for each practice area to improve visibility.</div></details>
-        <details><summary>How much does a law firm website cost?</summary><div class="a">Most law firm websites start around $1,500 and scale with the number of practice-area pages and attorney profiles. You get a fixed quote up front.</div></details>
-      </div>
+      <div class="head reveal"><h2>Law Firm <span class="opal-text">questions.</span></h2></div>
+      <div class="faq reveal"><details><summary>How do I get more consultations from my site?</summary><div class="a">Make reaching out effortless and reassuring: clear practice areas, strong attorney bios, prominent click-to-call and consultation requests, and optional live chat. Responding first wins a large share of legal clients, so we build for speed.</div></details><details><summary>Can I show case results and testimonials?</summary><div class="a">Often, within limits. Attorney advertising rules vary by state bar &mdash; on testimonials, results, and disclaimers. We build the site to accommodate your jurisdiction&rsquo;s requirements and work from your firm&rsquo;s guidance.</div></details><details><summary>Will the intake forms be secure and confidential?</summary><div class="a">Yes. We build privacy-minded intake forms with appropriate disclaimers, and can integrate with intake tools like Clio Grow so inquiries reach the right person securely.</div></details><details><summary>Can you help me rank for my practice areas?</summary><div class="a">Yes. Practice-area pages, local SEO, and high-intent content help you rank for the specific cases and jurisdictions you want.</div></details><details><summary>How much does a law firm website cost?</summary><div class="a">Most start around $1,500 and scale with the number of practice areas, attorneys, and integrations. You get a fixed quote up front.</div></details></div>
     </div>
   </section>
 
   <section>
     <div class="wrap">
       <div class="cta-band reveal">
-        <h2>Let's grow your firm's caseload.</h2>
-        <p>Tell us about your practice and we'll send a free, no-pressure quote within one business day.</p>
-        <a href="index.html#contact" class="btn btn-primary" data-cursor>Get my free quote →</a>
-        <div class="related" style="justify-content:center">
-          <a href="business-website-design.html" data-cursor>Business websites</a>
-          <a href="small-business-web-design.html" data-cursor>Small business</a>
-          <a href="healthcare-web-design.html" data-cursor>Healthcare</a>
-        </div>
+        <h2>Let&rsquo;s turn searches into consultations.</h2>
+        <p>Tell us about your firm and we&rsquo;ll send a free, no-pressure quote within one business day.</p>
+        <a href="quote.html" class="btn btn-primary" data-cursor>Get my free quote &rarr;</a>
+        <div class="related" style="justify-content:center"><a href="healthcare-web-design.html" data-cursor>Healthcare</a><a href="real-estate-web-design.html" data-cursor>Real estate</a><a href="small-business-web-design.html" data-cursor>Small business</a></div>
       </div>
     </div>
   </section>
@@ -206,14 +213,14 @@
           <a href="index.html#work" data-cursor>Portfolio</a>
           <a href="index.html#pricing" data-cursor>Pricing</a>
           <a href="index.html#faq" data-cursor>FAQ</a>
-          <a href="index.html#contact" data-cursor>Get a quote</a>
+          <a href="quote.html" data-cursor>Get a quote</a>
         </nav>
       </div>
     </div>
     <div class="foot-word" aria-hidden="true">ocarina</div>
     <div class="foot-bottom">
-      <span>© 2026 Ocarina · ocarina.digital</span>
-      <span>Web design studio</span>
+      <span>© 2026 ocarina · ocarina.digital</span>
+      <span>a web design studio</span>
     </div>
   </footer>
 

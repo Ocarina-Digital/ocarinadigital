@@ -23,7 +23,9 @@
 <meta name="twitter:description" content="Fast websites for auto repair shops, dealers, and detailers with service booking. Get a free quote." />
 <meta name="twitter:image" content="https://ocarina.digital/og-image.png" />
 
-<link rel="icon" id="favicon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237afcff'/%3E%3Cstop offset='.5' stop-color='%23a78bfa'/%3E%3Cstop offset='1' stop-color='%23ff7ad9'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3C/svg%3E" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" media="print" onload="this.media='all'" />
@@ -77,30 +79,11 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Can customers book a service online?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. We add appointment requests or integrate your scheduling tool so customers can book or request a service directly from the site."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What should an auto shop website include?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Clear services, pricing or estimates, reviews, certifications, hours and location, and an easy way to book or call. We design around filling your schedule."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How much does an automotive website cost?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most auto shop and dealer websites start around $1,500, depending on features and inventory. You get a fixed quote up front."
-      }
-    }
+    { "@type": "Question", "name": "Can customers book service online?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We integrate your scheduler (Shopmonkey, Tekmetric, Shop-Ware, or your DMS) so drivers book service appointments without calling." } },
+    { "@type": "Question", "name": "I run a dealership — can you handle inventory?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We build fast, searchable, mobile-friendly inventory with a real-time feed from your DMS and lead capture on every vehicle." } },
+    { "@type": "Question", "name": "How do I get more reviews and trust?", "acceptedAnswer": { "@type": "Answer", "text": "We surface your best Google reviews where they count and set up a simple review-generation flow, because for automotive, trust is the whole game." } },
+    { "@type": "Question", "name": "Can you feature specials and coupons?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We make current offers easy to find and redeem — they are one of the biggest drivers of first visits." } },
+    { "@type": "Question", "name": "How much does an automotive website cost?", "acceptedAnswer": { "@type": "Answer", "text": "Service-shop sites typically start around $1,500; dealer sites with inventory run higher. You get a fixed quote up front." } }
   ]
 }
 </script>
@@ -117,6 +100,7 @@
   <nav id="nav">
     <a href="index.html" class="logo" data-cursor><span class="gem"></span>ocarina</a>
     <div class="nav-links" id="navLinks">
+      <a href="index.html" data-cursor>Home</a>
       <div class="nav-item has-menu">
         <a href="index.html#services" data-cursor>Services</a>
         <div class="nav-menu">
@@ -150,7 +134,7 @@
     </div>
     <span class="nav-div" aria-hidden="true"></span>
     <div class="nav-right">
-      <a href="index.html#contact" class="nav-cta" data-cursor>Get a quote</a>
+      <a href="quote.html" class="nav-cta" data-cursor>Get a quote</a>
       <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </nav>
@@ -162,7 +146,7 @@
       <h1 class="reveal">Automotive websites that drive bookings.</h1>
       <p class="lede reveal">Drivers choose the shop that looks trustworthy and is easy to reach. Ocarina builds fast, professional websites for auto repair shops, dealers, and detailers that present your services clearly, build confidence, and make booking a service or requesting a quote simple.</p>
       <div class="hero-actions reveal">
-        <a href="index.html#contact" class="btn btn-primary" data-cursor>Get my free quote →</a>
+        <a href="quote.html" class="btn btn-primary" data-cursor>Get my free quote →</a>
         <a href="index.html#work" class="btn btn-ghost" data-cursor>See our work</a>
       </div>
     </div>
@@ -170,16 +154,27 @@
 
   <section>
     <div class="wrap prose">
-      <h2 class="reveal">Built to keep your bays full</h2>
-      <p class="reveal">We lead with trust, services, reviews, and certifications, and make booking or calling effortless, so more visitors become appointments.</p>
-      <div class="feature-grid reveal">
-        <div class="feature"><h3>Service booking</h3><p>Appointment requests or scheduling so customers book online.</p></div>
-        <div class="feature"><h3>Services &amp; pricing</h3><p>Clear service lists that set expectations and reduce calls.</p></div>
-        <div class="feature"><h3>Trust signals</h3><p>Reviews, certifications, and warranties that build confidence.</p></div>
-        <div class="feature"><h3>Found locally</h3><p>Local SEO so nearby drivers find your shop first.</p></div>
-      </div>
-      <h2 class="reveal">For shops, dealers, and detailers</h2>
-      <p class="reveal">From independent repair shops to dealerships and detailing studios, we tailor the site to how you take work. Most shops use our <a href="small-business-web-design.html">small business web design</a> as a foundation.</p>
+      <h2 class="reveal">Drivers pick the shop that is easy to trust and easy to book</h2>
+      <p class="lead reveal">Whether it is an oil change, a brake job, or a new set of wheels, drivers research on their phone and decide on two things: do other people trust this place, and how painless is the next step? Automotive buyers are wary of being upsold, so the shops and dealers that win make the process transparent and the booking effortless.</p>
+      <ul class="reveal"><li>No online scheduling &mdash; booking a service means calling during work hours</li><li>No reviews, so a wary driver has no reason to trust you over the chain down the road</li><li>Specials and coupons buried, when they are exactly what drives the click</li><li>For dealers: inventory that is outdated, slow, or hard to search on mobile</li></ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="head reveal"><h2>What drives bookings and trust</h2><p>Transparent, review-forward, and easy to act on.</p></div>
+      <div class="feature-grid reveal"><div class="feature"><h3>Online service scheduling</h3><p>Shopmonkey, Tekmetric, or your DMS scheduler embedded so drivers book service any time.</p></div><div class="feature"><h3>Reviews that build trust</h3><p>Google reviews surfaced prominently &mdash; the deciding factor for a skeptical driver.</p></div><div class="feature"><h3>Specials &amp; coupons</h3><p>Current offers front and center, with clear redemption, to drive the first visit.</p></div><div class="feature"><h3>Inventory that is fast</h3><p>For dealers, searchable, mobile-friendly inventory with a real-time feed and lead capture.</p></div><div class="feature"><h3>Services, made clear</h3><p>Plain-language service pages that reduce phone questions and pre-qualify jobs.</p></div><div class="feature"><h3>Found locally</h3><p>Local SEO and Google Business Profile for &ldquo;mechanic near me&rdquo; and &ldquo;tire shop near me.&rdquo;</p></div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap prose">
+      <h2 class="reveal">From search to service bay</h2>
+      <p class="reveal">Repair shop, dealership, or detailer &mdash; we build around the booking or the lead. A typical build includes:</p>
+      <ul class="reveal"><li>A mobile-first site with online scheduling or inventory search front and center</li><li>Service and specials pages that answer questions and drive visits</li><li>Google Business Profile optimization and a review-generation plan</li><li>Inventory feed and lead capture for dealers, or booking integration for shops</li><li>Local SEO and schema for each service and location</li></ul>
+      <p class="reveal" style="margin-top:34px"><strong>Platforms we build on &amp; integrate</strong></p>
+      <div class="toolset reveal"><span>Shopmonkey</span><span>Tekmetric</span><span>Shop-Ware</span><span>DealerSocket</span><span>Google Business Profile</span></div>
+      
     </div>
   </section>
 
@@ -187,25 +182,17 @@
     <div class="wrap">
       <div class="kick reveal">FAQ</div>
       <div class="head reveal"><h2>Automotive <span class="opal-text">questions.</span></h2></div>
-      <div class="faq reveal">
-        <details><summary>Can customers book a service online?</summary><div class="a">Yes. We add appointment requests or integrate your scheduling tool so customers can book or request a service directly from the site.</div></details>
-        <details><summary>What should an auto shop website include?</summary><div class="a">Clear services, pricing or estimates, reviews, certifications, hours and location, and an easy way to book or call. We design around filling your schedule.</div></details>
-        <details><summary>How much does an automotive website cost?</summary><div class="a">Most auto shop and dealer websites start around $1,500, depending on features and inventory. You get a fixed quote up front.</div></details>
-      </div>
+      <div class="faq reveal"><details><summary>Can customers book service online?</summary><div class="a">Yes. We integrate your scheduler (Shopmonkey, Tekmetric, Shop-Ware, or your DMS) so drivers book service appointments without calling.</div></details><details><summary>I run a dealership &mdash; can you handle inventory?</summary><div class="a">Yes. We build fast, searchable, mobile-friendly inventory with a real-time feed from your DMS and lead capture on every vehicle.</div></details><details><summary>How do I get more reviews and trust?</summary><div class="a">We surface your best Google reviews where they count and set up a simple review-generation flow, because for automotive, trust is the whole game.</div></details><details><summary>Can you feature specials and coupons?</summary><div class="a">Yes. We make current offers easy to find and redeem &mdash; they are one of the biggest drivers of first visits.</div></details><details><summary>How much does an automotive website cost?</summary><div class="a">Service-shop sites typically start around $1,500; dealer sites with inventory run higher. You get a fixed quote up front.</div></details></div>
     </div>
   </section>
 
   <section>
     <div class="wrap">
       <div class="cta-band reveal">
-        <h2>Let's fill your schedule.</h2>
-        <p>Tell us about your shop and we'll send a free, no-pressure quote within one business day.</p>
-        <a href="index.html#contact" class="btn btn-primary" data-cursor>Get my free quote →</a>
-        <div class="related" style="justify-content:center">
-          <a href="contractor-web-design.html" data-cursor>Contractors</a>
-          <a href="small-business-web-design.html" data-cursor>Small business</a>
-          <a href="business-website-design.html" data-cursor>Business websites</a>
-        </div>
+        <h2>Let&rsquo;s keep your bays full.</h2>
+        <p>Tell us about your shop or dealership and we&rsquo;ll send a free, no-pressure quote within one business day.</p>
+        <a href="quote.html" class="btn btn-primary" data-cursor>Get my free quote &rarr;</a>
+        <div class="related" style="justify-content:center"><a href="contractor-web-design.html" data-cursor>Trades &amp; contractors</a><a href="small-business-web-design.html" data-cursor>Small business</a><a href="retail-ecommerce-web-design.html" data-cursor>Retail &amp; e-commerce</a></div>
       </div>
     </div>
   </section>
@@ -248,14 +235,14 @@
           <a href="index.html#work" data-cursor>Portfolio</a>
           <a href="index.html#pricing" data-cursor>Pricing</a>
           <a href="index.html#faq" data-cursor>FAQ</a>
-          <a href="index.html#contact" data-cursor>Get a quote</a>
+          <a href="quote.html" data-cursor>Get a quote</a>
         </nav>
       </div>
     </div>
     <div class="foot-word" aria-hidden="true">ocarina</div>
     <div class="foot-bottom">
-      <span>© 2026 Ocarina · ocarina.digital</span>
-      <span>Web design studio</span>
+      <span>© 2026 ocarina · ocarina.digital</span>
+      <span>a web design studio</span>
     </div>
   </footer>
 

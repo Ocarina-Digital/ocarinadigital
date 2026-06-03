@@ -23,7 +23,9 @@
 <meta name="twitter:description" content="Moving, accessible websites for nonprofits with easy donate and sign-up. Get a free quote." />
 <meta name="twitter:image" content="https://ocarina.digital/og-image.png" />
 
-<link rel="icon" id="favicon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237afcff'/%3E%3Cstop offset='.5' stop-color='%23a78bfa'/%3E%3Cstop offset='1' stop-color='%23ff7ad9'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3C/svg%3E" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" media="print" onload="this.media='all'" />
@@ -77,30 +79,11 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Can you add online donations to our website?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. We integrate your donation platform or payment processor and design clear, prominent donate calls to action throughout the site."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What should a nonprofit website include?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "A compelling story and mission, your impact and programs, ways to give or get involved, transparency and trust signals, and an easy donate button. We design around action."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How much does a nonprofit website cost?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most nonprofit websites start around $1,500, scaling with pages and integrations. You get a fixed quote up front, and we're happy to work with mission budgets."
-      }
-    }
+    { "@type": "Question", "name": "What is the most important thing on a nonprofit site?", "acceptedAnswer": { "@type": "Answer", "text": "A frictionless donation flow paired with real impact storytelling. We lead with the difference you make, then make giving — especially recurring giving — take as few taps as possible." } },
+    { "@type": "Question", "name": "Can you set up recurring donations?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We design monthly giving into the donation flow using Donorbox, Givebutter, Stripe, or Classy. Sustaining donors are the most valuable supporters you can build." } },
+    { "@type": "Question", "name": "Can supporters volunteer or sign up from the site?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We add simple volunteer and newsletter sign-ups, and can spin up campaign pages for appeals, galas, and giving days like GivingTuesday." } },
+    { "@type": "Question", "name": "Do nonprofits get any discount?", "acceptedAnswer": { "@type": "Answer", "text": "Tell us about your organization and budget — we work with you. Mission-driven groups are exactly who we like building for." } },
+    { "@type": "Question", "name": "How much does a nonprofit website cost?", "acceptedAnswer": { "@type": "Answer", "text": "Most start around $1,500 and scale with donation and CRM integrations and the depth of content. You get a fixed quote up front." } }
   ]
 }
 </script>
@@ -117,6 +100,7 @@
   <nav id="nav">
     <a href="index.html" class="logo" data-cursor><span class="gem"></span>ocarina</a>
     <div class="nav-links" id="navLinks">
+      <a href="index.html" data-cursor>Home</a>
       <div class="nav-item has-menu">
         <a href="index.html#services" data-cursor>Services</a>
         <div class="nav-menu">
@@ -150,7 +134,7 @@
     </div>
     <span class="nav-div" aria-hidden="true"></span>
     <div class="nav-right">
-      <a href="index.html#contact" class="nav-cta" data-cursor>Get a quote</a>
+      <a href="quote.html" class="nav-cta" data-cursor>Get a quote</a>
       <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </nav>
@@ -162,7 +146,7 @@
       <h1 class="reveal">Nonprofit websites that move people to act.</h1>
       <p class="lede reveal">Your mission deserves a website that tells your story and makes supporting you easy. Ocarina builds moving, accessible websites for nonprofits and organizations that turn visitors into donors, volunteers, and advocates, with donate and sign-up always within reach.</p>
       <div class="hero-actions reveal">
-        <a href="index.html#contact" class="btn btn-primary" data-cursor>Get my free quote →</a>
+        <a href="quote.html" class="btn btn-primary" data-cursor>Get my free quote →</a>
         <a href="index.html#work" class="btn btn-ghost" data-cursor>See our work</a>
       </div>
     </div>
@@ -170,16 +154,27 @@
 
   <section>
     <div class="wrap prose">
-      <h2 class="reveal">Built to advance your mission</h2>
-      <p class="reveal">We lead with your story and impact, then remove every obstacle between a supporter and the action that helps, donating, volunteering, or signing up.</p>
-      <div class="feature-grid reveal">
-        <div class="feature"><h3>Easy donations</h3><p>Clear donate calls to action and integrations with your tools.</p></div>
-        <div class="feature"><h3>Story-driven</h3><p>Design that communicates your mission, impact, and need.</p></div>
-        <div class="feature"><h3>Volunteer sign-up</h3><p>Forms and pages that turn interest into action.</p></div>
-        <div class="feature"><h3>Accessible</h3><p>Inclusive, mobile-friendly, and fast for every supporter.</p></div>
-      </div>
-      <h2 class="reveal">For causes and organizations of every size</h2>
-      <p class="reveal">From grassroots causes to established organizations and associations, we tailor the site to how you raise support. Smaller organizations often start with our <a href="small-business-web-design.html">small business web design</a>; larger ones with custom needs may want our <a href="enterprise-web-design.html">enterprise web design</a>.</p>
+      <h2 class="reveal">People give to a story, then they give again to a system</h2>
+      <p class="lead reveal">Donors and volunteers act on emotion and stay for trust. Your website has to do both: move someone with the difference you make, then make giving or signing up so frictionless that the impulse becomes action. Most nonprofit sites win the heart and then lose the gift at a clunky donation form.</p>
+      <ul class="reveal"><li>A donation flow with too many steps, or that kicks people to an off-brand page</li><li>No recurring-gift option &mdash; the single biggest driver of sustainable funding</li><li>Impact told in numbers no one feels, instead of stories they remember</li><li>Volunteer and email sign-ups hidden instead of invited</li></ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="head reveal"><h2>What turns visitors into supporters</h2><p>Story-led, trust-building, and engineered for the gift.</p></div>
+      <div class="feature-grid reveal"><div class="feature"><h3>Frictionless donations</h3><p>Donorbox, Givebutter, or Stripe embedded with one-tap amounts and Apple/Google Pay &mdash; fewer steps, more gifts.</p></div><div class="feature"><h3>Recurring giving</h3><p>Monthly-gift options designed in, because sustaining donors are the lifeblood of funding.</p></div><div class="feature"><h3>Impact storytelling</h3><p>Stories, photography, and outcomes that make the mission felt, not just stated.</p></div><div class="feature"><h3>Volunteer &amp; email capture</h3><p>Simple sign-ups that grow your base of people and recurring support.</p></div><div class="feature"><h3>Transparency &amp; trust</h3><p>Financials, ratings, and accountability signals that reassure first-time donors.</p></div><div class="feature"><h3>Campaigns &amp; events</h3><p>Landing pages for appeals, galas, and giving days that you can spin up fast.</p></div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap prose">
+      <h2 class="reveal">Designed to move people to give</h2>
+      <p class="reveal">For grassroots groups and established nonprofits alike, we build around the gift and the relationship. A typical build includes:</p>
+      <ul class="reveal"><li>A home page that leads with impact and an obvious, frictionless way to give</li><li>Donation and recurring-gift integration with Donorbox, Givebutter, or Stripe</li><li>Volunteer, newsletter, and event sign-ups to grow your community</li><li>Impact and transparency pages that build donor confidence</li><li>Campaign landing pages for appeals and giving days</li></ul>
+      <p class="reveal" style="margin-top:34px"><strong>Platforms we build on &amp; integrate</strong></p>
+      <div class="toolset reveal"><span>Donorbox</span><span>Givebutter</span><span>Stripe</span><span>Classy</span><span>DonorPerfect</span><span>Mailchimp</span></div>
+      
     </div>
   </section>
 
@@ -187,25 +182,17 @@
     <div class="wrap">
       <div class="kick reveal">FAQ</div>
       <div class="head reveal"><h2>Nonprofit <span class="opal-text">questions.</span></h2></div>
-      <div class="faq reveal">
-        <details><summary>Can you add online donations to our website?</summary><div class="a">Yes. We integrate your donation platform or payment processor and design clear, prominent donate calls to action throughout the site.</div></details>
-        <details><summary>What should a nonprofit website include?</summary><div class="a">A compelling story and mission, your impact and programs, ways to give or get involved, transparency and trust signals, and an easy donate button. We design around action.</div></details>
-        <details><summary>How much does a nonprofit website cost?</summary><div class="a">Most nonprofit websites start around $1,500, scaling with pages and integrations. You get a fixed quote up front, and we're happy to work with mission budgets.</div></details>
-      </div>
+      <div class="faq reveal"><details><summary>What is the most important thing on a nonprofit site?</summary><div class="a">A frictionless donation flow paired with real impact storytelling. We lead with the difference you make, then make giving &mdash; especially recurring giving &mdash; take as few taps as possible.</div></details><details><summary>Can you set up recurring donations?</summary><div class="a">Yes. We design monthly giving into the donation flow using Donorbox, Givebutter, Stripe, or Classy. Sustaining donors are the most valuable supporters you can build.</div></details><details><summary>Can supporters volunteer or sign up from the site?</summary><div class="a">Yes. We add simple volunteer and newsletter sign-ups, and can spin up campaign pages for appeals, galas, and giving days like GivingTuesday.</div></details><details><summary>Do nonprofits get any discount?</summary><div class="a">Tell us about your organization and budget &mdash; we work with you. Mission-driven groups are exactly who we like building for.</div></details><details><summary>How much does a nonprofit website cost?</summary><div class="a">Most start around $1,500 and scale with donation and CRM integrations and the depth of content. You get a fixed quote up front.</div></details></div>
     </div>
   </section>
 
   <section>
     <div class="wrap">
       <div class="cta-band reveal">
-        <h2>Let's advance your mission.</h2>
-        <p>Tell us about your organization and we'll send a free, no-pressure quote within one business day.</p>
-        <a href="index.html#contact" class="btn btn-primary" data-cursor>Get my free quote →</a>
-        <div class="related" style="justify-content:center">
-          <a href="small-business-web-design.html" data-cursor>Small business</a>
-          <a href="education-web-design.html" data-cursor>Education</a>
-          <a href="healthcare-web-design.html" data-cursor>Healthcare</a>
-        </div>
+        <h2>Let&rsquo;s grow your support.</h2>
+        <p>Tell us about your mission and we&rsquo;ll send a free, no-pressure quote within one business day.</p>
+        <a href="quote.html" class="btn btn-primary" data-cursor>Get my free quote &rarr;</a>
+        <div class="related" style="justify-content:center"><a href="education-web-design.html" data-cursor>Education</a><a href="healthcare-web-design.html" data-cursor>Healthcare</a><a href="small-business-web-design.html" data-cursor>Small business</a></div>
       </div>
     </div>
   </section>
@@ -248,14 +235,14 @@
           <a href="index.html#work" data-cursor>Portfolio</a>
           <a href="index.html#pricing" data-cursor>Pricing</a>
           <a href="index.html#faq" data-cursor>FAQ</a>
-          <a href="index.html#contact" data-cursor>Get a quote</a>
+          <a href="quote.html" data-cursor>Get a quote</a>
         </nav>
       </div>
     </div>
     <div class="foot-word" aria-hidden="true">ocarina</div>
     <div class="foot-bottom">
-      <span>© 2026 Ocarina · ocarina.digital</span>
-      <span>Web design studio</span>
+      <span>© 2026 ocarina · ocarina.digital</span>
+      <span>a web design studio</span>
     </div>
   </footer>
 

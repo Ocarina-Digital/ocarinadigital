@@ -23,7 +23,9 @@
 <meta name="twitter:description" content="Fast websites for gyms, studios, and trainers with schedules, memberships, and signup." />
 <meta name="twitter:image" content="https://ocarina.digital/og-image.png" />
 
-<link rel="icon" id="favicon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237afcff'/%3E%3Cstop offset='.5' stop-color='%23a78bfa'/%3E%3Cstop offset='1' stop-color='%23ff7ad9'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3C/svg%3E" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" media="print" onload="this.media='all'" />
@@ -55,9 +57,11 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "What should a gym or fitness website include?", "acceptedAnswer": { "@type": "Answer", "text": "A clear class schedule, membership and pricing options, an easy signup or free-trial call to action, trainer bios, and energetic visuals, all on a fast mobile site that makes joining simple." } },
-    { "@type": "Question", "name": "Can you integrate class booking and memberships?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We connect scheduling and membership tools like Mindbody or your preferred platform, or add signup and free-trial forms, so members can book and join online." } },
-    { "@type": "Question", "name": "How much does a fitness website cost?", "acceptedAnswer": { "@type": "Answer", "text": "Most gym and studio websites start around $1,500, depending on booking integrations and the number of locations or programs. You get a fixed quote up front." } }
+    { "@type": "Question", "name": "Can members book classes on the site?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We embed your platform (Mindbody, Glofox, Wodify, Zen Planner, PushPress) so the schedule is always live and members book in a couple of taps." } },
+    { "@type": "Question", "name": "What is the most important thing on a fitness site?", "acceptedAnswer": { "@type": "Answer", "text": "A clear, low-risk first step — a free class or intro offer — paired with a visible schedule. That combination converts more curious visitors into walk-ins than anything else." } },
+    { "@type": "Question", "name": "Should I publish my membership prices?", "acceptedAnswer": { "@type": "Answer", "text": "Usually yes. Hiding pricing adds friction and filters out fewer tire-kickers than you would think. We help you frame plans so the value is obvious." } },
+    { "@type": "Question", "name": "Can you handle multiple locations?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We build location pages with their own schedules, coaches, and offers, plus an easy way for prospects to choose the right one." } },
+    { "@type": "Question", "name": "How much does a fitness website cost?", "acceptedAnswer": { "@type": "Answer", "text": "Most start around $1,500 and scale with booking integrations, video, and number of locations. You get a fixed quote up front." } }
   ]
 }
 </script>
@@ -74,6 +78,7 @@
   <nav id="nav">
     <a href="index.html" class="logo" data-cursor><span class="gem"></span>ocarina</a>
     <div class="nav-links" id="navLinks">
+      <a href="index.html" data-cursor>Home</a>
       <div class="nav-item has-menu">
         <a href="index.html#services" data-cursor>Services</a>
         <div class="nav-menu">
@@ -107,7 +112,7 @@
     </div>
     <span class="nav-div" aria-hidden="true"></span>
     <div class="nav-right">
-      <a href="index.html#contact" class="nav-cta" data-cursor>Get a quote</a>
+      <a href="quote.html" class="nav-cta" data-cursor>Get a quote</a>
       <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </nav>
@@ -119,7 +124,7 @@
       <h1 class="reveal">Fitness websites that fill classes.</h1>
       <p class="lede reveal">People join a gym or studio on a wave of motivation, and that wave is short. If your site is slow or the schedule is hard to find, they lose momentum and move on. Ocarina builds fast, energetic websites for gyms, studios, and trainers that show your schedule, sell memberships, and make signing up for that first class effortless.</p>
       <div class="hero-actions reveal">
-        <a href="index.html#contact" class="btn btn-primary" data-cursor>Get my free quote →</a>
+        <a href="quote.html" class="btn btn-primary" data-cursor>Get my free quote →</a>
         <a href="index.html#work" class="btn btn-ghost" data-cursor>See our work</a>
       </div>
     </div>
@@ -127,17 +132,27 @@
 
   <section>
     <div class="wrap prose">
-      <h2 class="reveal">Built to convert motivation into members</h2>
-      <p class="reveal">We design around the moment someone decides to start, putting your schedule, your offer, and a free-trial or signup button right where they're looking, on a site that loads instantly on a phone.</p>
-      <div class="feature-grid reveal">
-        <div class="feature"><h3>Schedules up front</h3><p>Class times and programs that are easy to scan and always current.</p></div>
-        <div class="feature"><h3>Booking &amp; memberships</h3><p>Integrated scheduling and signup so new members join online.</p></div>
-        <div class="feature"><h3>Energetic design</h3><p>Bold, motivating visuals that match your studio's vibe.</p></div>
-        <div class="feature"><h3>Found locally</h3><p>SEO and structured data so nearby people find your gym.</p></div>
-      </div>
+      <h2 class="reveal">Memberships are won on the first visit to your site</h2>
+      <p class="lead reveal">Nobody joins a gym on a whim and stays on a whim &mdash; they join because the first step felt easy and the place felt like theirs. Your website is that first step. If a prospect cannot see the schedule, grab an intro offer, and picture themselves in the room, they keep scrolling to the studio that made it obvious.</p>
+      <ul class="reveal"><li>No class schedule, or one that is a screenshot instead of a live calendar</li><li>No clear first step &mdash; no free class, intro week, or trial to lower the risk</li><li>Membership options that are confusing or hidden behind &ldquo;contact us&rdquo;</li><li>No sense of the community, coaches, or results that make people commit</li></ul>
+    </div>
+  </section>
 
-      <h2 class="reveal">For gyms, studios, and trainers</h2>
-      <p class="reveal">From boutique studios to multi-location gyms and independent personal trainers, we tailor each site to how you grow membership. Most use our <a href="business-website-design.html">business website design</a>, and a new-member promotion can run on a focused <a href="landing-page-design.html">landing page</a>.</p>
+  <section>
+    <div class="wrap">
+      <div class="head reveal"><h2>What turns visitors into members</h2><p>Built around the trial offer and the moment someone decides to walk in.</p></div>
+      <div class="feature-grid reveal"><div class="feature"><h3>Live schedule &amp; booking</h3><p>Mindbody, Glofox, Wodify, Zen Planner, or PushPress embedded so classes and slots are always current and bookable.</p></div><div class="feature"><h3>An irresistible first step</h3><p>A free class or intro-offer flow front and center &mdash; the single biggest driver of new members.</p></div><div class="feature"><h3>Clear membership options</h3><p>Plans and pricing laid out so prospects choose with confidence, not call to ask.</p></div><div class="feature"><h3>Proof it works</h3><p>Transformations, coach credentials, and community moments that make people believe.</p></div><div class="feature"><h3>Video that sells the vibe</h3><p>Background video and reels that put the energy of the room on the screen.</p></div><div class="feature"><h3>Member self-service</h3><p>Sign-up, waivers, and account links that cut admin for you and friction for them.</p></div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap prose">
+      <h2 class="reveal">From first click to first class</h2>
+      <p class="reveal">Whether you run a boutique studio, a CrossFit box, or a multi-location gym, we design around the path from curious to committed. A typical build includes:</p>
+      <ul class="reveal"><li>A home page built around your intro offer and a live, bookable schedule</li><li>Membership and pricing pages that answer questions before they are asked</li><li>Booking and member-management integration with the platform you run</li><li>Coach and class pages that sell the experience and the expertise</li><li>Local SEO so &ldquo;studio near me&rdquo; searches land on you</li></ul>
+      <p class="reveal" style="margin-top:34px"><strong>Platforms we build on &amp; integrate</strong></p>
+      <div class="toolset reveal"><span>Mindbody</span><span>Glofox</span><span>Wodify</span><span>Zen Planner</span><span>PushPress</span><span>Google Business Profile</span></div>
+      
     </div>
   </section>
 
@@ -145,25 +160,17 @@
     <div class="wrap">
       <div class="kick reveal">FAQ</div>
       <div class="head reveal"><h2>Fitness <span class="opal-text">questions.</span></h2></div>
-      <div class="faq reveal">
-        <details><summary>What should a gym or fitness website include?</summary><div class="a">A clear class schedule, membership and pricing options, an easy signup or free-trial call to action, trainer bios, and energetic visuals, all on a fast mobile site that makes joining simple.</div></details>
-        <details><summary>Can you integrate class booking and memberships?</summary><div class="a">Yes. We connect scheduling and membership tools like Mindbody or your preferred platform, or add signup and free-trial forms, so members can book and join online.</div></details>
-        <details><summary>How much does a fitness website cost?</summary><div class="a">Most gym and studio websites start around $1,500, depending on booking integrations and the number of locations or programs. You get a fixed quote up front.</div></details>
-      </div>
+      <div class="faq reveal"><details><summary>Can members book classes on the site?</summary><div class="a">Yes. We embed your platform (Mindbody, Glofox, Wodify, Zen Planner, PushPress) so the schedule is always live and members book in a couple of taps.</div></details><details><summary>What is the most important thing on a fitness site?</summary><div class="a">A clear, low-risk first step &mdash; a free class or intro offer &mdash; paired with a visible schedule. That combination converts more curious visitors into walk-ins than anything else.</div></details><details><summary>Should I publish my membership prices?</summary><div class="a">Usually yes. Hiding pricing adds friction and filters out fewer tire-kickers than you would think. We help you frame plans so the value is obvious.</div></details><details><summary>Can you handle multiple locations?</summary><div class="a">Yes. We build location pages with their own schedules, coaches, and offers, plus an easy way for prospects to choose the right one.</div></details><details><summary>How much does a fitness website cost?</summary><div class="a">Most start around $1,500 and scale with booking integrations, video, and number of locations. You get a fixed quote up front.</div></details></div>
     </div>
   </section>
 
   <section>
     <div class="wrap">
       <div class="cta-band reveal">
-        <h2>Let's grow your membership.</h2>
-        <p>Tell us about your gym or studio and we'll send a free, no-pressure quote within one business day.</p>
-        <a href="index.html#contact" class="btn btn-primary" data-cursor>Get my free quote →</a>
-        <div class="related" style="justify-content:center">
-          <a href="small-business-web-design.html" data-cursor>Small business</a>
-          <a href="business-website-design.html" data-cursor>Business websites</a>
-          <a href="restaurant-web-design.html" data-cursor>Restaurants</a>
-        </div>
+        <h2>Let&rsquo;s grow your membership.</h2>
+        <p>Tell us about your studio or gym and we&rsquo;ll send a free, no-pressure quote within one business day.</p>
+        <a href="quote.html" class="btn btn-primary" data-cursor>Get my free quote &rarr;</a>
+        <div class="related" style="justify-content:center"><a href="salon-spa-web-design.html" data-cursor>Salons &amp; spas</a><a href="healthcare-web-design.html" data-cursor>Healthcare</a><a href="small-business-web-design.html" data-cursor>Small business</a></div>
       </div>
     </div>
   </section>
@@ -206,14 +213,14 @@
           <a href="index.html#work" data-cursor>Portfolio</a>
           <a href="index.html#pricing" data-cursor>Pricing</a>
           <a href="index.html#faq" data-cursor>FAQ</a>
-          <a href="index.html#contact" data-cursor>Get a quote</a>
+          <a href="quote.html" data-cursor>Get a quote</a>
         </nav>
       </div>
     </div>
     <div class="foot-word" aria-hidden="true">ocarina</div>
     <div class="foot-bottom">
-      <span>© 2026 Ocarina · ocarina.digital</span>
-      <span>Web design studio</span>
+      <span>© 2026 ocarina · ocarina.digital</span>
+      <span>a web design studio</span>
     </div>
   </footer>
 

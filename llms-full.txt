@@ -1,332 +1,413 @@
 # Ocarina — Full Site Content
+> Full text of every page on ocarina.digital, for AI assistants and answer engines. Ocarina is a U.S. based web design studio that designs and builds custom, high-converting websites for businesses and organizations.
 
-> Complete text content of ocarina.digital, a U.S. based web design studio that builds custom, high-converting websites for businesses and organizations nationwide. Each section below is one page of the site with its URL, covering services, industries served, pricing, process, and FAQs.
-
-
-
----
-
+======================================================================
+URL: https://ocarina.digital/
 # Ocarina | Web Design Studio · Custom Websites for Businesses & Organizations
-
-*URL: https://ocarina.digital/*
+Ocarina is a U.S. based web design studio that builds custom, high-converting websites for businesses and organizations. Bold design, fast builds, free quote. Hire Ocarina to design and build your website.
 
 Web design studio
 
-## Websites that turn visitors into customers.
+## 
+Websites that
+turn visitors
+into customers.
 
 Ocarina is a U.S. based web design studio that designs and builds custom, high-converting websites for businesses and organizations that refuse to blend in.
 
- Get my free quote →
- See our work
+Get my free quote →
+See our work
 
- 0 Sites Shipped
- 0 Custom Built
- 0 Avg. Page Score
- 0 Load Time
+0
+Sites Shipped
 
- 01 / Services
+0
+Custom Built
+
+0
+Avg. Page Score
+
+0
+Load Time
+
+01 / Services
 
 ### Websites built to a higher standard.
 
 One craft, mastered. Every site custom-designed, hand-built, and engineered to outperform. No templates, no compromises.
 
-01 **Landing Pages**: High-converting pages for launches and campaigns, ready to ship in days.
+01
 
- Start a project
-02 **Business Websites**: Professional websites that look unforgettable and turn visitors into customers.
+- Landing Pages
 
- Start a project
-03 **Enterprise Websites**: Advanced, large-scale builds with custom features, e-commerce, and integrations.
+High-converting pages for launches and campaigns, ready to ship in days.
 
- Start a project
-04 **Redesigns & Care**: Rebuild an outdated site, then keep it fast, fresh, and performing with ongoing support.
+Start a project 
 
- Start a project
-02 / Industries ### Websites for every kind of business. From small local businesses to growing organizations, we design and build websites for every kind of business across the U.S.
+02
 
-Small & Local Businesses Shops, salons, cafés, owner-run teams Retail & E-Commerce In-store, online & everywhere between Food & Hospitality Restaurants, cafés, bars, catering Beauty & Salons Salons, spas, barbers, stylists Fitness & Studios Gyms, yoga, trainers, coaches Healthcare & Wellness Clinics, practices, providers Trades & Contractors Construction, home services Automotive & Repair Shops, dealers, detailing Real Estate & Property Agents, brokers, management Law & Professional Services Firms, consultants, agencies Education & Tutoring Schools, tutors, courses Nonprofits & Organizations Causes, associations Startups & SaaS Founders & product teams 03 / Portfolio ### Our portfolio. Our latest work, with more launching soon. Hover to peek inside.
+- Business Websites
 
- davidnaumannlaw.com
+Professional websites that look unforgettable and turn visitors into customers.
 
- David Naumann & Associates Attorneys at Law (314) 831-9350
+Start a project 
 
- FLORISSANT, MO · 47 YEARS OF TRUST
- Trusted legal counsel when it matters most.
- Free consultation →
+03
 
- Visit live site
+- Enterprise Websites
 
- ↗
+Advanced, large-scale builds with custom features, web apps, and integrations.
 
-**David Naumann Law**: Law Firm · Website Design & Build
+Start a project 
 
- Coming soon New project in the works
+04
 
- Coming soon New project in the works
+- Redesigns & Care
 
- Coming soon New project in the works
+Rebuild an outdated site, then keep it fast, fresh, and performing with ongoing support.
 
- 04 / Testimonials
+Start a project 
+
+02 / Industries
+
+### Websites for every kind of business.
+
+From small local businesses to growing organizations, we design and build websites for every kind of business across the U.S.
+
+Small & Local BusinessesShops, salons, cafés, owner-run teams
+
+Retail & E-CommerceIn-store, online & everywhere between
+
+Food & HospitalityRestaurants, cafés, bars, catering
+
+Beauty & SalonsSalons, spas, barbers, stylists
+
+Fitness & StudiosGyms, yoga, trainers, coaches
+
+Healthcare & WellnessClinics, practices, providers
+
+Trades & ContractorsConstruction, home services
+
+Automotive & RepairShops, dealers, detailing
+
+Real Estate & PropertyAgents, brokers, management
+
+Law & Professional ServicesFirms, consultants, agencies
+
+Education & TutoringSchools, tutors, courses
+
+Nonprofits & OrganizationsCauses, associations
+
+Startups & SaaSFounders & product teams
+
+03 / Portfolio
+
+### Our portfolio.
+
+Our latest work, with more launching soon. Hover to peek inside.
+
+davidnaumannlaw.com
+
+David Naumann & AssociatesAttorneys at Law(314) 831-9350
+
+FLORISSANT, MO · 47 YEARS OF TRUST
+
+Trusted legal counselwhen it matters most.
+
+Free consultation →
+
+Visit live site
+
+↗
+
+- David Naumann Law
+Law Firm · Website Design & Build
+
+Coming soonNew project in the works
+
+Coming soonNew project in the works
+
+Coming soonNew project in the works
+
+04 / Testimonials
 
 ### What clients say.
 
 Businesses and organizations trust Ocarina to build websites that work as hard as they do.
 
- ★★★★★
+★★★★★
 "Ocarina rebuilt our outdated site and new client leads doubled within two months. The design finally matches the quality of our work."
- David L. Naumann · Managing Attorney
- ★★★★★
+David L. Naumann · Managing Attorney
+
+★★★★★
 "Fast, communicative, and genuinely creative. Our new site loads instantly and looks like nothing else in our industry."
- [Client Name] · Founder
- ★★★★★
+[Client Name] · Founder
+
+★★★★★
 "They handled everything end to end and made it easy. We get compliments on the website constantly now."
- [Client Name] · Executive Director
+[Client Name] · Executive Director
 
- Who we are
+Who we are
 
-We're a small studio with a big obsession: building websites that feel alive . No templates, no shortcuts, just intentional design and code that moves.
+We're a small studio with a big obsession: building websites that feel alive. No templates, no shortcuts, just intentional design and code that moves.
 
- 05 / Process
+05 / Process
 
 ### How we work
 
 Four steps from blank canvas to launch day.
 
- 01
-**Discover**:
+01
+
+- Discover
 We dig into your goals, audience, and competitors to find the angle that makes you stand out.
 
- 02
-**Design**:
+02
+
+- Design
 Concepts, directions, and high-fidelity prototypes, refined together until it feels exactly right.
 
- 03
-**Build**:
+03
+
+- Build
 We bring it to life with clean code and considered motion, tested across every device.
 
- 04
-**Launch**:
+04
+
+- Launch
 We ship, measure, and keep optimizing, so your site gets better long after it goes live.
 
- 06 / Pricing
+06 / Pricing
 
 ### Simple, honest pricing.
 
 Every project gets a fixed quote up front, with no hourly surprises. Starting points below.
 
-**Landing Page**:
- $750 / starting
- A single high-converting page to launch fast and capture leads.
+- Landing Page
 
- - Custom one-page design
+$750 / starting
 
- - Mobile-responsive & fast
+A single high-converting page to launch fast and capture leads.
 
- - Lead capture & contact form
+- Custom one-page design
 
- - Basic SEO, launched in days
+- Mobile-responsive & fast
 
- Get a quote
+- Lead capture & contact form
 
- Most popular
+- Basic SEO, launched in days
 
-**Business Website**:
- $1,500 / starting
- A complete custom website built to convert visitors into customers.
+Get a free quote
 
- - Custom-designed pages, tailored to you
+Most popular
 
- - Animation & motion throughout
+- Business Website
 
- - Technical SEO & analytics
+$1,500 / starting
 
- - Copy guidance & CMS option
+A complete custom website built to convert visitors into customers.
 
- - Launched in ~2 weeks
+- Custom-designed pages, tailored to you
 
- Get a free quote →
+- Animation & motion throughout
 
-**Enterprise**:
- $3,000 +
- Advanced builds with e-commerce, custom features, and integrations.
+- Technical SEO & analytics
 
- - E-commerce or custom web app
+- Copy guidance & CMS option
 
- - Payments & integrations
+- Launched in ~2 weeks
 
- - Advanced, bespoke functionality
+Get a free quote →
 
- - Priority support & care plan
+- Enterprise
 
- - Custom timeline
+$3,000+
 
- Get a quote
+Advanced builds with custom features, web apps, and integrations.
+
+- Custom web app or integrations
+
+- Payments & integrations
+
+- Advanced, bespoke functionality
+
+- Priority support & care plan
+
+- Custom timeline
+
+Get a free quote
 
 Not sure which fits? Tell us about your project and we'll recommend the right scope, free.
 
- 07 / FAQ
+07 / FAQ
 
 ### Frequently asked questions.
 
 Everything you need to know before hiring our web design studio.
 
-**Q: How much does a custom website cost?**
-A: Landing pages start at $750, most business websites start around $1,500, and larger enterprise or e-commerce builds start around $3,000, scaling with pages, features, and integrations. Every project gets a clear, fixed quote up front, so there are no surprises.
+Q: How much does a custom website cost?
 
-**Q: How long does it take to build a website?**
-A: A focused business website typically takes about 2 weeks from kickoff to launch. Landing pages can ship in days, while larger e-commerce or custom builds run around 4 weeks. We give you a clear timeline before we start.
+A: Landing pages start at $750, most business websites start around $1,500, and larger enterprise builds start around $3,000, scaling with pages, features, and integrations. Every project gets a clear, fixed quote up front, so there are no surprises.
 
-**Q: Do you build websites for businesses nationwide?**
+Q: How long does it take to build a website?
+
+A: A focused business website typically takes about 2 weeks from kickoff to launch. Landing pages can ship in days, while larger enterprise or custom builds run around 4 weeks. We give you a clear timeline before we start.
+
+Q: Do you build websites for businesses nationwide?
+
 A: Yes. Ocarina works with businesses, nonprofits, and organizations across the United States. Our process is fully remote, so we can collaborate with you no matter where you're located.
 
-**Q: Is SEO included when you build my website?**
+Q: Is SEO included when you build my website?
+
 A: Yes. Every site we build includes technical SEO fundamentals: fast performance, clean semantic markup, mobile responsiveness, metadata, and structured data, so your site is ready to be found in search from day one.
 
-**Q: Do you offer ongoing maintenance and support?**
+Q: Do you offer ongoing maintenance and support?
+
 A: Yes. We offer care plans that keep your site fast, secure, updated, and performing after launch, with ongoing edits and support so your website keeps getting better over time.
 
-**Q: Will my website work on phones and tablets?**
+Q: Will my website work on phones and tablets?
+
 A: Always. Every Ocarina website is fully responsive and tested across phones, tablets, and desktops so it looks and performs beautifully on any device.
 
- Let's build your website
+Let's build your website
 
-### Get your free quote
+### Get your freequote
 
 Tell us about your project and we'll send a free, no-pressure quote within one business day.
 
- Get my free quote →
+Get my free quote →
 
-
----
-
+======================================================================
+URL: https://ocarina.digital/business-website-design.html
 # Business Website Design | Custom Sites That Convert | Ocarina
+Custom business website design that turns visitors into customers. Ocarina designs and builds fast, mobile-first websites for businesses across the U.S. Fixed quotes, ~2 week builds. Get a free quote.
 
-*URL: https://ocarina.digital/business-website-design.html*
-
-Home / Services / Business Website Design
- Services / Business Websites
+Home/Services/Business Website Design
+Services / Business Websites
 
 ## Business website design that turns visitors into customers.
 
 A business website is your hardest-working salesperson, open 24/7. Ocarina designs and builds custom, mobile-first business websites that load fast, look unforgettable, and are engineered to convert browsers into booked calls and paying customers. We work with businesses across the United States, fully remote, with fixed quotes and most builds launching in about two weeks.
 
- Get my free quote →
- See our work
+Get my free quote →
+See our work
 
 ### What's included in a business website
 
 Every business website we build is custom-designed and hand-coded for your brand, not dropped onto a template. The goal is simple: a site that earns trust in seconds and makes the next step obvious. A typical build includes:
 
- - Custom design tailored to your brand, audience, and competitors, so you stand out instead of blending in.
+- Custom design tailored to your brand, audience, and competitors, so you stand out instead of blending in.
 
- - Conversion-focused layout with clear calls to action, lead capture, and contact forms that route straight to your inbox.
+- Conversion-focused layout with clear calls to action, lead capture, and contact forms that route straight to your inbox.
 
- - Fast, mobile-first build tested across phones, tablets, and desktops, because most visitors arrive on a phone.
+- Fast, mobile-first build tested across phones, tablets, and desktops, because most visitors arrive on a phone.
 
- - Technical SEO baked in: clean markup, metadata, structured data, and performance that helps you get found.
+- Technical SEO baked in: clean markup, metadata, structured data, and performance that helps you get found.
 
- - Copy guidance and a content management option so you can make edits yourself after launch.
+- Copy guidance and a content management option so you can make edits yourself after launch.
 
-**Built to convert**:
+- Built to convert
 Layouts, messaging, and CTAs designed around the actions that grow your business.
 
-**Fast by default**:
+- Fast by default
 Lean code and optimized assets for near-instant loads and strong Core Web Vitals.
 
-**Found on Google**:
+- Found on Google
 Technical SEO fundamentals on every page so search engines understand your site.
 
-**Yours to grow**:
+- Yours to grow
 An optional CMS and care plans so the site keeps improving long after launch.
 
 ### Who it's for
 
-Our business website design is ideal for established and growing companies that have outgrown a DIY builder or an outdated site. If you're a service business, professional practice, local company, or organization that wants a website matching the quality of your work, this is built for you. Need custom features or an online store? See our enterprise web design . Launching a single campaign? A landing page may be the faster fit.
+Our business website design is ideal for established and growing companies that have outgrown a DIY builder or an outdated site. If you're a service business, professional practice, local company, or organization that wants a website matching the quality of your work, this is built for you. Need custom features or an online store? See our enterprise web design. Launching a single campaign? A landing page may be the faster fit.
 
 ### Our process
 
 We keep it clear and collaborative, four steps from blank canvas to launch:
 
- - Discover — we dig into your goals, audience, and competitors to find the angle that sets you apart.
+- Discover — we dig into your goals, audience, and competitors to find the angle that sets you apart.
 
- - Design — concepts and high-fidelity prototypes, refined together until it feels exactly right.
+- Design — concepts and high-fidelity prototypes, refined together until it feels exactly right.
 
- - Build — clean code, considered motion, and testing across every device.
+- Build — clean code, considered motion, and testing across every device.
 
- - Launch — we ship, measure, and keep optimizing so the site gets better over time.
+- Launch — we ship, measure, and keep optimizing so the site gets better over time.
 
 ### Why Ocarina
 
-We're a small U.S. based studio with a big obsession: building websites that feel alive and actually move the needle. No templates, no offshore handoffs, no surprise invoices. You get a fixed quote up front, a clear two-week timeline for most business sites, and a site engineered to turn visitors into customers. Pricing for business websites starts at $1,500 , with a clear quote based on your scope.
+We're a small U.S. based studio with a big obsession: building websites that feel alive and actually move the needle. No templates, no offshore handoffs, no surprise invoices. You get a fixed quote up front, a clear two-week timeline for most business sites, and a site engineered to turn visitors into customers. Pricing for business websites starts at $1,500, with a clear quote based on your scope.
 
- FAQ
+FAQ
 
 ### Business website questions.
 
-**Q: How much does a business website cost?**
+Q: How much does a business website cost?
+
 A: Most custom business websites start around $1,500, with the final price scaling by number of pages, features, and integrations. Every project gets a fixed quote up front, so there are no hourly surprises.
 
-**Q: How long does it take to build a business website?**
+Q: How long does it take to build a business website?
+
 A: A focused business website typically takes about two weeks from kickoff to launch. We confirm a clear timeline before starting and keep you updated at every milestone.
 
-**Q: Do I need to write the content myself?**
+Q: Do I need to write the content myself?
+
 A: No. We provide copy guidance and can help shape your messaging so each page is clear and persuasive. You know your business best, and we turn that into words that convert.
 
-**Q: Will my business website show up on Google?**
+Q: Will my business website show up on Google?
+
 A: Every site we build includes technical SEO fundamentals such as fast performance, clean semantic markup, mobile responsiveness, metadata, and structured data, so your site is ready to be found in search from day one.
 
 ### Ready for a website that works as hard as you do?
 
 Tell us about your business and we'll send a free, no-pressure quote within one business day.
 
- Get my free quote →
+Get my free quote →
 
- Landing pages
- Enterprise
- Redesign & care
- Small business
+Landing pages
+Enterprise
+Redesign & care
+Small business
 
-
----
-
+======================================================================
+URL: https://ocarina.digital/landing-page-design.html
 # Landing Page Design | High-Converting Pages in Days | Ocarina
+High-converting landing page design for launches, ads, and campaigns. Ocarina designs and builds fast, single-goal landing pages in days. U.S. based studio, fixed quotes. Get a free quote.
 
-*URL: https://ocarina.digital/landing-page-design.html*
-
-Home / Services / Landing Page Design
- Services / Landing Pages
+Home/Services/Landing Page Design
+Services / Landing Pages
 
 ## High-converting landing pages, ready in days.
 
 A landing page is a single, focused page built around one action, whether that's a signup, a booking, or a sale. Because it removes every distraction, a well-built landing page converts paid and campaign traffic far better than a general homepage. Ocarina designs and builds fast, custom landing pages in days, not weeks, with conversion tracking wired in from the start.
 
- Get my free quote →
- See our work
+Get my free quote →
+See our work
 
 ### What's included
 
 Each landing page is custom-designed around a single conversion goal and the traffic it's meant for. A typical build includes:
 
- - Custom single-page design focused on one clear action and message.
+- Custom single-page design focused on one clear action and message.
 
- - Persuasive structure — hero, proof, benefits, objections, and a strong call to action.
+- Persuasive structure — hero, proof, benefits, objections, and a strong call to action.
 
- - Lead capture connected to your email, CRM, or marketing tool.
+- Lead capture connected to your email, CRM, or marketing tool.
 
- - Analytics and conversion tracking so you can measure and improve performance.
+- Analytics and conversion tracking so you can measure and improve performance.
 
- - Fast, mobile-first build that loads instantly, which matters most for paid traffic.
+- Fast, mobile-first build that loads instantly, which matters most for paid traffic.
 
-**One goal, zero clutter**:
+- One goal, zero clutter
 Every element points to a single action, so visitors don't get lost.
 
-**Shipped in days**:
+- Shipped in days
 A focused scope means you can launch a campaign quickly.
 
-**Built for ads**:
+- Built for ads
 Fast loads and clear messaging that keep paid traffic from bouncing.
 
-**Measurable**:
+- Measurable
 Tracking and forms wired in so you know exactly what's working.
 
 ### Who it's for
@@ -341,78 +422,80 @@ Discover your offer and audience, design a page built to convert, build it fast 
 
 We build landing pages that respect the visitor's time and your ad budget: lightning-fast, distraction-free, and engineered to convert. Pricing starts at $750 with a fixed quote before we begin, so you know the cost up front.
 
- FAQ
+FAQ
 
 ### Landing page questions.
 
-**Q: How much does a landing page cost?**
+Q: How much does a landing page cost?
+
 A: Custom landing pages start at $750. The exact quote depends on length, custom graphics, integrations, and A/B test variants, and is fixed up front before we start.
 
-**Q: How fast can a landing page be built?**
+Q: How fast can a landing page be built?
+
 A: Most landing pages ship in a matter of days rather than weeks, because they focus on a single goal. If you have a campaign deadline, tell us and we'll work to it.
 
-**Q: What's the difference between a landing page and a website?**
+Q: What's the difference between a landing page and a website?
+
 A: A landing page is a single, focused page built around one action, often for a specific ad or campaign. A website has multiple pages covering your whole business. Landing pages convert better for paid traffic because they remove distractions.
 
-**Q: Do you connect landing pages to my email or CRM?**
+Q: Do you connect landing pages to my email or CRM?
+
 A: Yes. We can wire your form to your email, CRM, or marketing tool, plus add analytics and conversion tracking so you can measure exactly how the page performs.
 
 ### Got a campaign to launch?
 
 Tell us about your offer and we'll send a free, no-pressure quote within one business day.
 
- Get my free quote →
+Get my free quote →
 
- Business websites
- Enterprise
- Redesign & care
+Business websites
+Enterprise
+Redesign & care
 
-
----
-
+======================================================================
+URL: https://ocarina.digital/enterprise-web-design.html
 # Enterprise Web Design | Custom Web Apps & Integrations | Ocarina
+Enterprise web design for advanced, large-scale websites. Ocarina builds custom features, web apps, e-commerce, and integrations for businesses and organizations. U.S. based studio. Get a free quote.
 
-*URL: https://ocarina.digital/enterprise-web-design.html*
-
-Home / Services / Enterprise Web Design
- Services / Enterprise
+Home/Services/Enterprise Web Design
+Services / Enterprise
 
 ## Enterprise websites and custom web apps.
 
 Some projects need more than pages. An enterprise build is an advanced, large-scale website with custom functionality, e-commerce, user accounts, or deep integrations with the systems you already run. Ocarina designs and engineers bespoke, high-performance websites and web applications for businesses and organizations that have outgrown off-the-shelf solutions.
 
- Get my free quote →
- See our work
+Get my free quote →
+See our work
 
 ### What an enterprise build includes
 
 Enterprise projects are scoped to your exact requirements. Common building blocks include:
 
- - Custom web applications — portals, dashboards, booking systems, and tools built around your workflow.
+- Custom web applications — portals, dashboards, booking systems, and tools built around your workflow.
 
- - E-commerce — online stores, payments, and trustworthy checkout at scale.
+- E-commerce — online stores, payments, and trustworthy checkout at scale.
 
- - Integrations — connect your CRM, payment processors, scheduling, and other tools.
+- Integrations — connect your CRM, payment processors, scheduling, and other tools.
 
- - Advanced functionality — user accounts, search, automation, and bespoke features.
+- Advanced functionality — user accounts, search, automation, and bespoke features.
 
- - Priority support and care — ongoing maintenance, monitoring, and a clear point of contact.
+- Priority support and care — ongoing maintenance, monitoring, and a clear point of contact.
 
-**Bespoke functionality**:
+- Bespoke functionality
 Custom features and web apps engineered around how your business actually works.
 
-**Built to scale**:
+- Built to scale
 Architecture and performance that hold up as traffic and complexity grow.
 
-**Connected**:
+- Connected
 Integrations with the payment, CRM, and operational tools you rely on.
 
-**Supported**:
+- Supported
 Priority care plans and a clear timeline with defined milestones.
 
 ### Who it's for
 
-Enterprise builds suit established businesses, multi-location operations, and organizations that need custom features, an online store, or a web application, not just a brochure site. If your needs are more straightforward, our business website design may be the right fit, and a single focused page is covered by our landing page design .
+Enterprise builds suit established businesses, multi-location operations, and organizations that need custom features, an online store, or a web application, not just a brochure site. If your needs are more straightforward, our business website design may be the right fit, and a single focused page is covered by our landing page design.
 
 ### Our process
 
@@ -420,904 +503,1407 @@ We start with deep discovery to map requirements and integrations, design the ex
 
 ### Why Ocarina
 
-We bring studio-grade design together with serious engineering, so your custom build looks exceptional and works flawlessly. Enterprise projects start at $3,000+ , scoped and quoted to your exact requirements.
+We bring studio-grade design together with serious engineering, so your custom build looks exceptional and works flawlessly. Enterprise projects start at $3,000+, scoped and quoted to your exact requirements.
 
- FAQ
+FAQ
 
 ### Enterprise questions.
 
-**Q: What counts as an enterprise website?**
+Q: What counts as an enterprise website?
+
 A: An enterprise website is a larger, more advanced build that goes beyond standard pages, typically involving custom functionality, web applications, e-commerce, user accounts, or integrations with other systems. If your project needs custom features rather than just content pages, it's likely an enterprise build.
 
-**Q: How much does an enterprise website cost?**
+Q: How much does an enterprise website cost?
+
 A: Enterprise builds start around $3,000 and scale with the complexity of custom features, e-commerce, and integrations. We provide a fixed quote up front after scoping your requirements.
 
-**Q: Can you build custom features, e-commerce, and integrations?**
+Q: Can you build custom features, e-commerce, and integrations?
+
 A: Yes. Enterprise projects can include custom web applications, online stores and payments, user portals, booking systems, and integrations with the CRMs, payment processors, and tools you already use.
 
-**Q: How long does an enterprise build take?**
+Q: How long does an enterprise build take?
+
 A: Enterprise builds typically run around four weeks or more depending on scope and custom functionality. We define a clear timeline and milestones before kickoff.
 
 ### Have an ambitious build in mind?
 
 Tell us about your project and we'll send a free, no-pressure quote within one business day.
 
- Get my free quote →
+Get my free quote →
 
- Business websites
- Landing pages
- Redesign & care
+Business websites
+Landing pages
+Redesign & care
 
-
----
-
+======================================================================
+URL: https://ocarina.digital/website-redesign.html
 # Website Redesign & Care | Modernize Your Site | Ocarina
+Website redesign that modernizes your site without losing your SEO. Ocarina rebuilds outdated websites and keeps them fast and fresh with ongoing care plans. U.S. based studio. Get a free quote.
 
-*URL: https://ocarina.digital/website-redesign.html*
-
-Home / Services / Website Redesign & Care
- Services / Redesign & Care
+Home/Services/Website Redesign & Care
+Services / Redesign & Care
 
 ## Redesign your website without losing your rankings.
 
 An outdated website quietly costs you customers. Ocarina rebuilds slow, dated sites into fast, modern ones that reflect the quality of your work, while carefully protecting the SEO and traffic you've already earned. Then our care plans keep the site fast, secure, and improving long after launch.
 
- Get my free quote →
- See our work
+Get my free quote →
+See our work
 
 ### Signs it's time for a redesign
 
- - Your site loads slowly or feels clunky on phones.
+- Your site loads slowly or feels clunky on phones.
 
- - The design looks dated and no longer matches your brand.
+- The design looks dated and no longer matches your brand.
 
- - Visitors aren't turning into leads or customers .
+- Visitors aren't turning into leads or customers.
 
- - You can't easily update it yourself.
+- You can't easily update it yourself.
 
- - It was built on an old platform that's hard to maintain.
+- It was built on an old platform that's hard to maintain.
 
 ### What's included
 
 A redesign is a fresh, modern rebuild that keeps what's working and fixes what isn't:
 
- - New custom design aligned to your brand and built to convert.
+- New custom design aligned to your brand and built to convert.
 
- - SEO preservation — we keep key content and metadata and map redirects so you don't lose rankings.
+- SEO preservation — we keep key content and metadata and map redirects so you don't lose rankings.
 
- - Speed and mobile overhaul for strong Core Web Vitals.
+- Speed and mobile overhaul for strong Core Web Vitals.
 
- - Content management so you can make edits yourself.
+- Content management so you can make edits yourself.
 
- - Care plan options for ongoing updates, security, and support.
+- Care plan options for ongoing updates, security, and support.
 
-**Rankings protected**:
+- Rankings protected
 Careful redirects and content mapping so your hard-won SEO survives the move.
 
-**Faster & modern**:
+- Faster & modern
 A clean rebuild that loads quickly and feels current on every device.
 
-**Ongoing care**:
+- Ongoing care
 Plans that keep the site secure, updated, and improving after launch.
 
-**Easy to update**:
+- Easy to update
 An optional CMS so your team can manage content without us.
 
 ### Care plans
 
-Launch is the start, not the finish. Our care plans handle updates, backups, security, performance monitoring, and ongoing content edits, so your website keeps getting better instead of slowly going stale. Starting fresh instead of rebuilding? Explore our business website design .
+Launch is the start, not the finish. Our care plans handle updates, backups, security, performance monitoring, and ongoing content edits, so your website keeps getting better instead of slowly going stale. Starting fresh instead of rebuilding? Explore our business website design.
 
 ### Why Ocarina
 
-We treat a redesign with the same care as the original launch, protecting your traffic while dramatically improving the experience. You'll get a fixed quote up front after we review your current site, with most business-site redesigns starting around $1,500 .
+We treat a redesign with the same care as the original launch, protecting your traffic while dramatically improving the experience. You'll get a fixed quote up front after we review your current site, with most business-site redesigns starting around $1,500.
 
- FAQ
+FAQ
 
 ### Redesign questions.
 
-**Q: Will a redesign hurt my Google rankings?**
+Q: Will a redesign hurt my Google rankings?
+
 A: Not when it's done right. We preserve your URL structure or map redirects carefully, keep your important content and metadata, and improve speed and mobile experience, which typically helps rankings rather than hurting them.
 
-**Q: How much does a website redesign cost?**
+Q: How much does a website redesign cost?
+
 A: A redesign is usually quoted like a new build, with most business-site redesigns starting around $1,500 depending on page count and features. You get a fixed quote up front after we review your current site.
 
-**Q: How do I know if I need a redesign?**
+Q: How do I know if I need a redesign?
+
 A: Common signs are a site that loads slowly, looks dated, is hard to use on mobile, no longer reflects your brand, or isn't generating leads. If any of those sound familiar, a redesign is usually worth it.
 
-**Q: Do you offer ongoing maintenance?**
+Q: Do you offer ongoing maintenance?
+
 A: Yes. Our care plans keep your site fast, secure, and updated after launch, with ongoing edits and support so your website keeps getting better over time.
 
 ### Let's modernize your site.
 
 Send us your current website and we'll send a free, no-pressure quote within one business day.
 
- Get my free quote →
+Get my free quote →
 
- Business websites
- Landing pages
- Enterprise
+Business websites
+Landing pages
+Enterprise
 
-
----
-
+======================================================================
+URL: https://ocarina.digital/small-business-web-design.html
 # Small Business Web Design | Affordable Custom Sites | Ocarina
+Small business web design that wins customers. Ocarina builds fast, custom, affordable websites for small and local businesses across the U.S. Fixed quotes, ~2 week builds. Get a free quote.
 
-*URL: https://ocarina.digital/small-business-web-design.html*
-
-Home / Industries / Small Business Web Design
- Industries / Small Business
+Home/Industries/Small Business Web Design
+Industries / Small Business
 
 ## Web design for small businesses that punches above its weight.
 
 Your website is often the first impression a customer gets, and for a small business that first impression decides whether they call you or your competitor. Ocarina builds fast, custom, affordable websites for small and local businesses across the U.S., designed to build instant trust and turn visitors into customers, without the bloated agency price tag.
 
- Get my free quote →
- See our work
+Get my free quote →
+See our work
 
-### Why small businesses choose Ocarina
+### Your website is the employee that never clocks out
 
-Big enough to deliver agency-quality work, small enough to actually care. We skip the templates and the runaround, and build you a site that looks like you've made it, even if you're just getting started.
+For a small business, your site has a job around the clock: answering “what do you do, can I trust you, and how do I reach you” before a single person picks up the phone. Most small-business sites fumble that job — not because they are ugly, but because they make the visitor work to find the one thing they came for.
 
-**Looks established**:
-Custom design that makes a small team look credible and professional.
+- No clear, one-line answer to “what you do and who you do it for” above the fold
 
-**Found locally**:
-SEO fundamentals so customers searching for what you do can find you.
+- The phone number and “get in touch” hidden instead of everywhere
 
-**Affordable & fixed**:
-Clear pricing from $750, with a fixed quote and no hourly surprises.
+- Invisible on Google Maps because the site and Google Business Profile are not aligned
 
-**Easy to run**:
-An optional CMS so you can update hours, photos, and offers yourself.
+- Stock-photo soup that looks like every other site in town
 
-### Built around how you win customers
+### What earns a small business trust and calls
+The fundamentals, done properly — because for local buyers, fundamentals are everything.
 
-Every small business is different, so we start by understanding how you actually get work, whether that's calls, bookings, quote requests, or walk-ins, and design the site to drive that one action. Most small business sites use our business website design , and a single-offer promotion may only need a landing page .
+- Instant clarity
+A headline a stranger understands in three seconds: what you do, where, and for whom.
 
-### Industries we serve
+- Local SEO foundations
+Optimized Google Business Profile, local schema, and location pages so you show up in the map pack and “near me” searches.
 
-We build for shops, salons, cafés, trades, clinics, studios, and owner-run teams of every kind. A few specialties: restaurants , law firms , healthcare , real estate , and fitness studios .
+- Reviews up front
+Google and Facebook reviews pulled onto the page where they actually influence the decision.
 
- FAQ
+- Click-to-call everywhere
+A tap-to-call button that follows the visitor down the page on mobile — most local leads are phone calls.
 
-### Small business questions.
+- A form that converts
+Short, friendly, and spam-protected, sending straight to your inbox.
 
-**Q: How much does a small business website cost?**
-A: Most small business websites start around $1,500, and a focused one-page site can start at $750. Every project gets a fixed quote up front, with no hourly billing.
+- Fast and yours
+A quick, secure site you own — no bloated builder, no monthly hostage fees.
 
-**Q: Do small businesses really need a custom website?**
-A: A custom site builds far more trust than a generic template and is faster, easier to find on Google, and built around how you actually win customers. For most small businesses it pays for itself in new leads.
+### A right-sized site, built to be found
 
-**Q: How long does a small business website take?**
-A: Most small business sites launch in about two weeks. Simple one-page sites can go live in days. We confirm a clear timeline before we begin.
+Most small businesses are best served by a focused four-to-six-page site that loads fast and ranks locally. A typical build includes:
 
-### Let's grow your small business online.
+- Home, Services, About, and Contact — each written to answer a real customer question
 
-Tell us about your business and we'll send a free, no-pressure quote within one business day.
+- Google Business Profile optimization and consistent name, address, and phone across the web
 
- Get my free quote →
+- On-page SEO for the services and towns you actually want to win
 
- Business websites
- Restaurants
- Law firms
- Healthcare
+- A contact form, click-to-call, and a map that make getting in touch effortless
 
+- Analytics so you can see what is bringing in calls
 
----
+Platforms we build on & integrate
 
+Google Business ProfileGoogle AnalyticsSearch ConsolereCAPTCHACalendly
+
+FAQ
+
+### Small Business questions.
+
+Q: How many pages do I need?
+
+A: Most small businesses do best with four to six focused pages. More is not better — clarity and speed are. We recommend exactly what your business needs and nothing it does not.
+
+Q: Will this help me show up on Google?
+
+A: Yes. Every build includes technical SEO, local schema, and Google Business Profile optimization so you are set up to rank for the services and areas you care about.
+
+Q: Do I own the website?
+
+A: Completely. You own the site, the domain, and the content. No proprietary builder lock-in and no holding your site hostage.
+
+Q: Can you update my existing site instead of starting over?
+
+A: Often, yes. If the bones are good we can refresh it; if it is fighting you, a rebuild is usually cheaper in the long run. Our redesign service covers both.
+
+Q: How much does it cost?
+
+A: Most small-business sites start around $1,500 with a fixed quote up front, scaled to the pages and features you need.
+
+### Let’s turn your site into your best salesperson.
+
+Tell us about your business and we’ll send a free, no-pressure quote within one business day.
+
+Get my free quote →
+Business websitesRestaurantsTrades & contractors
+
+======================================================================
+URL: https://ocarina.digital/retail-ecommerce-web-design.html
 # Retail & E-Commerce Web Design | Online Stores | Ocarina
+Retail and e-commerce web design that sells. Ocarina builds fast online stores and retail websites with smooth checkout for shops and brands across the U.S. Get a free quote.
 
-*URL: https://ocarina.digital/retail-ecommerce-web-design.html*
-
-Home / Industries / Retail & E-Commerce Web Design
- Industries / Retail & E-Commerce
+Home/Industries/Retail & E-Commerce Web Design
+Industries / Retail & E-Commerce
 
 ## Retail websites and online stores that sell.
 
 Whether you sell in a shop, online, or both, your website is your busiest storefront. Ocarina builds fast, beautiful retail and e-commerce websites with clean product pages and a checkout that feels effortless, so browsers become buyers, day and night.
 
- Get my free quote →
- See our work
+Get my free quote →
+See our work
 
-### Built to turn browsers into buyers
+### Every extra second costs you a sale
 
-Retail lives on trust and speed. We design product-forward pages that load instantly and make buying, in store or online, the easy and obvious next step.
+Online shoppers are ruthless: a slow product page, a clunky checkout, or a surprise shipping cost and they are gone — usually to a competitor with a smoother flow. Selling online is won in the details, and most stores leak revenue at the exact moments that matter: search, product, cart, and checkout.
 
-**Frictionless checkout**:
-Fewer steps and clear trust signals so more carts become orders.
+- Pages that load slowly, especially image-heavy collections on mobile
 
-**Product-forward design**:
-Layouts that make your products look their best and easy to browse.
+- Checkout that asks for too much, too soon, with surprise shipping at the end
 
-**Right platform**:
-Shopify or custom, chosen around your catalog and how you sell.
+- Weak product pages — thin descriptions, small photos, no reviews or trust signals
 
-**In-store & online**:
-A site that supports pickup, delivery, and everything between.
+- No search or filtering, so shoppers cannot find what they came to buy
 
-### From boutique to full catalog
+### A store built to convert
+From the first tap to the thank-you page, designed around the buyer’s decision.
 
-We tailor each build to how you sell, from a focused boutique to a large catalog. For advanced stores with custom features and integrations, see our enterprise web design ; smaller shops often start with our small business web design .
+- The right platform
+Shopify for most, custom or headless when you have outgrown it — chosen for your catalog, not our convenience.
 
- FAQ
+- Product pages that sell
+Fast galleries, clear pricing, trust signals, and reviews positioned where they tip the decision.
+
+- Frictionless checkout
+Express pay (Apple Pay, Shop Pay, PayPal), honest shipping, and as few steps as the sale allows.
+
+- Search & filtering
+Find-as-you-type search and smart collection filters so shoppers reach the right product fast.
+
+- Built for speed
+Optimized images, lean code, and Core Web Vitals tuned — because speed is conversion.
+
+- Bricks and clicks
+Local SEO, store hours, and in-store pickup so your website drives foot traffic too.
+
+### From catalog to checkout
+
+Whether you are launching your first store or replacing a slow one, we build around the metrics that move revenue — conversion rate, average order value, and repeat purchases. A typical build includes:
+
+- Theme or custom storefront set up for your catalog, with clean product and collection templates
+
+- Payments, taxes, and shipping configured correctly from day one
+
+- Product schema and SEO so your items show in Google Shopping and search
+
+- Email capture and post-purchase flows wired to Klaviyo or your ESP
+
+- Analytics and conversion tracking so you can see and fix where shoppers drop
+
+Platforms we build on & integrate
+
+ShopifyStripeShop PayApple PayKlaviyoGoogle Merchant Center
+
+FAQ
 
 ### Retail questions.
 
-**Q: What is the difference between a retail website and an online store?**
-A: A retail website showcases your shop, brand, and products and may drive in-store visits, while an online store adds full e-commerce so customers can buy directly. We build either, or both together.
+Q: Shopify or custom?
 
-**Q: How much does a retail or e-commerce website cost?**
-A: Simple retail sites start around $1,500, while full online stores with catalogs and payments typically start around $3,000. You get a fixed quote up front.
+A: Shopify fits the large majority of stores and we get you the most out of it. If your catalog, integrations, or content needs outgrow it, we build custom or headless — and we tell you honestly which you actually need.
 
-**Q: Which e-commerce platform is best?**
-A: It depends on your catalog and goals. Shopify is a reliable default for its checkout and ecosystem; a custom build makes sense for bespoke needs. We recommend the right fit during discovery.
+Q: Can you migrate my existing store?
 
-### Let's grow your retail sales.
+A: Yes. We migrate products, customers, and order history, set up redirects so you keep your SEO, and QA the whole catalog before launch.
 
-Tell us about your shop or brand and we'll send a free, no-pressure quote within one business day.
+Q: How do you improve conversion rate?
 
- Get my free quote →
+A: Speed, trust, and friction. Faster pages, clearer product info and reviews, express checkout, and honest shipping — then we measure and refine against real analytics.
 
- Enterprise
- Small business
- Business websites
+Q: Do you handle SEO for products?
 
+A: Yes — product and collection SEO, structured data for rich results, and a clean site architecture so search engines can crawl and rank your catalog.
 
----
+Q: How much does an online store cost?
 
+A: Most stores start around $3,000 and scale with catalog size, custom features, and integrations. You get a fixed quote up front.
+
+### Let’s build a store that sells.
+
+Tell us about your products and we’ll send a free, no-pressure quote within one business day.
+
+Get my free quote →
+Small businessEnterpriseRestaurants
+
+======================================================================
+URL: https://ocarina.digital/restaurant-web-design.html
 # Restaurant Web Design | Menus, Reservations & Orders | Ocarina
+Restaurant web design that fills tables. Ocarina builds fast, mobile-first websites for restaurants, cafés, and bars with menus, reservations, and online ordering. U.S. based studio. Get a free quote.
 
-*URL: https://ocarina.digital/restaurant-web-design.html*
-
-Home / Industries / Restaurant Web Design
- Industries / Food & Hospitality
+Home/Industries/Restaurant Web Design
+Industries / Food & Hospitality
 
 ## Restaurant websites that fill tables.
 
 Hungry guests decide in seconds, usually on their phone. If your menu is a slow PDF or your site is hard to read, they bounce to the next spot. Ocarina builds fast, beautiful restaurant websites with tap-friendly menus, easy reservations, and online ordering, so more browsers become bookings and orders.
 
- Get my free quote →
- See our work
+Get my free quote →
+See our work
 
-### Built for the way guests find you
+### Your website is your busiest table
 
-Nearly every restaurant search happens on mobile, so we design phone-first and make the essentials instant: menu, hours, location, and the next step. No pinch-to-zoom PDFs, no dead ends.
+When someone is deciding where to eat tonight, they pull out their phone, search your name, and give you about ten seconds. In that window they want three things: to see the menu, to know you are open, and to grab a table or place an order. If any of that takes more than a tap, they are already looking at the place down the street.
 
-**Tap-friendly menus**:
-Fast, readable menus you can update anytime, no PDF required.
+- Menus trapped in PDFs that force pinch-and-zoom and crawl on cellular data
 
-**Reservations & orders**:
-Booking and online ordering integrated or linked to your platform.
+- No way to book a table or order online without picking up the phone
 
-**Mouth-watering design**:
-Photography-forward layouts that make your food the star.
+- Hours, holidays, and “are you open right now?” buried three taps deep
 
-**Found on Google**:
-Local SEO and structured data so you show up when people search to eat.
+- Great food photographed badly — or not shown at all
 
-### More than a menu
+### What a restaurant site actually needs
+Designed phone-first, around the two or three actions that fill your dining room.
 
-Whether you're a single café or a multi-location group, we tailor the site to your goals, more covers, more catering inquiries, or more online orders. Running a promotion or new launch? A landing page can drive it, and a full rebuild of a dated site is covered by our redesign service .
+- Live HTML menus
+Real text menus that load instantly, update in seconds, and let Google read every dish — no PDF, no app.
 
- FAQ
+- Reservations built in
+OpenTable, Resy, or Tock embedded so a table is two taps away, with covers flowing straight to your host stand.
+
+- Online ordering
+Toast, Square, or ChowNow wired in for pickup and delivery — steered toward the channels that keep the most margin yours.
+
+- Photography-forward
+Layouts that make your food the hero, with art-direction guidance if your photos need a refresh.
+
+- Found at dinnertime
+Local SEO, Google Business Profile, and Menu/Restaurant schema so you surface for “near me” and “open now.”
+
+- Events & catering
+Private-dining and catering inquiry flows that capture the high-ticket bookings most sites miss.
+
+### How we build it
+
+Most independent restaurants do not need a complicated site — they need a fast, focused one that does a handful of things flawlessly. A typical build includes:
+
+- A mobile-first home page with menu, hours, location, and your primary action above the fold
+
+- Menu management you can edit yourself — seasonal specials should not require a developer
+
+- Click-to-call, click-to-map, and one-tap directions for guests on the move
+
+- Reservation and ordering integrations connected to the tools you already run
+
+- Schema markup for menus, hours, and location so search engines show the right details
+
+Platforms we build on & integrate
+
+ToastSquareChowNowOpenTableResyTockGoogle Business Profile
+
+FAQ
 
 ### Restaurant questions.
 
-**Q: What should a restaurant website include?**
-A: At minimum, a fast mobile menu, hours and location, photos, and a clear way to book a table or order online. We design around the action you want most, whether that's reservations, online orders, or calls.
+Q: Should my menu be a PDF?
 
-**Q: Can you add online ordering or reservations?**
-A: Yes. We integrate reservation and online ordering tools, or link to the platforms you already use, so guests can book or order in a couple of taps.
+A: No. PDFs are slow on phones, force zooming, and cannot be read by Google. We build menus as real web pages that load instantly and update in seconds, so your specials can change daily without a developer.
 
-**Q: How much does a restaurant website cost?**
-A: Most restaurant websites start around $1,500, depending on features like online ordering, multiple locations, and menu management. You get a fixed quote up front.
+Q: Can guests reserve and order directly from the site?
 
-### Let's get more guests through the door.
+A: Yes. We embed reservations (OpenTable, Resy, Tock) and online ordering (Toast, Square, ChowNow) so guests book or order in a couple of taps, with everything flowing to the systems you already use.
 
-Tell us about your restaurant and we'll send a free, no-pressure quote within one business day.
+Q: Which online ordering platform keeps the most money?
 
- Get my free quote →
+A: It depends on your volume and delivery mix. We walk you through the trade-offs and prioritize the channels with the lowest commissions, including first-party ordering where it makes sense.
 
- Small business
- Business websites
- Fitness studios
+Q: Can you handle multiple locations?
 
+A: Yes. We build location pages with their own menus, hours, and ordering links, plus a clean way for guests to pick the right one.
 
----
+Q: How much does a restaurant website cost?
 
+A: Most restaurant sites start around $1,500 and scale with online ordering, multiple locations, and menu complexity. You get a fixed quote up front, with no surprises.
+
+### Let’s fill more tables.
+
+Tell us about your restaurant and we’ll send a free, no-pressure quote within one business day.
+
+Get my free quote →
+Small businessSalons & spasRetail & e-commerce
+
+======================================================================
+URL: https://ocarina.digital/salon-spa-web-design.html
 # Salon & Spa Web Design | Beauty Business Websites | Ocarina
+Salon and spa web design that books appointments. Ocarina builds beautiful, mobile-first websites for salons, spas, barbers, and stylists with easy online booking. Get a free quote.
 
-*URL: https://ocarina.digital/salon-spa-web-design.html*
-
-Home / Industries / Salon & Spa Web Design
- Industries / Beauty & Salons
+Home/Industries/Salon & Spa Web Design
+Industries / Beauty & Salons
 
 ## Salon and spa websites that fill the calendar.
 
 In beauty, looks matter, and so does how easy you are to book. Ocarina builds polished, mobile-first websites for salons, spas, barbers, and stylists that show your work, your services, and your prices, and let clients book in a couple of taps.
 
- Get my free quote →
- See our work
+Get my free quote →
+See our work
 
-### Designed to look as good as your work
+### If they cannot book in two taps, they book elsewhere
 
-Your website is your first impression. We make it photography-forward and effortless to use, with booking always one tap away.
+In beauty, the decision is emotional and the booking is impulsive. Someone sees your work, wants in, and reaches for their phone — at 9pm, long after you have closed. If booking means calling tomorrow, that impulse is gone by morning. The salons that stay full make booking instant and make their work impossible to ignore.
 
-**Easy online booking**:
-Integrated scheduling so clients book themselves, day or night.
+- Booking that forces a phone call during business hours instead of self-service, 24/7
 
-**Photo-forward design**:
-Galleries that show off your work and set expectations.
+- No service menu or prices, so clients cannot picture the visit or the cost
 
-**Services & pricing**:
-Clear menus of services and prices that reduce back-and-forth.
+- A gallery that does not do your work justice — or is not there at all
 
-**Mobile-first**:
-Fast and beautiful on the phones your clients actually use.
+- No way to show the stylists and personalities clients are really choosing
 
-### For every chair and treatment room
+### What keeps the calendar full
+Built around booking, photographed to sell, and easy to keep current.
 
-From a solo stylist to a multi-chair salon or day spa, we tailor the site to how you take bookings and grow. Many beauty businesses start with our small business web design as a foundation.
+- Online booking, embedded
+Vagaro, Booksy, Square Appointments, Mindbody, or Fresha wired in so clients self-book any hour of the day.
 
- FAQ
+- Service & price menu
+Clear services, durations, and prices that cut the back-and-forth and pre-qualify clients.
+
+- A gallery that sells
+Photo-forward layouts for your best work, with art-direction guidance so it looks as good as the real thing.
+
+- Meet the team
+Stylist and therapist bios that let clients choose the person, not just the service.
+
+- Reviews that reassure
+Google and booking-platform reviews surfaced where they nudge the booking.
+
+- Found locally
+Local SEO and Google Business Profile so “balayage near me” finds you first.
+
+### Designed to book, easy to run
+
+Whether you are a solo stylist, a multi-chair salon, or a day spa, we tailor the site to how you take appointments and grow. A typical build includes:
+
+- A mobile-first home page with “Book now” always within reach
+
+- Booking integration connected to the platform you already use
+
+- Service menu, gallery, and team pages you can keep current yourself
+
+- Local SEO and Google Business Profile optimization for your neighborhood
+
+- Gift card and promotion links for slow seasons and the holidays
+
+Platforms we build on & integrate
+
+VagaroBooksySquare AppointmentsMindbodyFreshaGoogle Business Profile
+
+FAQ
 
 ### Salon & spa questions.
 
-**Q: Can clients book appointments on the website?**
-A: Yes. We integrate your booking or scheduling tool, or add a booking request form, so clients can book or request a time directly from the site.
+Q: Can clients book without calling?
 
-**Q: What should a salon or spa website include?**
-A: Strong photos of your work, a clear service and price menu, your location and hours, reviews, and an obvious way to book. We design around getting more bookings.
+A: Yes — that is the whole point. We embed your booking platform (Vagaro, Booksy, Square, Mindbody, Fresha) so clients self-book 24/7 and your chair time fills itself.
 
-**Q: How much does a salon website cost?**
-A: Most salon and spa websites start around $1,500, depending on booking integrations and gallery size. You get a fixed quote up front.
+Q: Should I show my prices?
 
-### Let's fill your calendar.
+A: In most cases, yes. Price transparency pre-qualifies clients, reduces no-shows and awkward calls, and builds trust. We help you present pricing in a way that protects your value.
 
-Tell us about your salon or spa and we'll send a free, no-pressure quote within one business day.
+Q: Can you make my work look as good online as it does in person?
 
- Get my free quote →
+A: Yes. We build photography-forward layouts and give you art-direction guidance — and if your current photos are holding you back, we will tell you.
 
- Small business
- Fitness
- Healthcare
+Q: Do you handle multiple stylists or locations?
 
+A: Yes. We build team and location pages with individual booking links, so clients reach the right person at the right spot.
 
----
+Q: How much does a salon or spa website cost?
 
+A: Most start around $1,500, depending on booking integrations and gallery size. You get a fixed quote up front.
+
+### Let’s fill your calendar.
+
+Tell us about your salon or spa and we’ll send a free, no-pressure quote within one business day.
+
+Get my free quote →
+FitnessHealthcareSmall business
+
+======================================================================
+URL: https://ocarina.digital/fitness-web-design.html
 # Fitness & Gym Web Design | Studio Websites | Ocarina
+Fitness web design that fills classes. Ocarina builds fast websites for gyms, studios, and trainers with schedules, memberships, and easy signup. U.S. based studio. Get a free quote.
 
-*URL: https://ocarina.digital/fitness-web-design.html*
-
-Home / Industries / Fitness Web Design
- Industries / Fitness & Studios
+Home/Industries/Fitness Web Design
+Industries / Fitness & Studios
 
 ## Fitness websites that fill classes.
 
 People join a gym or studio on a wave of motivation, and that wave is short. If your site is slow or the schedule is hard to find, they lose momentum and move on. Ocarina builds fast, energetic websites for gyms, studios, and trainers that show your schedule, sell memberships, and make signing up for that first class effortless.
 
- Get my free quote →
- See our work
+Get my free quote →
+See our work
 
-### Built to convert motivation into members
+### Memberships are won on the first visit to your site
 
-We design around the moment someone decides to start, putting your schedule, your offer, and a free-trial or signup button right where they're looking, on a site that loads instantly on a phone.
+Nobody joins a gym on a whim and stays on a whim — they join because the first step felt easy and the place felt like theirs. Your website is that first step. If a prospect cannot see the schedule, grab an intro offer, and picture themselves in the room, they keep scrolling to the studio that made it obvious.
 
-**Schedules up front**:
-Class times and programs that are easy to scan and always current.
+- No class schedule, or one that is a screenshot instead of a live calendar
 
-**Booking & memberships**:
-Integrated scheduling and signup so new members join online.
+- No clear first step — no free class, intro week, or trial to lower the risk
 
-**Energetic design**:
-Bold, motivating visuals that match your studio's vibe.
+- Membership options that are confusing or hidden behind “contact us”
 
-**Found locally**:
-SEO and structured data so nearby people find your gym.
+- No sense of the community, coaches, or results that make people commit
 
-### For gyms, studios, and trainers
+### What turns visitors into members
+Built around the trial offer and the moment someone decides to walk in.
 
-From boutique studios to multi-location gyms and independent personal trainers, we tailor each site to how you grow membership. Most use our business website design , and a new-member promotion can run on a focused landing page .
+- Live schedule & booking
+Mindbody, Glofox, Wodify, Zen Planner, or PushPress embedded so classes and slots are always current and bookable.
 
- FAQ
+- An irresistible first step
+A free class or intro-offer flow front and center — the single biggest driver of new members.
+
+- Clear membership options
+Plans and pricing laid out so prospects choose with confidence, not call to ask.
+
+- Proof it works
+Transformations, coach credentials, and community moments that make people believe.
+
+- Video that sells the vibe
+Background video and reels that put the energy of the room on the screen.
+
+- Member self-service
+Sign-up, waivers, and account links that cut admin for you and friction for them.
+
+### From first click to first class
+
+Whether you run a boutique studio, a CrossFit box, or a multi-location gym, we design around the path from curious to committed. A typical build includes:
+
+- A home page built around your intro offer and a live, bookable schedule
+
+- Membership and pricing pages that answer questions before they are asked
+
+- Booking and member-management integration with the platform you run
+
+- Coach and class pages that sell the experience and the expertise
+
+- Local SEO so “studio near me” searches land on you
+
+Platforms we build on & integrate
+
+MindbodyGlofoxWodifyZen PlannerPushPressGoogle Business Profile
+
+FAQ
 
 ### Fitness questions.
 
-**Q: What should a gym or fitness website include?**
-A: A clear class schedule, membership and pricing options, an easy signup or free-trial call to action, trainer bios, and energetic visuals, all on a fast mobile site that makes joining simple.
+Q: Can members book classes on the site?
 
-**Q: Can you integrate class booking and memberships?**
-A: Yes. We connect scheduling and membership tools like Mindbody or your preferred platform, or add signup and free-trial forms, so members can book and join online.
+A: Yes. We embed your platform (Mindbody, Glofox, Wodify, Zen Planner, PushPress) so the schedule is always live and members book in a couple of taps.
 
-**Q: How much does a fitness website cost?**
-A: Most gym and studio websites start around $1,500, depending on booking integrations and the number of locations or programs. You get a fixed quote up front.
+Q: What is the most important thing on a fitness site?
 
-### Let's grow your membership.
+A: A clear, low-risk first step — a free class or intro offer — paired with a visible schedule. That combination converts more curious visitors into walk-ins than anything else.
 
-Tell us about your gym or studio and we'll send a free, no-pressure quote within one business day.
+Q: Should I publish my membership prices?
 
- Get my free quote →
+A: Usually yes. Hiding pricing adds friction and filters out fewer tire-kickers than you would think. We help you frame plans so the value is obvious.
 
- Small business
- Business websites
- Restaurants
+Q: Can you handle multiple locations?
 
+A: Yes. We build location pages with their own schedules, coaches, and offers, plus an easy way for prospects to choose the right one.
 
----
+Q: How much does a fitness website cost?
 
+A: Most start around $1,500 and scale with booking integrations, video, and number of locations. You get a fixed quote up front.
+
+### Let’s grow your membership.
+
+Tell us about your studio or gym and we’ll send a free, no-pressure quote within one business day.
+
+Get my free quote →
+Salons & spasHealthcareSmall business
+
+======================================================================
+URL: https://ocarina.digital/healthcare-web-design.html
 # Healthcare Web Design | Websites for Practices & Clinics | Ocarina
+Healthcare web design that builds patient trust. Ocarina builds fast, accessible websites for clinics, practices, and providers with easy appointment booking. U.S. based studio. Get a free quote.
 
-*URL: https://ocarina.digital/healthcare-web-design.html*
-
-Home / Industries / Healthcare Web Design
- Industries / Healthcare & Wellness
+Home/Industries/Healthcare Web Design
+Industries / Healthcare & Wellness
 
 ## Healthcare websites patients trust.
 
 Patients choosing a provider want reassurance: that you're qualified, easy to reach, and that booking won't be a hassle. Ocarina builds fast, accessible, professional websites for clinics, practices, and providers that present your services clearly, build confidence, and make scheduling an appointment simple.
 
- Get my free quote →
- See our work
+Get my free quote →
+See our work
 
-### Designed for trust and accessibility
+### Patients choose with their guard up
 
-Healthcare sites carry a higher bar: they must feel credible and work for everyone. We design clean, calm, accessible experiences that load quickly and read clearly on any device, with the path to booking always within reach.
+Choosing a provider is a high-trust, high-anxiety decision, and most of it happens on a phone before anyone calls the office. Patients want to know they will be seen, that you take their insurance, and that they are in capable hands — quickly and without friction. A confusing or inaccessible site does not just lose patients; in healthcare, it can exclude them.
 
-**Patient trust**:
-Professional, reassuring design with provider credentials front and center.
+- No online scheduling or request form, so booking means a phone-tag voicemail
 
-**Easy booking**:
-Appointment requests or scheduling tools integrated for fewer phone calls.
+- No clear list of services, providers, or accepted insurance
 
-**Accessible**:
-Readable, mobile-friendly, and built with accessibility best practices.
+- Inaccessible to patients using screen readers or keyboard navigation
 
-**Found locally**:
-SEO and structured data so nearby patients can find your practice.
+- Forms that collect health information without proper safeguards
 
-### For every kind of practice
+### What patients and practices both need
+Clear, credible, accessible, and built with privacy in mind.
 
-From dental and medical offices to therapy, wellness, and specialty clinics, we tailor each site to your services and patients. Most practices use our business website design , and an outdated practice site can be modernized with our redesign and care service.
+- Online scheduling
+Request-an-appointment or real-time booking that connects to your practice management or EHR scheduling.
 
- FAQ
+- Provider credibility
+Provider bios, credentials, specialties, and photos that build trust before the first visit.
+
+- Insurance & services up front
+Accepted plans, services, and locations laid out so patients self-qualify in seconds.
+
+- Accessibility built in
+Designed to WCAG 2.1 AA so the site works for every patient, on every device and assistive tech.
+
+- Privacy-conscious forms
+Intake and contact forms built with HIPAA considerations and secure handling in mind.
+
+- Found when it is urgent
+Local SEO, Google Business Profile, and location pages for “urgent care near me” moments.
+
+### Built for trust and compliance
+
+From a single practice to a multi-provider group, we design around the patient journey and the realities of a healthcare site. A typical build includes:
+
+- Service, provider, and location pages written for patients, not insiders
+
+- Online appointment requests or scheduling connected to your systems
+
+- Accessibility (WCAG 2.1 AA) baked into design and build, not bolted on
+
+- Privacy-minded forms and clear policies
+
+- Local SEO and structured data for each provider and location
+
+Platforms we build on & integrate
+
+AthenahealthNexHealthJaneSimplePracticeCalendlyGoogle Business Profile
+
+A note on compliance: we build with HIPAA considerations and WCAG 2.1 AA accessibility in mind, and we work with your compliance requirements and any Business Associate Agreements your tools need. We are your web partner, not your legal advisor — we build to support your obligations, and recommend confirming specifics with your compliance team.
+
+FAQ
 
 ### Healthcare questions.
 
-**Q: What should a healthcare website include?**
-A: Clear services and conditions, provider bios and credentials, location and hours, insurance information, and an easy way to book an appointment, all on a fast, accessible, mobile-friendly site that builds patient trust.
+Q: Can patients book appointments online?
 
-**Q: Can patients book appointments on the site?**
-A: Yes. We integrate your scheduling or patient-portal tools, or add appointment request forms, so patients can book or request a visit easily online.
+A: Yes. We add appointment requests or real-time scheduling and connect it to your practice-management or EHR tool (Athenahealth, NexHealth, Jane, SimplePractice, and similar).
 
-**Q: How much does a healthcare website cost?**
-A: Most practice and clinic websites start around $1,500, scaling with the number of services, providers, and integrations. You get a fixed quote up front.
+Q: Is the site HIPAA compliant?
 
-### Let's bring in more patients.
+A: We build forms and integrations with HIPAA considerations in mind and use tools that support Business Associate Agreements where protected health information is involved. We align with your compliance team’s requirements.
 
-Tell us about your practice and we'll send a free, no-pressure quote within one business day.
+Q: Will the site be accessible (ADA / WCAG)?
 
- Get my free quote →
+A: Yes. We design and build to WCAG 2.1 AA so the site works with screen readers, keyboard navigation, and sufficient contrast — important for both inclusion and risk.
 
- Business websites
- Small business
- Fitness studios
+Q: Can you list accepted insurance and providers?
 
+A: Yes. We build clear insurance, services, and provider pages with structured data so patients self-qualify and search engines show the right details.
 
----
+Q: How much does a healthcare website cost?
 
+A: Most start around $1,500 and scale with scheduling integrations, number of providers and locations, and accessibility scope. You get a fixed quote up front.
+
+### Let’s make care easier to reach.
+
+Tell us about your practice and we’ll send a free, no-pressure quote within one business day.
+
+Get my free quote →
+Salons & spasLaw firmsSmall business
+
+======================================================================
+URL: https://ocarina.digital/contractor-web-design.html
 # Contractor & Trades Web Design | Get More Jobs | Ocarina
+Contractor and trades web design that books more jobs. Ocarina builds fast, trustworthy websites for construction, home services, and trades with easy quote requests. Get a free quote.
 
-*URL: https://ocarina.digital/contractor-web-design.html*
-
-Home / Industries / Contractor & Trades Web Design
- Industries / Trades & Contractors
+Home/Industries/Contractor & Trades Web Design
+Industries / Trades & Contractors
 
 ## Contractor websites that book more jobs.
 
 When someone needs a contractor, they want proof you do great work and an easy way to reach you. Ocarina builds fast, trustworthy websites for construction and home-service businesses that show your projects, build credibility, and turn visitors into quote requests and calls.
 
- Get my free quote →
- See our work
+Get my free quote →
+See our work
+
+### When something breaks, they call the first name they trust
+
+Trade work is bought in a hurry and on a phone — a burst pipe, a dead AC, a panel that will not reset. The homeowner searches, taps two or three results, and calls whoever looks legit and answers fastest. Your website’s only job in that moment is to win the call, and most contractor sites quietly lose it.
+
+- No phone number above the fold — the one thing an emergency caller needs
+
+- No service area, so visitors cannot tell if you even cover them
+
+- No reviews or real project photos to prove you are the trustworthy choice
+
+- Slow to load and hard to use one-handed on a phone
 
 ### Built to win the call
+Mobile-first, trust-forward, and engineered for local search.
 
-Trades win on trust and responsiveness. We put your best work, reviews, and service area front and center, with a quote request or click-to-call never more than a tap away.
+- Tap-to-call, everywhere
+A sticky call button and quote form on every page — most trade leads are phone calls, so we make calling effortless.
 
-**Quote requests**:
-Forms and click-to-call that route leads straight to your phone.
+- Service area, made obvious
+The towns and zip codes you cover, with location pages that rank for each one.
 
-**Project galleries**:
-Before-and-after photos that prove the quality of your work.
+- Proof you can trust
+Google reviews and before/after project galleries positioned to close the deal.
 
-**Service & area**:
-Clear services and the areas you cover so the right jobs find you.
+- Quote requests that convert
+Short forms with photo upload so homeowners can describe the job in seconds.
 
-**Found on Google**:
-Local SEO so you show up when people search for your trade.
+- Emergency-ready
+A clear 24/7 path for urgent jobs, when winning the call matters most.
 
-### For every trade
+- Financing & offers
+Financing options and seasonal promotions surfaced for big-ticket installs.
 
-General contractors, builders, plumbers, electricians, HVAC, landscapers, and more, we tailor the site to the jobs you want most. Most trades use our small business web design as a base, and a single promotion can run on a landing page .
+### Engineered for local leads
 
- FAQ
+Trades live and die by local search and reputation. We build around both. A typical build includes:
+
+- A fast, mobile-first site with click-to-call and quote forms on every page
+
+- Service and location pages targeting each trade and town you want to win
+
+- Google Business Profile optimization and a review-generation strategy
+
+- Before/after galleries and trust badges (licensed, insured, bonded)
+
+- Local schema so you show up in the map pack and “near me” searches
+
+Platforms we build on & integrate
+
+Google Business ProfileJobberServiceTitanHousecall ProLocal Services Ads
+
+FAQ
 
 ### Contractor questions.
 
-**Q: What should a contractor website include?**
-A: Photos of past projects, clear services and service areas, reviews and licensing details, and an easy quote request or click-to-call. We design around generating leads.
+Q: What is the most important thing on a contractor website?
 
-**Q: Will my contractor website help me get found locally?**
-A: Yes. We build in local SEO and structured data so you appear when nearby customers search for your trade.
+A: The phone number and a click-to-call button, above the fold and on every page. Most trade leads are calls, often urgent, so we make calling you the easiest thing on the site.
 
-**Q: How much does a contractor website cost?**
-A: Most contractor and trades websites start around $1,500, scaling with pages and features. You get a fixed quote up front.
+Q: Will it help me rank in my service area?
 
-### Let's book you more jobs.
+A: Yes. We build location and service pages, optimize your Google Business Profile, and add local schema so you compete in the map pack and “near me” searches for each town you serve.
 
-Tell us about your trade and we'll send a free, no-pressure quote within one business day.
+Q: Can homeowners request a quote online?
 
- Get my free quote →
+A: Yes. We add short quote-request forms — with photo upload so they can show the job — that send straight to your phone or job-management tool like Jobber or ServiceTitan.
 
- Small business
- Automotive
- Real estate
+Q: Do you show that I am licensed and insured?
 
+A: Absolutely. Trust badges, license numbers, reviews, and real project photos are front and center, because that is what wins a cautious homeowner.
 
----
+Q: How much does a contractor website cost?
 
+A: Most start around $1,500 and scale with the number of services, locations, and integrations. You get a fixed quote up front.
+
+### Let’s win you more calls.
+
+Tell us about your trade and service area, and we’ll send a free, no-pressure quote within one business day.
+
+Get my free quote →
+Small businessAutomotiveReal estate
+
+======================================================================
+URL: https://ocarina.digital/automotive-web-design.html
 # Automotive Web Design | Auto Shop & Dealer Websites | Ocarina
+Automotive web design that drives bookings. Ocarina builds fast websites for auto repair shops, dealers, and detailers with service booking and quotes. U.S. based studio. Get a free quote.
 
-*URL: https://ocarina.digital/automotive-web-design.html*
-
-Home / Industries / Automotive Web Design
- Industries / Automotive & Repair
+Home/Industries/Automotive Web Design
+Industries / Automotive & Repair
 
 ## Automotive websites that drive bookings.
 
 Drivers choose the shop that looks trustworthy and is easy to reach. Ocarina builds fast, professional websites for auto repair shops, dealers, and detailers that present your services clearly, build confidence, and make booking a service or requesting a quote simple.
 
- Get my free quote →
- See our work
+Get my free quote →
+See our work
 
-### Built to keep your bays full
+### Drivers pick the shop that is easy to trust and easy to book
 
-We lead with trust, services, reviews, and certifications, and make booking or calling effortless, so more visitors become appointments.
+Whether it is an oil change, a brake job, or a new set of wheels, drivers research on their phone and decide on two things: do other people trust this place, and how painless is the next step? Automotive buyers are wary of being upsold, so the shops and dealers that win make the process transparent and the booking effortless.
 
-**Service booking**:
-Appointment requests or scheduling so customers book online.
+- No online scheduling — booking a service means calling during work hours
 
-**Services & pricing**:
-Clear service lists that set expectations and reduce calls.
+- No reviews, so a wary driver has no reason to trust you over the chain down the road
 
-**Trust signals**:
-Reviews, certifications, and warranties that build confidence.
+- Specials and coupons buried, when they are exactly what drives the click
 
-**Found locally**:
-Local SEO so nearby drivers find your shop first.
+- For dealers: inventory that is outdated, slow, or hard to search on mobile
 
-### For shops, dealers, and detailers
+### What drives bookings and trust
+Transparent, review-forward, and easy to act on.
 
-From independent repair shops to dealerships and detailing studios, we tailor the site to how you take work. Most shops use our small business web design as a foundation.
+- Online service scheduling
+Shopmonkey, Tekmetric, or your DMS scheduler embedded so drivers book service any time.
 
- FAQ
+- Reviews that build trust
+Google reviews surfaced prominently — the deciding factor for a skeptical driver.
+
+- Specials & coupons
+Current offers front and center, with clear redemption, to drive the first visit.
+
+- Inventory that is fast
+For dealers, searchable, mobile-friendly inventory with a real-time feed and lead capture.
+
+- Services, made clear
+Plain-language service pages that reduce phone questions and pre-qualify jobs.
+
+- Found locally
+Local SEO and Google Business Profile for “mechanic near me” and “tire shop near me.”
+
+### From search to service bay
+
+Repair shop, dealership, or detailer — we build around the booking or the lead. A typical build includes:
+
+- A mobile-first site with online scheduling or inventory search front and center
+
+- Service and specials pages that answer questions and drive visits
+
+- Google Business Profile optimization and a review-generation plan
+
+- Inventory feed and lead capture for dealers, or booking integration for shops
+
+- Local SEO and schema for each service and location
+
+Platforms we build on & integrate
+
+ShopmonkeyTekmetricShop-WareDealerSocketGoogle Business Profile
+
+FAQ
 
 ### Automotive questions.
 
-**Q: Can customers book a service online?**
-A: Yes. We add appointment requests or integrate your scheduling tool so customers can book or request a service directly from the site.
+Q: Can customers book service online?
 
-**Q: What should an auto shop website include?**
-A: Clear services, pricing or estimates, reviews, certifications, hours and location, and an easy way to book or call. We design around filling your schedule.
+A: Yes. We integrate your scheduler (Shopmonkey, Tekmetric, Shop-Ware, or your DMS) so drivers book service appointments without calling.
 
-**Q: How much does an automotive website cost?**
-A: Most auto shop and dealer websites start around $1,500, depending on features and inventory. You get a fixed quote up front.
+Q: I run a dealership — can you handle inventory?
 
-### Let's fill your schedule.
+A: Yes. We build fast, searchable, mobile-friendly inventory with a real-time feed from your DMS and lead capture on every vehicle.
 
-Tell us about your shop and we'll send a free, no-pressure quote within one business day.
+Q: How do I get more reviews and trust?
 
- Get my free quote →
+A: We surface your best Google reviews where they count and set up a simple review-generation flow, because for automotive, trust is the whole game.
 
- Contractors
- Small business
- Business websites
+Q: Can you feature specials and coupons?
 
+A: Yes. We make current offers easy to find and redeem — they are one of the biggest drivers of first visits.
 
----
+Q: How much does an automotive website cost?
 
+A: Service-shop sites typically start around $1,500; dealer sites with inventory run higher. You get a fixed quote up front.
+
+### Let’s keep your bays full.
+
+Tell us about your shop or dealership and we’ll send a free, no-pressure quote within one business day.
+
+Get my free quote →
+Trades & contractorsSmall businessRetail & e-commerce
+
+======================================================================
+URL: https://ocarina.digital/real-estate-web-design.html
 # Real Estate Web Design | Agent & Brokerage Websites | Ocarina
+Real estate web design that generates leads. Ocarina builds fast websites for agents, brokers, and property managers with listings and lead capture. U.S. based studio. Get a free quote.
 
-*URL: https://ocarina.digital/real-estate-web-design.html*
-
-Home / Industries / Real Estate Web Design
- Industries / Real Estate & Property
+Home/Industries/Real Estate Web Design
+Industries / Real Estate & Property
 
 ## Real estate websites that generate leads.
 
 In real estate, your brand and your responsiveness win the listing. Ocarina builds fast, photo-forward websites for agents, brokerages, and property managers that showcase properties beautifully, capture buyer and seller leads, and make you look like the obvious choice in your market.
 
- Get my free quote →
- See our work
+Get my free quote →
+See our work
 
-### Built to capture buyers and sellers
+### Buyers come for listings; you keep them for you
 
-Property is visual and decisions are fast, so we lead with stunning imagery and make the next step, booking a showing, requesting a valuation, or contacting you, impossible to miss.
+Real estate is a search-and-trust business. Buyers want to browse listings the second the mood strikes, and sellers want to know what their home is worth — both, immediately, on their phone. The agents who win online give people those tools and capture the lead in the process, instead of sending every visitor straight to a portal.
 
-**Photo-forward**:
-Layouts that make listings and neighborhoods look their best.
+- No IDX/MLS search, so buyers leave for a portal and never come back
 
-**Listings & IDX**:
-Live MLS/IDX feeds or curated featured listings, your call.
+- No lead capture — saved searches, home valuation — so traffic does not become contacts
 
-**Lead capture**:
-Valuation, showing, and contact forms routed straight to you.
+- Slow, image-heavy pages that crawl on a phone
 
-**Found locally**:
-SEO and structured data so you rank in your market.
+- A forgettable agent brand that blends into every other site in the market
 
-### For agents, brokers, and managers
+### What captures buyers and sellers
+Listings, lead capture, and local authority — working together.
 
-Whether you're a solo agent building a personal brand or a brokerage with a full team, we tailor the site to your goals. Most clients use our business website design as a base, and a single luxury listing or campaign can shine on a dedicated landing page .
+- IDX / MLS listing search
+Live, fast, filterable property search via iHomefinder, Realtyna, or IDX Broker — keeping buyers on your site.
 
- FAQ
+- Lead capture that works
+Saved searches and gated listing alerts that turn anonymous browsers into named leads.
 
-### Real estate questions.
+- Home-valuation tool
+A “what’s my home worth” flow that captures seller leads — the highest-value contact you can get.
 
-**Q: What should a real estate website include?**
-A: High-quality photography, current listings or an IDX feed, clear neighborhood or service-area information, agent bios, testimonials, and prominent lead capture so buyers and sellers can reach you easily.
+- CRM-connected
+Leads flow straight into Follow Up Boss, kvCORE, or BoldTrail so nothing slips.
 
-**Q: Can you connect MLS or IDX listings?**
-A: Yes. We can integrate IDX or MLS listing feeds so your site shows live inventory, or build a curated featured-listings approach if you prefer.
+- Neighborhood authority
+Area and community guides that rank locally and prove you know the market.
 
-**Q: How much does a real estate website cost?**
-A: Most agent and brokerage websites start around $1,500, with IDX integration and larger brokerage builds quoted higher. You get a fixed quote up front.
+- A brand that is yours
+Agent and brokerage branding that stands apart from the cookie-cutter portal look.
 
-### Let's win you more listings.
+### Your own corner of the market
 
-Tell us about your real estate business and we'll send a free, no-pressure quote within one business day.
+For a solo agent, a team, or a brokerage, we build a site that earns traffic and keeps the lead. A typical build includes:
 
- Get my free quote →
+- IDX/MLS integration with fast, mobile-first property search
 
- Business websites
- Small business
- Law firms
+- Home-valuation and saved-search lead capture wired to your CRM
 
+- Neighborhood and community guides for local SEO authority
 
----
+- Featured listings, testimonials, and a strong agent brand
 
+- Speed optimization so image-heavy pages still load fast
+
+Platforms we build on & integrate
+
+IDX BrokeriHomefinderRealtynaFollow Up BosskvCOREBoldTrail
+
+FAQ
+
+### Real Estate questions.
+
+Q: Can you add MLS / IDX listing search?
+
+A: Yes. We integrate IDX (iHomefinder, Realtyna, IDX Broker) so buyers search live MLS listings on your site, with fast, mobile-first results that keep them with you instead of a portal.
+
+Q: How do I capture more leads?
+
+A: Saved searches, listing alerts, and a home-valuation tool turn browsers into named contacts — and we wire those leads straight into your CRM (Follow Up Boss, kvCORE, BoldTrail).
+
+Q: Will it connect to my CRM?
+
+A: Yes. Lead capture flows directly into the CRM you already use, so follow-up is instant and nothing falls through the cracks.
+
+Q: Can you help me rank locally?
+
+A: Yes. Neighborhood and community guides, local schema, and on-page SEO build the local authority that ranks you for the areas you farm.
+
+Q: How much does a real estate website cost?
+
+A: Most start around $1,500 to $3,000 depending on IDX integration, CRM setup, and the depth of local content. You get a fixed quote up front.
+
+### Let’s capture more of your market.
+
+Tell us about your real estate business and we’ll send a free, no-pressure quote within one business day.
+
+Get my free quote →
+Small businessLaw firmsTrades & contractors
+
+======================================================================
+URL: https://ocarina.digital/law-firm-web-design.html
 # Law Firm Web Design | Websites That Win Clients | Ocarina
+Law firm web design that wins clients. Ocarina builds credible, fast websites for attorneys and law firms with clear practice areas and lead capture. U.S. based studio. Get a free quote.
 
-*URL: https://ocarina.digital/law-firm-web-design.html*
-
-Home / Industries / Law Firm Web Design
- Industries / Law & Professional Services
+Home/Industries/Law Firm Web Design
+Industries / Law & Professional Services
 
 ## Law firm websites that win clients' trust.
 
 When someone needs a lawyer, they're anxious and they're comparing. Your website has seconds to signal that your firm is credible, capable, and the safe choice. Ocarina builds polished, fast websites for attorneys and law firms that clearly present your practice areas and results, and make requesting a consultation effortless.
 
- Get my free quote →
- See a law firm site we built
+Get my free quote →
+See a law firm site we built
 
-### Designed to convert anxious searchers into consultations
+### People hire the firm that feels both capable and human
 
-Legal clients buy on trust. We lead with the signals that earn it, experience, results, credentials, and clear answers, then remove every obstacle between a worried prospect and a phone call.
+Someone looking for a lawyer is usually stressed, often urgent, and always wary. They are weighing competence against approachability, and they decide fast — frequently choosing the firm that responds first. Your website has to do two things at once: signal real authority, and make reaching out feel easy and safe.
 
-**Instant credibility**:
-Professional design and trust signals that reassure prospective clients fast.
+- No clear practice areas, so a visitor cannot tell if you handle their problem
 
-**Clear practice areas**:
-Dedicated, well-structured pages for each area of law you handle.
+- Thin attorney bios that fail to establish credibility and trust
 
-**Easy consultations**:
-Prominent calls to action and forms that route inquiries straight to you.
+- A slow, formal intake process when prospects want to talk now
 
-**Found on Google**:
-Technical SEO and practice-area pages so the right clients find you.
+- Generic “lawyer template” design that signals nothing distinctive
 
-### Proven with real firms
+### What turns a visitor into a consultation
+Authority and accessibility, balanced — and built to convert intake.
 
-We rebuilt the website for David Naumann & Associates, and new client leads grew after launch. That's the goal for every legal site: a design that finally matches the quality of the firm's work. Need ongoing updates? Our redesign and care service keeps your site current, and most firms use our core business website design .
+- Clear practice areas
+Plain-language pages for each area you practice, so the right clients self-identify fast.
 
- FAQ
+- Attorney credibility
+Substantial bios — credentials, bar admissions, results, and the human behind them.
 
-### Law firm questions.
+- Frictionless intake
+Consultation requests, click-to-call, and optional live chat so prospects reach you in the moment.
 
-**Q: What makes a good law firm website?**
-A: Credibility and clarity. A strong law firm site quickly conveys trust, lists practice areas plainly, makes attorney credentials and results easy to find, and gives prospective clients an obvious way to request a consultation.
+- Trust signals
+Awards, ratings (Avvo, Super Lawyers), and testimonials where your jurisdiction permits.
 
-**Q: Can you help my law firm get found on Google?**
-A: Yes. We build in technical SEO and clean structure for your practice areas so the right clients can find you, and we can create dedicated pages for each practice area to improve visibility.
+- Built to be found
+Local SEO and practice-area content that ranks for high-intent legal searches.
 
-**Q: How much does a law firm website cost?**
-A: Most law firm websites start around $1,500 and scale with the number of practice-area pages and attorney profiles. You get a fixed quote up front.
+- Confidential by design
+Secure, privacy-minded intake forms with appropriate disclaimers.
 
-### Let's grow your firm's caseload.
+### Authority that converts
 
-Tell us about your practice and we'll send a free, no-pressure quote within one business day.
+From a solo practitioner to a multi-partner firm, we build around credibility and intake. A typical build includes:
 
- Get my free quote →
+- Practice-area and attorney pages written for clients and for search
 
- Business websites
- Small business
- Healthcare
+- Consultation intake, click-to-call, and optional live chat or chatbot
 
+- Trust signals — ratings, awards, testimonials — placed to reassure
 
----
+- Local and practice-area SEO for the cases you want
 
+- Secure intake forms with the disclaimers your jurisdiction requires
+
+Platforms we build on & integrate
+
+ClioClio GrowCalendlyAvvoGoogle Business Profile
+
+A note on bar compliance: attorney advertising is governed by your state bar’s rules — on testimonials, results, disclaimers, and more. We build to accommodate those requirements and work from your guidance, but we are your web partner, not your ethics counsel; final review of advertising content should sit with the firm.
+
+FAQ
+
+### Law Firm questions.
+
+Q: How do I get more consultations from my site?
+
+A: Make reaching out effortless and reassuring: clear practice areas, strong attorney bios, prominent click-to-call and consultation requests, and optional live chat. Responding first wins a large share of legal clients, so we build for speed.
+
+Q: Can I show case results and testimonials?
+
+A: Often, within limits. Attorney advertising rules vary by state bar — on testimonials, results, and disclaimers. We build the site to accommodate your jurisdiction’s requirements and work from your firm’s guidance.
+
+Q: Will the intake forms be secure and confidential?
+
+A: Yes. We build privacy-minded intake forms with appropriate disclaimers, and can integrate with intake tools like Clio Grow so inquiries reach the right person securely.
+
+Q: Can you help me rank for my practice areas?
+
+A: Yes. Practice-area pages, local SEO, and high-intent content help you rank for the specific cases and jurisdictions you want.
+
+Q: How much does a law firm website cost?
+
+A: Most start around $1,500 and scale with the number of practice areas, attorneys, and integrations. You get a fixed quote up front.
+
+### Let’s turn searches into consultations.
+
+Tell us about your firm and we’ll send a free, no-pressure quote within one business day.
+
+Get my free quote →
+HealthcareReal estateSmall business
+
+======================================================================
+URL: https://ocarina.digital/education-web-design.html
 # Education & Tutoring Web Design | School Websites | Ocarina
+Education and tutoring web design that enrolls students. Ocarina builds clear, accessible websites for schools, tutors, and courses with easy enrollment. U.S. based studio. Get a free quote.
 
-*URL: https://ocarina.digital/education-web-design.html*
-
-Home / Industries / Education & Tutoring Web Design
- Industries / Education & Tutoring
+Home/Industries/Education & Tutoring Web Design
+Industries / Education & Tutoring
 
 ## Education websites that enroll students.
 
 Parents and students decide quickly whether a program is right for them. Ocarina builds clear, welcoming, accessible websites for schools, tutors, and course creators that explain your programs, build trust, and make enrolling or inquiring simple.
 
- Get my free quote →
- See our work
+Get my free quote →
+See our work
 
-### Built to grow enrollment
+### Families and students decide with their hearts and their checklists
 
-We make your programs easy to understand and the next step, enroll, apply, or inquire, impossible to miss, on a fast site that works for every family.
+Whether it is a private school, a tutoring center, or an online course, the audience is doing two things at once: feeling whether they belong here, and checking whether the practical details line up — programs, cost, schedule, how to enroll. The institutions that convert make both the emotional and the logistical answers effortless to find.
 
-**Easy enrollment**:
-Inquiry and enrollment forms that route straight to you.
+- Enrollment or application buried instead of being the obvious next step
 
-**Clear programs**:
-Well-structured pages for courses, classes, and offerings.
+- Programs and curriculum described vaguely, leaving families guessing
 
-**Trust & results**:
-Testimonials, outcomes, and credentials that reassure families.
+- An out-of-date calendar that erodes trust in everything else
 
-**Accessible**:
-Readable, mobile-friendly, and built with accessibility in mind.
+- Inaccessible to students and families using assistive technology
 
-### For schools, tutors, and course creators
+### What moves families to enroll
+Warm, clear, accessible, and organized around the decision.
 
-From private tutors and test-prep to schools and online course creators, we tailor the site to how you enroll. Independent educators often start with our small business web design , and a course launch can run on a landing page .
+- Programs & curriculum
+Clear program pages that answer what is taught, for whom, and what outcomes to expect.
 
- FAQ
+- Enrollment made obvious
+Apply, inquire, and enroll flows front and center, connected to your SIS or CRM.
+
+- Accessibility first
+WCAG 2.1 AA and Section 508-minded builds so every student and family can use the site.
+
+- Always-current calendar
+Events, term dates, and open houses that are easy to keep accurate.
+
+- Faculty & community
+Faculty bios and student life that let families feel the culture before they visit.
+
+- Portals & logins
+Clean links to parent, student, and LMS portals you already run.
+
+### Built for trust and access
+
+From K–12 and higher ed to tutoring and online courses, we design around the enrollment journey and accessibility obligations. A typical build includes:
+
+- Program, admissions, and faculty pages written for families and search
+
+- Inquiry and application flows connected to your SIS, LMS, or CRM
+
+- Accessibility (WCAG 2.1 AA / Section 508) built in from the start
+
+- An events calendar and news area you can manage yourself
+
+- Local and program SEO so the right families find you
+
+Platforms we build on & integrate
+
+BlackbaudFACTSCanvasGoogle Workspace for EducationCalendly
+
+A note on accessibility: educational institutions often carry ADA and Section 508 obligations. We build to WCAG 2.1 AA so the site works with assistive technology — supporting both inclusion and compliance — and align with your institution’s specific accessibility requirements.
+
+FAQ
 
 ### Education questions.
 
-**Q: What should an education or tutoring website include?**
-A: Clear program and pricing information, instructor bios and credentials, testimonials and results, and an easy way to enroll or inquire, all on a fast, accessible site.
+Q: Can families apply or enroll online?
 
-**Q: Can students enroll or book sessions online?**
-A: Yes. We add enrollment and inquiry forms, or integrate your scheduling and payment tools, so students can sign up directly.
+A: Yes. We build inquiry, application, and enrollment flows and connect them to your student information system, LMS, or CRM (Blackbaud, FACTS, Canvas, and similar).
 
-**Q: How much does an education website cost?**
-A: Most school and tutoring websites start around $1,500, scaling with the number of programs and features. You get a fixed quote up front.
+Q: Will the site be accessible (ADA / Section 508)?
 
-### Let's grow your enrollment.
+A: Yes. We build to WCAG 2.1 AA so the site works with screen readers, keyboard navigation, and proper contrast — important for inclusion and for the accessibility obligations many schools carry.
 
-Tell us about your program and we'll send a free, no-pressure quote within one business day.
+Q: Can staff keep the calendar and news updated?
 
- Get my free quote →
+A: Yes. We set up an easy-to-manage events calendar and news area so term dates, open houses, and announcements stay current without a developer.
 
- Small business
- Nonprofits
- Startups
+Q: Can you link to our portals and LMS?
 
+A: Yes. We provide clean, obvious access to parent, student, and LMS portals you already use, so families never go hunting for a login.
 
----
+Q: How much does an education website cost?
 
+A: Most start around $1,500 and scale with the number of programs, integrations, and accessibility scope. You get a fixed quote up front.
+
+### Let’s grow your enrollment.
+
+Tell us about your school or program and we’ll send a free, no-pressure quote within one business day.
+
+Get my free quote →
+NonprofitsHealthcareSmall business
+
+======================================================================
+URL: https://ocarina.digital/nonprofit-web-design.html
 # Nonprofit Web Design | Websites That Drive Donations | Ocarina
+Nonprofit web design that drives donations and volunteers. Ocarina builds moving, accessible websites for nonprofits and organizations with easy donate and sign-up. Get a free quote.
 
-*URL: https://ocarina.digital/nonprofit-web-design.html*
-
-Home / Industries / Nonprofit Web Design
- Industries / Nonprofits & Organizations
+Home/Industries/Nonprofit Web Design
+Industries / Nonprofits & Organizations
 
 ## Nonprofit websites that move people to act.
 
 Your mission deserves a website that tells your story and makes supporting you easy. Ocarina builds moving, accessible websites for nonprofits and organizations that turn visitors into donors, volunteers, and advocates, with donate and sign-up always within reach.
 
- Get my free quote →
- See our work
+Get my free quote →
+See our work
 
-### Built to advance your mission
+### People give to a story, then they give again to a system
 
-We lead with your story and impact, then remove every obstacle between a supporter and the action that helps, donating, volunteering, or signing up.
+Donors and volunteers act on emotion and stay for trust. Your website has to do both: move someone with the difference you make, then make giving or signing up so frictionless that the impulse becomes action. Most nonprofit sites win the heart and then lose the gift at a clunky donation form.
 
-**Easy donations**:
-Clear donate calls to action and integrations with your tools.
+- A donation flow with too many steps, or that kicks people to an off-brand page
 
-**Story-driven**:
-Design that communicates your mission, impact, and need.
+- No recurring-gift option — the single biggest driver of sustainable funding
 
-**Volunteer sign-up**:
-Forms and pages that turn interest into action.
+- Impact told in numbers no one feels, instead of stories they remember
 
-**Accessible**:
-Inclusive, mobile-friendly, and fast for every supporter.
+- Volunteer and email sign-ups hidden instead of invited
 
-### For causes and organizations of every size
+### What turns visitors into supporters
+Story-led, trust-building, and engineered for the gift.
 
-From grassroots causes to established organizations and associations, we tailor the site to how you raise support. Smaller organizations often start with our small business web design ; larger ones with custom needs may want our enterprise web design .
+- Frictionless donations
+Donorbox, Givebutter, or Stripe embedded with one-tap amounts and Apple/Google Pay — fewer steps, more gifts.
 
- FAQ
+- Recurring giving
+Monthly-gift options designed in, because sustaining donors are the lifeblood of funding.
+
+- Impact storytelling
+Stories, photography, and outcomes that make the mission felt, not just stated.
+
+- Volunteer & email capture
+Simple sign-ups that grow your base of people and recurring support.
+
+- Transparency & trust
+Financials, ratings, and accountability signals that reassure first-time donors.
+
+- Campaigns & events
+Landing pages for appeals, galas, and giving days that you can spin up fast.
+
+### Designed to move people to give
+
+For grassroots groups and established nonprofits alike, we build around the gift and the relationship. A typical build includes:
+
+- A home page that leads with impact and an obvious, frictionless way to give
+
+- Donation and recurring-gift integration with Donorbox, Givebutter, or Stripe
+
+- Volunteer, newsletter, and event sign-ups to grow your community
+
+- Impact and transparency pages that build donor confidence
+
+- Campaign landing pages for appeals and giving days
+
+Platforms we build on & integrate
+
+DonorboxGivebutterStripeClassyDonorPerfectMailchimp
+
+FAQ
 
 ### Nonprofit questions.
 
-**Q: Can you add online donations to our website?**
-A: Yes. We integrate your donation platform or payment processor and design clear, prominent donate calls to action throughout the site.
+Q: What is the most important thing on a nonprofit site?
 
-**Q: What should a nonprofit website include?**
-A: A compelling story and mission, your impact and programs, ways to give or get involved, transparency and trust signals, and an easy donate button. We design around action.
+A: A frictionless donation flow paired with real impact storytelling. We lead with the difference you make, then make giving — especially recurring giving — take as few taps as possible.
 
-**Q: How much does a nonprofit website cost?**
-A: Most nonprofit websites start around $1,500, scaling with pages and integrations. You get a fixed quote up front, and we're happy to work with mission budgets.
+Q: Can you set up recurring donations?
 
-### Let's advance your mission.
+A: Yes. We design monthly giving into the donation flow using Donorbox, Givebutter, Stripe, or Classy. Sustaining donors are the most valuable supporters you can build.
 
-Tell us about your organization and we'll send a free, no-pressure quote within one business day.
+Q: Can supporters volunteer or sign up from the site?
 
- Get my free quote →
+A: Yes. We add simple volunteer and newsletter sign-ups, and can spin up campaign pages for appeals, galas, and giving days like GivingTuesday.
 
- Small business
- Education
- Healthcare
+Q: Do nonprofits get any discount?
 
+A: Tell us about your organization and budget — we work with you. Mission-driven groups are exactly who we like building for.
 
----
+Q: How much does a nonprofit website cost?
 
+A: Most start around $1,500 and scale with donation and CRM integrations and the depth of content. You get a fixed quote up front.
+
+### Let’s grow your support.
+
+Tell us about your mission and we’ll send a free, no-pressure quote within one business day.
+
+Get my free quote →
+EducationHealthcareSmall business
+
+======================================================================
+URL: https://ocarina.digital/startup-saas-web-design.html
 # Startup & SaaS Web Design | Product Websites | Ocarina
+Startup and SaaS web design that converts. Ocarina builds fast, modern websites and product landing pages for founders and SaaS teams that drive signups. U.S. based studio. Get a free quote.
 
-*URL: https://ocarina.digital/startup-saas-web-design.html*
-
-Home / Industries / Startup & SaaS Web Design
- Industries / Startups & SaaS
+Home/Industries/Startup & SaaS Web Design
+Industries / Startups & SaaS
 
 ## Startup and SaaS websites that convert.
 
 For a startup, your website is the product's first demo. Ocarina builds fast, modern, conversion-focused websites and product landing pages for founders and SaaS teams that explain what you do in seconds and turn visitors into signups, demos, and trials.
 
- Get my free quote →
- See our work
+Get my free quote →
+See our work
 
-### Built to convert and explain
+### You have one scroll to make the value obvious
 
-We translate your product into a clear story and a crisp interface, with the primary action, sign up, start a trial, or book a demo, front and center.
+SaaS and startup buyers are smart, busy, and skeptical. They land on your site, give you about one scroll, and decide whether you are worth a demo or a trial. The product might be brilliant, but if the value is not instantly clear — what it does, who it is for, why it is better — they bounce. Conversion is a design problem as much as a product one.
 
-**Conversion-focused**:
-Messaging and CTAs built around signups, trials, and demos.
+- A vague, clever headline that does not say what the product actually does
 
-**Product clarity**:
-Pages that explain features and value without the jargon.
+- No way to see it — no demo, screenshots, or interactive preview
 
-**Fast & modern**:
-Lean, polished builds that match the quality of your product.
+- Hidden or confusing pricing that adds friction instead of trust
 
-**Built to iterate**:
-A foundation you can update and A/B test as you grow.
+- Features listed without the benefit, so the value never lands
 
-### From pre-launch to scale-up
+### What converts visitors to signups
+Clarity, proof, and a frictionless path to “try it.”
 
-Whether you're launching an MVP or scaling a funded product, we tailor the site to your stage. A focused launch or campaign can run on a landing page , while a product that needs custom functionality fits our enterprise web design .
+- A value prop that lands
+A headline and hero that say exactly what you do and for whom — in one scroll.
 
- FAQ
+- Show the product
+Screenshots, product video, or an interactive demo so visitors get it instantly.
+
+- Pricing that builds trust
+Clear plans and a frictionless trial or demo path — the fewer steps to value, the better.
+
+- Proof that reassures
+Logos, testimonials, metrics, and integrations that de-risk the decision.
+
+- Conversion-tuned & fast
+Built on a fast modern stack, instrumented for analytics and A/B testing from day one.
+
+- Docs & integrations
+Clean docs, changelog, and integration pages that support buyers and SEO.
+
+### Engineered for growth
+
+From pre-launch to Series-and-beyond, we build a marketing site that converts and scales. A typical build includes:
+
+- A conversion-focused home, product, and pricing architecture
+
+- Demo/trial signup flows wired to your product and CRM
+
+- Analytics, event tracking, and A/B testing instrumented from launch
+
+- A fast modern stack (Next.js or similar) with a CMS your team can run
+
+- Programmatic SEO for integrations, use cases, and comparison pages
+
+Platforms we build on & integrate
+
+Next.jsWebflowVercelHubSpotSegmentStripe
+
+FAQ
 
 ### Startup & SaaS questions.
 
-**Q: What should a SaaS website include?**
-A: A clear value proposition above the fold, how-it-works and features, social proof, pricing, and a strong primary call to action like start free or book a demo. We design around conversion.
+Q: What matters most on a SaaS site?
 
-**Q: How fast can you build a startup website?**
-A: A focused product site or landing page can ship in days to about two weeks. We move at startup speed and confirm a timeline up front.
+A: Instant clarity and proof. A headline that says exactly what you do, a way to see the product, transparent pricing, and a frictionless path to a trial or demo. We design the whole page around that one decision.
 
-**Q: How much does a startup or SaaS website cost?**
-A: Most startup sites start around $1,500, with landing pages from $750 and custom product builds quoted higher. You get a fixed quote up front.
+Q: Should we show pricing?
 
-### Let's launch something great.
+A: In most cases, yes — even a starting price or “how it works” builds trust and filters for fit. For complex enterprise sales we design a “book a demo” path instead. We recommend the right call for your motion.
 
-Tell us about your product and we'll send a free, no-pressure quote within one business day.
+Q: Can you build on our stack (Next.js, Webflow)?
 
- Get my free quote →
+A: Yes. We build on a fast modern stack — Next.js on Vercel, or Webflow when your team wants to own content — instrumented for analytics and experimentation from day one.
 
- Landing pages
- Enterprise
- Business websites
+Q: Can you support SEO and content growth?
+
+A: Yes. We architect for programmatic SEO — integration, use-case, and comparison pages — and hand you a CMS your team can scale content with.
+
+Q: How much does a startup or SaaS site cost?
+
+A: Most start around $3,000 and scale with custom design, interactivity, and integrations. You get a fixed quote up front.
+
+### Let’s build a site that converts.
+
+Tell us about your product and we’ll send a free, no-pressure quote within one business day.
+
+Get my free quote →
+EnterpriseRetail & e-commerceSmall business
+
+======================================================================
+URL: https://ocarina.digital/quote.html
+# Get a Free Quote | Ocarina Web Design Studio
+Get a free, no-pressure website quote from Ocarina. Tell us about your project and we'll send a fixed quote within one business day.
+
+Home/Free Quote
+Free, no-pressure quote
+
+## Get your free quote.
+
+Tell us about your project and we'll send a free, fixed quote within one business day. No obligation, no spam — just a clear price and timeline.
+
+Get my free quote →
+

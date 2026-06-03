@@ -23,7 +23,9 @@
 <meta name="twitter:description" content="Fast websites for agents, brokers, and property managers with listings and lead capture." />
 <meta name="twitter:image" content="https://ocarina.digital/og-image.png" />
 
-<link rel="icon" id="favicon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237afcff'/%3E%3Cstop offset='.5' stop-color='%23a78bfa'/%3E%3Cstop offset='1' stop-color='%23ff7ad9'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3C/svg%3E" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" media="print" onload="this.media='all'" />
@@ -55,9 +57,11 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "What should a real estate website include?", "acceptedAnswer": { "@type": "Answer", "text": "High-quality photography, current listings or an IDX feed, clear neighborhood or service-area information, agent bios, testimonials, and prominent lead capture so buyers and sellers can reach you easily." } },
-    { "@type": "Question", "name": "Can you connect MLS or IDX listings?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We can integrate IDX or MLS listing feeds so your site shows live inventory, or build a curated featured-listings approach if you prefer." } },
-    { "@type": "Question", "name": "How much does a real estate website cost?", "acceptedAnswer": { "@type": "Answer", "text": "Most agent and brokerage websites start around $1,500, with IDX integration and larger brokerage builds quoted higher. You get a fixed quote up front." } }
+    { "@type": "Question", "name": "Can you add MLS / IDX listing search?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We integrate IDX (iHomefinder, Realtyna, IDX Broker) so buyers search live MLS listings on your site, with fast, mobile-first results that keep them with you instead of a portal." } },
+    { "@type": "Question", "name": "How do I capture more leads?", "acceptedAnswer": { "@type": "Answer", "text": "Saved searches, listing alerts, and a home-valuation tool turn browsers into named contacts — and we wire those leads straight into your CRM (Follow Up Boss, kvCORE, BoldTrail)." } },
+    { "@type": "Question", "name": "Will it connect to my CRM?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Lead capture flows directly into the CRM you already use, so follow-up is instant and nothing falls through the cracks." } },
+    { "@type": "Question", "name": "Can you help me rank locally?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Neighborhood and community guides, local schema, and on-page SEO build the local authority that ranks you for the areas you farm." } },
+    { "@type": "Question", "name": "How much does a real estate website cost?", "acceptedAnswer": { "@type": "Answer", "text": "Most start around $1,500 to $3,000 depending on IDX integration, CRM setup, and the depth of local content. You get a fixed quote up front." } }
   ]
 }
 </script>
@@ -74,6 +78,7 @@
   <nav id="nav">
     <a href="index.html" class="logo" data-cursor><span class="gem"></span>ocarina</a>
     <div class="nav-links" id="navLinks">
+      <a href="index.html" data-cursor>Home</a>
       <div class="nav-item has-menu">
         <a href="index.html#services" data-cursor>Services</a>
         <div class="nav-menu">
@@ -107,7 +112,7 @@
     </div>
     <span class="nav-div" aria-hidden="true"></span>
     <div class="nav-right">
-      <a href="index.html#contact" class="nav-cta" data-cursor>Get a quote</a>
+      <a href="quote.html" class="nav-cta" data-cursor>Get a quote</a>
       <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </nav>
@@ -119,7 +124,7 @@
       <h1 class="reveal">Real estate websites that generate leads.</h1>
       <p class="lede reveal">In real estate, your brand and your responsiveness win the listing. Ocarina builds fast, photo-forward websites for agents, brokerages, and property managers that showcase properties beautifully, capture buyer and seller leads, and make you look like the obvious choice in your market.</p>
       <div class="hero-actions reveal">
-        <a href="index.html#contact" class="btn btn-primary" data-cursor>Get my free quote →</a>
+        <a href="quote.html" class="btn btn-primary" data-cursor>Get my free quote →</a>
         <a href="index.html#work" class="btn btn-ghost" data-cursor>See our work</a>
       </div>
     </div>
@@ -127,43 +132,45 @@
 
   <section>
     <div class="wrap prose">
-      <h2 class="reveal">Built to capture buyers and sellers</h2>
-      <p class="reveal">Property is visual and decisions are fast, so we lead with stunning imagery and make the next step, booking a showing, requesting a valuation, or contacting you, impossible to miss.</p>
-      <div class="feature-grid reveal">
-        <div class="feature"><h3>Photo-forward</h3><p>Layouts that make listings and neighborhoods look their best.</p></div>
-        <div class="feature"><h3>Listings &amp; IDX</h3><p>Live MLS/IDX feeds or curated featured listings, your call.</p></div>
-        <div class="feature"><h3>Lead capture</h3><p>Valuation, showing, and contact forms routed straight to you.</p></div>
-        <div class="feature"><h3>Found locally</h3><p>SEO and structured data so you rank in your market.</p></div>
-      </div>
+      <h2 class="reveal">Buyers come for listings; you keep them for you</h2>
+      <p class="lead reveal">Real estate is a search-and-trust business. Buyers want to browse listings the second the mood strikes, and sellers want to know what their home is worth &mdash; both, immediately, on their phone. The agents who win online give people those tools and capture the lead in the process, instead of sending every visitor straight to a portal.</p>
+      <ul class="reveal"><li>No IDX/MLS search, so buyers leave for a portal and never come back</li><li>No lead capture &mdash; saved searches, home valuation &mdash; so traffic does not become contacts</li><li>Slow, image-heavy pages that crawl on a phone</li><li>A forgettable agent brand that blends into every other site in the market</li></ul>
+    </div>
+  </section>
 
-      <h2 class="reveal">For agents, brokers, and managers</h2>
-      <p class="reveal">Whether you're a solo agent building a personal brand or a brokerage with a full team, we tailor the site to your goals. Most clients use our <a href="business-website-design.html">business website design</a> as a base, and a single luxury listing or campaign can shine on a dedicated <a href="landing-page-design.html">landing page</a>.</p>
+  <section>
+    <div class="wrap">
+      <div class="head reveal"><h2>What captures buyers and sellers</h2><p>Listings, lead capture, and local authority &mdash; working together.</p></div>
+      <div class="feature-grid reveal"><div class="feature"><h3>IDX / MLS listing search</h3><p>Live, fast, filterable property search via iHomefinder, Realtyna, or IDX Broker &mdash; keeping buyers on your site.</p></div><div class="feature"><h3>Lead capture that works</h3><p>Saved searches and gated listing alerts that turn anonymous browsers into named leads.</p></div><div class="feature"><h3>Home-valuation tool</h3><p>A &ldquo;what&rsquo;s my home worth&rdquo; flow that captures seller leads &mdash; the highest-value contact you can get.</p></div><div class="feature"><h3>CRM-connected</h3><p>Leads flow straight into Follow Up Boss, kvCORE, or BoldTrail so nothing slips.</p></div><div class="feature"><h3>Neighborhood authority</h3><p>Area and community guides that rank locally and prove you know the market.</p></div><div class="feature"><h3>A brand that is yours</h3><p>Agent and brokerage branding that stands apart from the cookie-cutter portal look.</p></div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap prose">
+      <h2 class="reveal">Your own corner of the market</h2>
+      <p class="reveal">For a solo agent, a team, or a brokerage, we build a site that earns traffic and keeps the lead. A typical build includes:</p>
+      <ul class="reveal"><li>IDX/MLS integration with fast, mobile-first property search</li><li>Home-valuation and saved-search lead capture wired to your CRM</li><li>Neighborhood and community guides for local SEO authority</li><li>Featured listings, testimonials, and a strong agent brand</li><li>Speed optimization so image-heavy pages still load fast</li></ul>
+      <p class="reveal" style="margin-top:34px"><strong>Platforms we build on &amp; integrate</strong></p>
+      <div class="toolset reveal"><span>IDX Broker</span><span>iHomefinder</span><span>Realtyna</span><span>Follow Up Boss</span><span>kvCORE</span><span>BoldTrail</span></div>
+      
     </div>
   </section>
 
   <section id="faq">
     <div class="wrap">
       <div class="kick reveal">FAQ</div>
-      <div class="head reveal"><h2>Real estate <span class="opal-text">questions.</span></h2></div>
-      <div class="faq reveal">
-        <details><summary>What should a real estate website include?</summary><div class="a">High-quality photography, current listings or an IDX feed, clear neighborhood or service-area information, agent bios, testimonials, and prominent lead capture so buyers and sellers can reach you easily.</div></details>
-        <details><summary>Can you connect MLS or IDX listings?</summary><div class="a">Yes. We can integrate IDX or MLS listing feeds so your site shows live inventory, or build a curated featured-listings approach if you prefer.</div></details>
-        <details><summary>How much does a real estate website cost?</summary><div class="a">Most agent and brokerage websites start around $1,500, with IDX integration and larger brokerage builds quoted higher. You get a fixed quote up front.</div></details>
-      </div>
+      <div class="head reveal"><h2>Real Estate <span class="opal-text">questions.</span></h2></div>
+      <div class="faq reveal"><details><summary>Can you add MLS / IDX listing search?</summary><div class="a">Yes. We integrate IDX (iHomefinder, Realtyna, IDX Broker) so buyers search live MLS listings on your site, with fast, mobile-first results that keep them with you instead of a portal.</div></details><details><summary>How do I capture more leads?</summary><div class="a">Saved searches, listing alerts, and a home-valuation tool turn browsers into named contacts &mdash; and we wire those leads straight into your CRM (Follow Up Boss, kvCORE, BoldTrail).</div></details><details><summary>Will it connect to my CRM?</summary><div class="a">Yes. Lead capture flows directly into the CRM you already use, so follow-up is instant and nothing falls through the cracks.</div></details><details><summary>Can you help me rank locally?</summary><div class="a">Yes. Neighborhood and community guides, local schema, and on-page SEO build the local authority that ranks you for the areas you farm.</div></details><details><summary>How much does a real estate website cost?</summary><div class="a">Most start around $1,500 to $3,000 depending on IDX integration, CRM setup, and the depth of local content. You get a fixed quote up front.</div></details></div>
     </div>
   </section>
 
   <section>
     <div class="wrap">
       <div class="cta-band reveal">
-        <h2>Let's win you more listings.</h2>
-        <p>Tell us about your real estate business and we'll send a free, no-pressure quote within one business day.</p>
-        <a href="index.html#contact" class="btn btn-primary" data-cursor>Get my free quote →</a>
-        <div class="related" style="justify-content:center">
-          <a href="business-website-design.html" data-cursor>Business websites</a>
-          <a href="small-business-web-design.html" data-cursor>Small business</a>
-          <a href="law-firm-web-design.html" data-cursor>Law firms</a>
-        </div>
+        <h2>Let&rsquo;s capture more of your market.</h2>
+        <p>Tell us about your real estate business and we&rsquo;ll send a free, no-pressure quote within one business day.</p>
+        <a href="quote.html" class="btn btn-primary" data-cursor>Get my free quote &rarr;</a>
+        <div class="related" style="justify-content:center"><a href="small-business-web-design.html" data-cursor>Small business</a><a href="law-firm-web-design.html" data-cursor>Law firms</a><a href="contractor-web-design.html" data-cursor>Trades &amp; contractors</a></div>
       </div>
     </div>
   </section>
@@ -206,14 +213,14 @@
           <a href="index.html#work" data-cursor>Portfolio</a>
           <a href="index.html#pricing" data-cursor>Pricing</a>
           <a href="index.html#faq" data-cursor>FAQ</a>
-          <a href="index.html#contact" data-cursor>Get a quote</a>
+          <a href="quote.html" data-cursor>Get a quote</a>
         </nav>
       </div>
     </div>
     <div class="foot-word" aria-hidden="true">ocarina</div>
     <div class="foot-bottom">
-      <span>© 2026 Ocarina · ocarina.digital</span>
-      <span>Web design studio</span>
+      <span>© 2026 ocarina · ocarina.digital</span>
+      <span>a web design studio</span>
     </div>
   </footer>
 

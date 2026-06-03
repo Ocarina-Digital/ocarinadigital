@@ -23,7 +23,9 @@
 <meta name="twitter:description" content="Fast, mobile-first restaurant websites with menus, reservations, and online ordering." />
 <meta name="twitter:image" content="https://ocarina.digital/og-image.png" />
 
-<link rel="icon" id="favicon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237afcff'/%3E%3Cstop offset='.5' stop-color='%23a78bfa'/%3E%3Cstop offset='1' stop-color='%23ff7ad9'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3C/svg%3E" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" media="print" onload="this.media='all'" />
@@ -55,9 +57,11 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "What should a restaurant website include?", "acceptedAnswer": { "@type": "Answer", "text": "At minimum, a fast mobile menu, hours and location, photos, and a clear way to book a table or order online. We design around the action you want most, whether that's reservations, online orders, or calls." } },
-    { "@type": "Question", "name": "Can you add online ordering or reservations?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We integrate reservation and online ordering tools, or link to the platforms you already use, so guests can book or order in a couple of taps." } },
-    { "@type": "Question", "name": "How much does a restaurant website cost?", "acceptedAnswer": { "@type": "Answer", "text": "Most restaurant websites start around $1,500, depending on features like online ordering, multiple locations, and menu management. You get a fixed quote up front." } }
+    { "@type": "Question", "name": "Should my menu be a PDF?", "acceptedAnswer": { "@type": "Answer", "text": "No. PDFs are slow on phones, force zooming, and cannot be read by Google. We build menus as real web pages that load instantly and update in seconds, so your specials can change daily without a developer." } },
+    { "@type": "Question", "name": "Can guests reserve and order directly from the site?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We embed reservations (OpenTable, Resy, Tock) and online ordering (Toast, Square, ChowNow) so guests book or order in a couple of taps, with everything flowing to the systems you already use." } },
+    { "@type": "Question", "name": "Which online ordering platform keeps the most money?", "acceptedAnswer": { "@type": "Answer", "text": "It depends on your volume and delivery mix. We walk you through the trade-offs and prioritize the channels with the lowest commissions, including first-party ordering where it makes sense." } },
+    { "@type": "Question", "name": "Can you handle multiple locations?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We build location pages with their own menus, hours, and ordering links, plus a clean way for guests to pick the right one." } },
+    { "@type": "Question", "name": "How much does a restaurant website cost?", "acceptedAnswer": { "@type": "Answer", "text": "Most restaurant sites start around $1,500 and scale with online ordering, multiple locations, and menu complexity. You get a fixed quote up front, with no surprises." } }
   ]
 }
 </script>
@@ -74,6 +78,7 @@
   <nav id="nav">
     <a href="index.html" class="logo" data-cursor><span class="gem"></span>ocarina</a>
     <div class="nav-links" id="navLinks">
+      <a href="index.html" data-cursor>Home</a>
       <div class="nav-item has-menu">
         <a href="index.html#services" data-cursor>Services</a>
         <div class="nav-menu">
@@ -107,7 +112,7 @@
     </div>
     <span class="nav-div" aria-hidden="true"></span>
     <div class="nav-right">
-      <a href="index.html#contact" class="nav-cta" data-cursor>Get a quote</a>
+      <a href="quote.html" class="nav-cta" data-cursor>Get a quote</a>
       <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </nav>
@@ -119,7 +124,7 @@
       <h1 class="reveal">Restaurant websites that fill tables.</h1>
       <p class="lede reveal">Hungry guests decide in seconds, usually on their phone. If your menu is a slow PDF or your site is hard to read, they bounce to the next spot. Ocarina builds fast, beautiful restaurant websites with tap-friendly menus, easy reservations, and online ordering, so more browsers become bookings and orders.</p>
       <div class="hero-actions reveal">
-        <a href="index.html#contact" class="btn btn-primary" data-cursor>Get my free quote →</a>
+        <a href="quote.html" class="btn btn-primary" data-cursor>Get my free quote →</a>
         <a href="index.html#work" class="btn btn-ghost" data-cursor>See our work</a>
       </div>
     </div>
@@ -127,17 +132,27 @@
 
   <section>
     <div class="wrap prose">
-      <h2 class="reveal">Built for the way guests find you</h2>
-      <p class="reveal">Nearly every restaurant search happens on mobile, so we design phone-first and make the essentials instant: menu, hours, location, and the next step. No pinch-to-zoom PDFs, no dead ends.</p>
-      <div class="feature-grid reveal">
-        <div class="feature"><h3>Tap-friendly menus</h3><p>Fast, readable menus you can update anytime, no PDF required.</p></div>
-        <div class="feature"><h3>Reservations &amp; orders</h3><p>Booking and online ordering integrated or linked to your platform.</p></div>
-        <div class="feature"><h3>Mouth-watering design</h3><p>Photography-forward layouts that make your food the star.</p></div>
-        <div class="feature"><h3>Found on Google</h3><p>Local SEO and structured data so you show up when people search to eat.</p></div>
-      </div>
+      <h2 class="reveal">Your website is your busiest table</h2>
+      <p class="lead reveal">When someone is deciding where to eat tonight, they pull out their phone, search your name, and give you about ten seconds. In that window they want three things: to see the menu, to know you are open, and to grab a table or place an order. If any of that takes more than a tap, they are already looking at the place down the street.</p>
+      <ul class="reveal"><li>Menus trapped in PDFs that force pinch-and-zoom and crawl on cellular data</li><li>No way to book a table or order online without picking up the phone</li><li>Hours, holidays, and &ldquo;are you open right now?&rdquo; buried three taps deep</li><li>Great food photographed badly &mdash; or not shown at all</li></ul>
+    </div>
+  </section>
 
-      <h2 class="reveal">More than a menu</h2>
-      <p class="reveal">Whether you're a single café or a multi-location group, we tailor the site to your goals, more covers, more catering inquiries, or more online orders. Running a promotion or new launch? A <a href="landing-page-design.html">landing page</a> can drive it, and a full rebuild of a dated site is covered by our <a href="website-redesign.html">redesign service</a>.</p>
+  <section>
+    <div class="wrap">
+      <div class="head reveal"><h2>What a restaurant site actually needs</h2><p>Designed phone-first, around the two or three actions that fill your dining room.</p></div>
+      <div class="feature-grid reveal"><div class="feature"><h3>Live HTML menus</h3><p>Real text menus that load instantly, update in seconds, and let Google read every dish &mdash; no PDF, no app.</p></div><div class="feature"><h3>Reservations built in</h3><p>OpenTable, Resy, or Tock embedded so a table is two taps away, with covers flowing straight to your host stand.</p></div><div class="feature"><h3>Online ordering</h3><p>Toast, Square, or ChowNow wired in for pickup and delivery &mdash; steered toward the channels that keep the most margin yours.</p></div><div class="feature"><h3>Photography-forward</h3><p>Layouts that make your food the hero, with art-direction guidance if your photos need a refresh.</p></div><div class="feature"><h3>Found at dinnertime</h3><p>Local SEO, Google Business Profile, and Menu/Restaurant schema so you surface for &ldquo;near me&rdquo; and &ldquo;open now.&rdquo;</p></div><div class="feature"><h3>Events &amp; catering</h3><p>Private-dining and catering inquiry flows that capture the high-ticket bookings most sites miss.</p></div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap prose">
+      <h2 class="reveal">How we build it</h2>
+      <p class="reveal">Most independent restaurants do not need a complicated site &mdash; they need a fast, focused one that does a handful of things flawlessly. A typical build includes:</p>
+      <ul class="reveal"><li>A mobile-first home page with menu, hours, location, and your primary action above the fold</li><li>Menu management you can edit yourself &mdash; seasonal specials should not require a developer</li><li>Click-to-call, click-to-map, and one-tap directions for guests on the move</li><li>Reservation and ordering integrations connected to the tools you already run</li><li>Schema markup for menus, hours, and location so search engines show the right details</li></ul>
+      <p class="reveal" style="margin-top:34px"><strong>Platforms we build on &amp; integrate</strong></p>
+      <div class="toolset reveal"><span>Toast</span><span>Square</span><span>ChowNow</span><span>OpenTable</span><span>Resy</span><span>Tock</span><span>Google Business Profile</span></div>
+      
     </div>
   </section>
 
@@ -145,25 +160,17 @@
     <div class="wrap">
       <div class="kick reveal">FAQ</div>
       <div class="head reveal"><h2>Restaurant <span class="opal-text">questions.</span></h2></div>
-      <div class="faq reveal">
-        <details><summary>What should a restaurant website include?</summary><div class="a">At minimum, a fast mobile menu, hours and location, photos, and a clear way to book a table or order online. We design around the action you want most, whether that's reservations, online orders, or calls.</div></details>
-        <details><summary>Can you add online ordering or reservations?</summary><div class="a">Yes. We integrate reservation and online ordering tools, or link to the platforms you already use, so guests can book or order in a couple of taps.</div></details>
-        <details><summary>How much does a restaurant website cost?</summary><div class="a">Most restaurant websites start around $1,500, depending on features like online ordering, multiple locations, and menu management. You get a fixed quote up front.</div></details>
-      </div>
+      <div class="faq reveal"><details><summary>Should my menu be a PDF?</summary><div class="a">No. PDFs are slow on phones, force zooming, and cannot be read by Google. We build menus as real web pages that load instantly and update in seconds, so your specials can change daily without a developer.</div></details><details><summary>Can guests reserve and order directly from the site?</summary><div class="a">Yes. We embed reservations (OpenTable, Resy, Tock) and online ordering (Toast, Square, ChowNow) so guests book or order in a couple of taps, with everything flowing to the systems you already use.</div></details><details><summary>Which online ordering platform keeps the most money?</summary><div class="a">It depends on your volume and delivery mix. We walk you through the trade-offs and prioritize the channels with the lowest commissions, including first-party ordering where it makes sense.</div></details><details><summary>Can you handle multiple locations?</summary><div class="a">Yes. We build location pages with their own menus, hours, and ordering links, plus a clean way for guests to pick the right one.</div></details><details><summary>How much does a restaurant website cost?</summary><div class="a">Most restaurant sites start around $1,500 and scale with online ordering, multiple locations, and menu complexity. You get a fixed quote up front, with no surprises.</div></details></div>
     </div>
   </section>
 
   <section>
     <div class="wrap">
       <div class="cta-band reveal">
-        <h2>Let's get more guests through the door.</h2>
-        <p>Tell us about your restaurant and we'll send a free, no-pressure quote within one business day.</p>
-        <a href="index.html#contact" class="btn btn-primary" data-cursor>Get my free quote →</a>
-        <div class="related" style="justify-content:center">
-          <a href="small-business-web-design.html" data-cursor>Small business</a>
-          <a href="business-website-design.html" data-cursor>Business websites</a>
-          <a href="fitness-web-design.html" data-cursor>Fitness studios</a>
-        </div>
+        <h2>Let&rsquo;s fill more tables.</h2>
+        <p>Tell us about your restaurant and we&rsquo;ll send a free, no-pressure quote within one business day.</p>
+        <a href="quote.html" class="btn btn-primary" data-cursor>Get my free quote &rarr;</a>
+        <div class="related" style="justify-content:center"><a href="small-business-web-design.html" data-cursor>Small business</a><a href="salon-spa-web-design.html" data-cursor>Salons &amp; spas</a><a href="retail-ecommerce-web-design.html" data-cursor>Retail &amp; e-commerce</a></div>
       </div>
     </div>
   </section>
@@ -206,14 +213,14 @@
           <a href="index.html#work" data-cursor>Portfolio</a>
           <a href="index.html#pricing" data-cursor>Pricing</a>
           <a href="index.html#faq" data-cursor>FAQ</a>
-          <a href="index.html#contact" data-cursor>Get a quote</a>
+          <a href="quote.html" data-cursor>Get a quote</a>
         </nav>
       </div>
     </div>
     <div class="foot-word" aria-hidden="true">ocarina</div>
     <div class="foot-bottom">
-      <span>© 2026 Ocarina · ocarina.digital</span>
-      <span>Web design studio</span>
+      <span>© 2026 ocarina · ocarina.digital</span>
+      <span>a web design studio</span>
     </div>
   </footer>
 
