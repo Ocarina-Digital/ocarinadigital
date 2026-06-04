@@ -2,13 +2,13 @@
 
 > Ocarina is a U.S. based web design studio that designs and builds custom, high-converting websites for businesses and organizations nationwide. The studio offers business websites, landing pages, enterprise builds, and redesigns, with fixed quotes up front and most sites launching in about two weeks.
 
-Ocarina ("ocarina.digital") is a fully remote web design studio serving clients across the United States. Every site is custom-designed and hand-built (no templates), engineered to convert visitors into customers, and ships with technical SEO, fast performance, and mobile-responsive design as standard. Pricing starts at $750 for landing pages, around $1,500 for business websites, and around $3,000+ for enterprise builds; every project receives a clear, fixed quote before work begins. Contact: free quote within one business day via the free-quote form at https://ocarina.digital/quote.html.
+Ocarina ("ocarina.digital") is a fully remote web design studio serving clients across the United States. Every site is custom-designed and hand-built (no templates), engineered to convert visitors into customers, and ships with technical SEO, fast performance, and mobile-responsive design as standard. Pricing starts at $750 for landing pages and around $1,500 for business websites, with enterprise builds custom-quoted; every project receives a clear, fixed quote before work begins. Contact: free quote within one business day via the free-quote form at https://ocarina.digital/quote.html.
 
 ## Services
 
 - [Business Website Design](https://ocarina.digital/business-website-design.html): Custom, mobile-first business websites built to convert visitors into customers. Starts around $1,500; typically launches in about two weeks.
 - [Landing Page Design](https://ocarina.digital/landing-page-design.html): High-converting, single-goal landing pages for launches, ads, and campaigns. Starts at $750; ships in days.
-- [Enterprise Web Design](https://ocarina.digital/enterprise-web-design.html): Advanced, large-scale builds with custom features, web apps, and integrations. Starts around $3,000+.
+- [Enterprise Web Design](https://ocarina.digital/enterprise-web-design.html): Advanced, large-scale builds with custom features, web apps, and integrations. Custom-quoted to scope.
 - [Website Redesign & Care](https://ocarina.digital/website-redesign.html): Rebuilds of outdated sites that preserve existing SEO, plus ongoing maintenance and care plans.
 
 ## Industries
@@ -32,11 +32,12 @@ Ocarina ("ocarina.digital") is a fully remote web design studio serving clients 
 ## Company & Info
 
 - [Home](https://ocarina.digital/): Ocarina web design studio overview, portfolio, pricing, and contact.
-- [Pricing](https://ocarina.digital/#pricing): Landing pages from $750, business websites from $1,500, enterprise from $3,000; fixed quotes up front.
+- [Pricing](https://ocarina.digital/#pricing): Landing pages from $750, business websites from $1,500, enterprise custom-quoted; fixed quotes up front.
 - [FAQ](https://ocarina.digital/#faq): Common questions on cost, timelines, SEO, maintenance, and nationwide service.
 - [Portfolio](https://ocarina.digital/#work): Selected client work, including a website rebuild for David Naumann & Associates, a law firm in Florissant, MO.
 - [Get a Quote](https://ocarina.digital/quote.html): Request a free, no-pressure quote within one business day.
+- [Ocarina on X](https://x.com/ocarina_digital): Official X (Twitter) account.
 
 ## Optional
 
-- [XML Sitemap](https://ocarina.digital/sitemap.xml): Full list of indexable pages.
+- [XM

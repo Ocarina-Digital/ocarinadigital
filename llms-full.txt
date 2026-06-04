@@ -225,7 +225,7 @@ Get a free quote →
 
 - Enterprise
 
-$3,000+
+Custom quote
 
 Advanced builds with custom features, web apps, and integrations.
 
@@ -251,7 +251,7 @@ Everything you need to know before hiring our web design studio.
 
 Q: How much does a custom website cost?
 
-A: Landing pages start at $750, most business websites start around $1,500, and larger enterprise builds start around $3,000, scaling with pages, features, and integrations. Every project gets a clear, fixed quote up front, so there are no surprises.
+A: Landing pages start at $750, most business websites start around $1,500, and larger enterprise builds are custom-quoted based on scope, features, and integrations. Every project gets a clear, fixed quote up front, so there are no surprises.
 
 Q: How long does it take to build a website?
 
@@ -507,7 +507,7 @@ We start with deep discovery to map requirements and integrations, design the ex
 
 ### Why Ocarina
 
-We bring studio-grade design together with serious engineering, so your custom build looks exceptional and works flawlessly. Enterprise projects start at $3,000+, scoped and quoted to your exact requirements.
+We bring studio-grade design together with serious engineering, so your custom build looks exceptional and works flawlessly. Every enterprise project is custom-quoted, scoped and priced to your exact requirements.
 
 FAQ
 
@@ -519,7 +519,7 @@ A: An enterprise website is a larger, more advanced build that goes beyond stand
 
 Q: How much does an enterprise website cost?
 
-A: Enterprise builds start around $3,000 and scale with the complexity of custom features, e-commerce, and integrations. We provide a fixed quote up front after scoping your requirements.
+A: Every enterprise build is custom-quoted; pricing depends on the complexity of custom features, e-commerce, and integrations. We provide a fixed quote up front after scoping your requirements.
 
 Q: Can you build custom features, e-commerce, and integrations?
 
@@ -817,7 +817,7 @@ A: Yes. Practice-area pages, local SEO, and high-intent content help you rank fo
 
 Q: How much does a law firm website cost?
 
-A: Most start around $1,500 and scale with the number of practice areas, attorneys, and integrations. You get a fixed quote up front.
+A: Law firm sites are custom-quoted based on the number of practice areas, attorneys, and integrations. You get a fixed quote up front.
 
 ### Let’s turn searches into consultations.
 
@@ -914,7 +914,7 @@ A: Yes. We make current offers easy to find and redeem — they are one of the b
 
 Q: How much does an automotive website cost?
 
-A: Service-shop sites typically start around $1,500; dealer sites with inventory run higher. You get a fixed quote up front.
+A: Service-shop sites typically start around $1,500; dealer sites with inventory are custom-quoted. You get a fixed quote up front.
 
 ### Let’s keep your bays full.
 
@@ -1011,7 +1011,7 @@ A: Yes — product and collection SEO, structured data for rich results, and a c
 
 Q: How much does an online store cost?
 
-A: Most stores start around $3,000 and scale with catalog size, custom features, and integrations. You get a fixed quote up front.
+A: Every store is custom-quoted based on catalog size, custom features, and integrations. You get a fixed quote up front.
 
 ### Let’s build a store that sells.
 
@@ -1304,7 +1304,7 @@ A: Yes. We build clear insurance, services, and provider pages with structured d
 
 Q: How much does a healthcare website cost?
 
-A: Most start around $1,500 and scale with scheduling integrations, number of providers and locations, and accessibility scope. You get a fixed quote up front.
+A: Healthcare sites are custom-quoted based on scheduling integrations, the number of providers and locations, and accessibility scope. You get a fixed quote up front.
 
 ### Let’s make care easier to reach.
 
@@ -1498,7 +1498,7 @@ A: Yes. Neighborhood and community guides, local schema, and on-page SEO build t
 
 Q: How much does a real estate website cost?
 
-A: Most start around $1,500 to $3,000 depending on IDX integration, CRM setup, and the depth of local content. You get a fixed quote up front.
+A: Real estate sites are custom-quoted based on IDX integration, CRM setup, and the depth of local content. You get a fixed quote up front.
 
 ### Let’s capture more of your market.
 
@@ -1794,7 +1794,7 @@ A: Yes. We provide clean, obvious access to parent, student, and LMS portals you
 
 Q: How much does an education website cost?
 
-A: Most start around $1,500 and scale with the number of programs, integrations, and accessibility scope. You get a fixed quote up front.
+A: Education sites are custom-quoted based on the number of programs, integrations, and accessibility scope. You get a fixed quote up front.
 
 ### Let’s grow your enrollment.
 
@@ -1988,7 +1988,7 @@ A: Yes. We architect for programmatic SEO — integration, use-case, and compari
 
 Q: How much does a startup or SaaS site cost?
 
-A: Most start around $3,000 and scale with custom design, interactivity, and integrations. You get a fixed quote up front.
+A: Every build is custom-quoted based on design depth, interactivity, and integrations. You get a fixed quote up front.
 
 ### Let’s build a site that converts.
 
