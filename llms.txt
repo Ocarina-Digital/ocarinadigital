@@ -14,18 +14,20 @@ Ocarina ("ocarina.digital") is a fully remote web design studio serving clients 
 ## Industries
 
 - [Small Business Web Design](https://ocarina.digital/small-business-web-design.html): Affordable custom websites for small and local businesses.
+- [Law Firm Web Design](https://ocarina.digital/law-firm-web-design.html): Credible attorney and law firm websites that turn searches into consultations.
+- [Automotive Web Design](https://ocarina.digital/automotive-web-design.html): Sites for auto repair shops, dealers, and detailers with service booking.
 - [Retail & E-Commerce Web Design](https://ocarina.digital/retail-ecommerce-web-design.html): Online stores and retail websites with smooth checkout.
-- [Restaurant Web Design](https://ocarina.digital/restaurant-web-design.html): Mobile-first restaurant sites with menus, reservations, and online ordering.
 - [Salon & Spa Web Design](https://ocarina.digital/salon-spa-web-design.html): Beauty business websites with easy online booking.
 - [Fitness & Gym Web Design](https://ocarina.digital/fitness-web-design.html): Gym and studio sites with schedules, memberships, and signup.
 - [Healthcare Web Design](https://ocarina.digital/healthcare-web-design.html): Accessible, trustworthy websites for clinics, practices, and providers with appointment booking.
 - [Contractor & Trades Web Design](https://ocarina.digital/contractor-web-design.html): Lead-generating sites for construction, home services, and trades.
-- [Automotive Web Design](https://ocarina.digital/automotive-web-design.html): Sites for auto repair shops, dealers, and detailers with service booking.
 - [Real Estate Web Design](https://ocarina.digital/real-estate-web-design.html): Photo-forward sites for agents and brokerages with listings and lead capture.
-- [Law Firm Web Design](https://ocarina.digital/law-firm-web-design.html): Credible attorney and law firm websites that turn searches into consultations.
+- [Restaurant Web Design](https://ocarina.digital/restaurant-web-design.html): Mobile-first restaurant sites with menus, reservations, and online ordering.
+- [Content Creator & Podcast Web Design](https://ocarina.digital/content-creator-web-design.html): Branded home bases for podcasters, YouTubers, and creators with episode hubs, email capture, sponsor media kits, and monetization.
 - [Education & Tutoring Web Design](https://ocarina.digital/education-web-design.html): Websites for schools, tutors, and course creators with easy enrollment.
 - [Nonprofit Web Design](https://ocarina.digital/nonprofit-web-design.html): Mission-driven sites for nonprofits and organizations with easy donations and volunteer signup.
 - [Startup & SaaS Web Design](https://ocarina.digital/startup-saas-web-design.html): Fast, modern product websites and landing pages that drive signups.
+
 
 ## Company & Info
 

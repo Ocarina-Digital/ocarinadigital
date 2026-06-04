@@ -76,9 +76,11 @@ From small local businesses to growing organizations, we design and build websit
 
 Small & Local BusinessesShops, salons, cafés, owner-run teams
 
-Retail & E-CommerceIn-store, online & everywhere between
+Law & Professional ServicesFirms, consultants, agencies
 
-Food & HospitalityRestaurants, cafés, bars, catering
+Automotive & RepairShops, dealers, detailing
+
+Retail & E-CommerceIn-store, online & everywhere between
 
 Beauty & SalonsSalons, spas, barbers, stylists
 
@@ -88,11 +90,11 @@ Healthcare & WellnessClinics, practices, providers
 
 Trades & ContractorsConstruction, home services
 
-Automotive & RepairShops, dealers, detailing
-
 Real Estate & PropertyAgents, brokers, management
 
-Law & Professional ServicesFirms, consultants, agencies
+Food & HospitalityRestaurants, cafés, bars, catering
+
+Content Creators & PodcastsPodcasters, YouTubers, streamers, writers
 
 Education & TutoringSchools, tutors, courses
 
@@ -150,6 +152,8 @@ David L. Naumann · Managing Attorney
 Who we are
 
 We're a small studio with a big obsession: building websites that feel alive. No templates, no shortcuts, just intentional design and code that moves.
+
+In plain terms: Ocarina is a web design company you can hire to get a website built for your business. From a first business website or landing page to an online store or a full redesign, we offer end-to-end website design services for companies and organizations across the United States — every build custom, accessible, fast, and engineered to rank on Google.
 
 05 / Process
 
@@ -724,6 +728,202 @@ Get my free quote →
 Business websitesRestaurantsTrades & contractors
 
 ======================================================================
+URL: https://ocarina.digital/law-firm-web-design.html
+# Law Firm Web Design | Websites That Win Clients | Ocarina
+Law firm web design that wins clients. Ocarina builds credible, fast websites for attorneys and law firms with clear practice areas and lead capture. U.S. based studio. Get a free quote.
+
+Home/Industries/Law Firm Web Design
+Industries / Law & Professional Services
+
+## Law firm websites that win clients' trust.
+
+When someone needs a lawyer, they're anxious and they're comparing. Your website has seconds to signal that your firm is credible, capable, and the safe choice. Ocarina builds polished, fast websites for attorneys and law firms that clearly present your practice areas and results, and make requesting a consultation effortless.
+
+Get my free quote →
+See a law firm site we built
+
+### People hire the firm that feels both capable and human
+
+Someone looking for a lawyer is usually stressed, often urgent, and always wary. They are weighing competence against approachability, and they decide fast — frequently choosing the firm that responds first. Your website has to do two things at once: signal real authority, and make reaching out feel easy and safe.
+
+- No clear practice areas, so a visitor cannot tell if you handle their problem
+
+- Thin attorney bios that fail to establish credibility and trust
+
+- A slow, formal intake process when prospects want to talk now
+
+- Generic “lawyer template” design that signals nothing distinctive
+
+### What turns a visitor into a consultation
+Authority and accessibility, balanced — and built to convert intake.
+
+- Clear practice areas
+Plain-language pages for each area you practice, so the right clients self-identify fast.
+
+- Attorney credibility
+Substantial bios — credentials, bar admissions, results, and the human behind them.
+
+- Frictionless intake
+Consultation requests, click-to-call, and optional live chat so prospects reach you in the moment.
+
+- Trust signals
+Awards, ratings (Avvo, Super Lawyers), and testimonials where your jurisdiction permits.
+
+- Built to be found
+Local SEO and practice-area content that ranks for high-intent legal searches.
+
+- Confidential by design
+Secure, privacy-minded intake forms with appropriate disclaimers.
+
+### Authority that converts
+
+From a solo practitioner to a multi-partner firm, we build around credibility and intake. A typical build includes:
+
+- Practice-area and attorney pages written for clients and for search
+
+- Consultation intake, click-to-call, and optional live chat or chatbot
+
+- Trust signals — ratings, awards, testimonials — placed to reassure
+
+- Local and practice-area SEO for the cases you want
+
+- Secure intake forms with the disclaimers your jurisdiction requires
+
+Platforms we build on & integrate
+
+ClioClio GrowCalendlyAvvoGoogle Business Profile
+
+A note on bar compliance: attorney advertising is governed by your state bar’s rules — on testimonials, results, disclaimers, and more. We build to accommodate those requirements and work from your guidance, but we are your web partner, not your ethics counsel; final review of advertising content should sit with the firm.
+
+FAQ
+
+### Law Firm questions.
+
+Q: How do I get more consultations from my site?
+
+A: Make reaching out effortless and reassuring: clear practice areas, strong attorney bios, prominent click-to-call and consultation requests, and optional live chat. Responding first wins a large share of legal clients, so we build for speed.
+
+Q: Can I show case results and testimonials?
+
+A: Often, within limits. Attorney advertising rules vary by state bar — on testimonials, results, and disclaimers. We build the site to accommodate your jurisdiction’s requirements and work from your firm’s guidance.
+
+Q: Will the intake forms be secure and confidential?
+
+A: Yes. We build privacy-minded intake forms with appropriate disclaimers, and can integrate with intake tools like Clio Grow so inquiries reach the right person securely.
+
+Q: Can you help me rank for my practice areas?
+
+A: Yes. Practice-area pages, local SEO, and high-intent content help you rank for the specific cases and jurisdictions you want.
+
+Q: How much does a law firm website cost?
+
+A: Most start around $1,500 and scale with the number of practice areas, attorneys, and integrations. You get a fixed quote up front.
+
+### Let’s turn searches into consultations.
+
+Tell us about your firm and we’ll send a free, no-pressure quote within one business day.
+
+Get my free quote →
+HealthcareReal estateSmall business
+
+======================================================================
+URL: https://ocarina.digital/automotive-web-design.html
+# Automotive Web Design | Auto Shop & Dealer Websites | Ocarina
+Automotive web design that drives bookings. Ocarina builds fast websites for auto repair shops, dealers, and detailers with service booking and quotes. U.S. based studio. Get a free quote.
+
+Home/Industries/Automotive Web Design
+Industries / Automotive & Repair
+
+## Automotive websites that drive bookings.
+
+Drivers choose the shop that looks trustworthy and is easy to reach. Ocarina builds fast, professional websites for auto repair shops, dealers, and detailers that present your services clearly, build confidence, and make booking a service or requesting a quote simple.
+
+Get my free quote →
+See our work
+
+### Drivers pick the shop that is easy to trust and easy to book
+
+Whether it is an oil change, a brake job, or a new set of wheels, drivers research on their phone and decide on two things: do other people trust this place, and how painless is the next step? Automotive buyers are wary of being upsold, so the shops and dealers that win make the process transparent and the booking effortless.
+
+- No online scheduling — booking a service means calling during work hours
+
+- No reviews, so a wary driver has no reason to trust you over the chain down the road
+
+- Specials and coupons buried, when they are exactly what drives the click
+
+- For dealers: inventory that is outdated, slow, or hard to search on mobile
+
+### What drives bookings and trust
+Transparent, review-forward, and easy to act on.
+
+- Online service scheduling
+Shopmonkey, Tekmetric, or your DMS scheduler embedded so drivers book service any time.
+
+- Reviews that build trust
+Google reviews surfaced prominently — the deciding factor for a skeptical driver.
+
+- Specials & coupons
+Current offers front and center, with clear redemption, to drive the first visit.
+
+- Inventory that is fast
+For dealers, searchable, mobile-friendly inventory with a real-time feed and lead capture.
+
+- Services, made clear
+Plain-language service pages that reduce phone questions and pre-qualify jobs.
+
+- Found locally
+Local SEO and Google Business Profile for “mechanic near me” and “tire shop near me.”
+
+### From search to service bay
+
+Repair shop, dealership, or detailer — we build around the booking or the lead. A typical build includes:
+
+- A mobile-first site with online scheduling or inventory search front and center
+
+- Service and specials pages that answer questions and drive visits
+
+- Google Business Profile optimization and a review-generation plan
+
+- Inventory feed and lead capture for dealers, or booking integration for shops
+
+- Local SEO and schema for each service and location
+
+Platforms we build on & integrate
+
+ShopmonkeyTekmetricShop-WareDealerSocketGoogle Business Profile
+
+FAQ
+
+### Automotive questions.
+
+Q: Can customers book service online?
+
+A: Yes. We integrate your scheduler (Shopmonkey, Tekmetric, Shop-Ware, or your DMS) so drivers book service appointments without calling.
+
+Q: I run a dealership — can you handle inventory?
+
+A: Yes. We build fast, searchable, mobile-friendly inventory with a real-time feed from your DMS and lead capture on every vehicle.
+
+Q: How do I get more reviews and trust?
+
+A: We surface your best Google reviews where they count and set up a simple review-generation flow, because for automotive, trust is the whole game.
+
+Q: Can you feature specials and coupons?
+
+A: Yes. We make current offers easy to find and redeem — they are one of the biggest drivers of first visits.
+
+Q: How much does an automotive website cost?
+
+A: Service-shop sites typically start around $1,500; dealer sites with inventory run higher. You get a fixed quote up front.
+
+### Let’s keep your bays full.
+
+Tell us about your shop or dealership and we’ll send a free, no-pressure quote within one business day.
+
+Get my free quote →
+Trades & contractorsSmall businessRetail & e-commerce
+
+======================================================================
 URL: https://ocarina.digital/retail-ecommerce-web-design.html
 # Retail & E-Commerce Web Design | Online Stores | Ocarina
 Retail and e-commerce web design that sells. Ocarina builds fast online stores and retail websites with smooth checkout for shops and brands across the U.S. Get a free quote.
@@ -819,103 +1019,6 @@ Tell us about your products and we’ll send a free, no-pressure quote within on
 
 Get my free quote →
 Small businessEnterpriseRestaurants
-
-======================================================================
-URL: https://ocarina.digital/restaurant-web-design.html
-# Restaurant Web Design | Menus, Reservations & Orders | Ocarina
-Restaurant web design that fills tables. Ocarina builds fast, mobile-first websites for restaurants, cafés, and bars with menus, reservations, and online ordering. U.S. based studio. Get a free quote.
-
-Home/Industries/Restaurant Web Design
-Industries / Food & Hospitality
-
-## Restaurant websites that fill tables.
-
-Hungry guests decide in seconds, usually on their phone. If your menu is a slow PDF or your site is hard to read, they bounce to the next spot. Ocarina builds fast, beautiful restaurant websites with tap-friendly menus, easy reservations, and online ordering, so more browsers become bookings and orders.
-
-Get my free quote →
-See our work
-
-### Your website is your busiest table
-
-When someone is deciding where to eat tonight, they pull out their phone, search your name, and give you about ten seconds. In that window they want three things: to see the menu, to know you are open, and to grab a table or place an order. If any of that takes more than a tap, they are already looking at the place down the street.
-
-- Menus trapped in PDFs that force pinch-and-zoom and crawl on cellular data
-
-- No way to book a table or order online without picking up the phone
-
-- Hours, holidays, and “are you open right now?” buried three taps deep
-
-- Great food photographed badly — or not shown at all
-
-### What a restaurant site actually needs
-Designed phone-first, around the two or three actions that fill your dining room.
-
-- Live HTML menus
-Real text menus that load instantly, update in seconds, and let Google read every dish — no PDF, no app.
-
-- Reservations built in
-OpenTable, Resy, or Tock embedded so a table is two taps away, with covers flowing straight to your host stand.
-
-- Online ordering
-Toast, Square, or ChowNow wired in for pickup and delivery — steered toward the channels that keep the most margin yours.
-
-- Photography-forward
-Layouts that make your food the hero, with art-direction guidance if your photos need a refresh.
-
-- Found at dinnertime
-Local SEO, Google Business Profile, and Menu/Restaurant schema so you surface for “near me” and “open now.”
-
-- Events & catering
-Private-dining and catering inquiry flows that capture the high-ticket bookings most sites miss.
-
-### How we build it
-
-Most independent restaurants do not need a complicated site — they need a fast, focused one that does a handful of things flawlessly. A typical build includes:
-
-- A mobile-first home page with menu, hours, location, and your primary action above the fold
-
-- Menu management you can edit yourself — seasonal specials should not require a developer
-
-- Click-to-call, click-to-map, and one-tap directions for guests on the move
-
-- Reservation and ordering integrations connected to the tools you already run
-
-- Schema markup for menus, hours, and location so search engines show the right details
-
-Platforms we build on & integrate
-
-ToastSquareChowNowOpenTableResyTockGoogle Business Profile
-
-FAQ
-
-### Restaurant questions.
-
-Q: Should my menu be a PDF?
-
-A: No. PDFs are slow on phones, force zooming, and cannot be read by Google. We build menus as real web pages that load instantly and update in seconds, so your specials can change daily without a developer.
-
-Q: Can guests reserve and order directly from the site?
-
-A: Yes. We embed reservations (OpenTable, Resy, Tock) and online ordering (Toast, Square, ChowNow) so guests book or order in a couple of taps, with everything flowing to the systems you already use.
-
-Q: Which online ordering platform keeps the most money?
-
-A: It depends on your volume and delivery mix. We walk you through the trade-offs and prioritize the channels with the lowest commissions, including first-party ordering where it makes sense.
-
-Q: Can you handle multiple locations?
-
-A: Yes. We build location pages with their own menus, hours, and ordering links, plus a clean way for guests to pick the right one.
-
-Q: How much does a restaurant website cost?
-
-A: Most restaurant sites start around $1,500 and scale with online ordering, multiple locations, and menu complexity. You get a fixed quote up front, with no surprises.
-
-### Let’s fill more tables.
-
-Tell us about your restaurant and we’ll send a free, no-pressure quote within one business day.
-
-Get my free quote →
-Small businessSalons & spasRetail & e-commerce
 
 ======================================================================
 URL: https://ocarina.digital/salon-spa-web-design.html
@@ -1308,103 +1411,6 @@ Get my free quote →
 Small businessAutomotiveReal estate
 
 ======================================================================
-URL: https://ocarina.digital/automotive-web-design.html
-# Automotive Web Design | Auto Shop & Dealer Websites | Ocarina
-Automotive web design that drives bookings. Ocarina builds fast websites for auto repair shops, dealers, and detailers with service booking and quotes. U.S. based studio. Get a free quote.
-
-Home/Industries/Automotive Web Design
-Industries / Automotive & Repair
-
-## Automotive websites that drive bookings.
-
-Drivers choose the shop that looks trustworthy and is easy to reach. Ocarina builds fast, professional websites for auto repair shops, dealers, and detailers that present your services clearly, build confidence, and make booking a service or requesting a quote simple.
-
-Get my free quote →
-See our work
-
-### Drivers pick the shop that is easy to trust and easy to book
-
-Whether it is an oil change, a brake job, or a new set of wheels, drivers research on their phone and decide on two things: do other people trust this place, and how painless is the next step? Automotive buyers are wary of being upsold, so the shops and dealers that win make the process transparent and the booking effortless.
-
-- No online scheduling — booking a service means calling during work hours
-
-- No reviews, so a wary driver has no reason to trust you over the chain down the road
-
-- Specials and coupons buried, when they are exactly what drives the click
-
-- For dealers: inventory that is outdated, slow, or hard to search on mobile
-
-### What drives bookings and trust
-Transparent, review-forward, and easy to act on.
-
-- Online service scheduling
-Shopmonkey, Tekmetric, or your DMS scheduler embedded so drivers book service any time.
-
-- Reviews that build trust
-Google reviews surfaced prominently — the deciding factor for a skeptical driver.
-
-- Specials & coupons
-Current offers front and center, with clear redemption, to drive the first visit.
-
-- Inventory that is fast
-For dealers, searchable, mobile-friendly inventory with a real-time feed and lead capture.
-
-- Services, made clear
-Plain-language service pages that reduce phone questions and pre-qualify jobs.
-
-- Found locally
-Local SEO and Google Business Profile for “mechanic near me” and “tire shop near me.”
-
-### From search to service bay
-
-Repair shop, dealership, or detailer — we build around the booking or the lead. A typical build includes:
-
-- A mobile-first site with online scheduling or inventory search front and center
-
-- Service and specials pages that answer questions and drive visits
-
-- Google Business Profile optimization and a review-generation plan
-
-- Inventory feed and lead capture for dealers, or booking integration for shops
-
-- Local SEO and schema for each service and location
-
-Platforms we build on & integrate
-
-ShopmonkeyTekmetricShop-WareDealerSocketGoogle Business Profile
-
-FAQ
-
-### Automotive questions.
-
-Q: Can customers book service online?
-
-A: Yes. We integrate your scheduler (Shopmonkey, Tekmetric, Shop-Ware, or your DMS) so drivers book service appointments without calling.
-
-Q: I run a dealership — can you handle inventory?
-
-A: Yes. We build fast, searchable, mobile-friendly inventory with a real-time feed from your DMS and lead capture on every vehicle.
-
-Q: How do I get more reviews and trust?
-
-A: We surface your best Google reviews where they count and set up a simple review-generation flow, because for automotive, trust is the whole game.
-
-Q: Can you feature specials and coupons?
-
-A: Yes. We make current offers easy to find and redeem — they are one of the biggest drivers of first visits.
-
-Q: How much does an automotive website cost?
-
-A: Service-shop sites typically start around $1,500; dealer sites with inventory run higher. You get a fixed quote up front.
-
-### Let’s keep your bays full.
-
-Tell us about your shop or dealership and we’ll send a free, no-pressure quote within one business day.
-
-Get my free quote →
-Trades & contractorsSmall businessRetail & e-commerce
-
-======================================================================
 URL: https://ocarina.digital/real-estate-web-design.html
 # Real Estate Web Design | Agent & Brokerage Websites | Ocarina
 Real estate web design that generates leads. Ocarina builds fast websites for agents, brokers, and property managers with listings and lead capture. U.S. based studio. Get a free quote.
@@ -1502,103 +1508,201 @@ Get my free quote →
 Small businessLaw firmsTrades & contractors
 
 ======================================================================
-URL: https://ocarina.digital/law-firm-web-design.html
-# Law Firm Web Design | Websites That Win Clients | Ocarina
-Law firm web design that wins clients. Ocarina builds credible, fast websites for attorneys and law firms with clear practice areas and lead capture. U.S. based studio. Get a free quote.
+URL: https://ocarina.digital/restaurant-web-design.html
+# Restaurant Web Design | Menus, Reservations & Orders | Ocarina
+Restaurant web design that fills tables. Ocarina builds fast, mobile-first websites for restaurants, cafés, and bars with menus, reservations, and online ordering. U.S. based studio. Get a free quote.
 
-Home/Industries/Law Firm Web Design
-Industries / Law & Professional Services
+Home/Industries/Restaurant Web Design
+Industries / Food & Hospitality
 
-## Law firm websites that win clients' trust.
+## Restaurant websites that fill tables.
 
-When someone needs a lawyer, they're anxious and they're comparing. Your website has seconds to signal that your firm is credible, capable, and the safe choice. Ocarina builds polished, fast websites for attorneys and law firms that clearly present your practice areas and results, and make requesting a consultation effortless.
+Hungry guests decide in seconds, usually on their phone. If your menu is a slow PDF or your site is hard to read, they bounce to the next spot. Ocarina builds fast, beautiful restaurant websites with tap-friendly menus, easy reservations, and online ordering, so more browsers become bookings and orders.
 
 Get my free quote →
-See a law firm site we built
+See our work
 
-### People hire the firm that feels both capable and human
+### Your website is your busiest table
 
-Someone looking for a lawyer is usually stressed, often urgent, and always wary. They are weighing competence against approachability, and they decide fast — frequently choosing the firm that responds first. Your website has to do two things at once: signal real authority, and make reaching out feel easy and safe.
+When someone is deciding where to eat tonight, they pull out their phone, search your name, and give you about ten seconds. In that window they want three things: to see the menu, to know you are open, and to grab a table or place an order. If any of that takes more than a tap, they are already looking at the place down the street.
 
-- No clear practice areas, so a visitor cannot tell if you handle their problem
+- Menus trapped in PDFs that force pinch-and-zoom and crawl on cellular data
 
-- Thin attorney bios that fail to establish credibility and trust
+- No way to book a table or order online without picking up the phone
 
-- A slow, formal intake process when prospects want to talk now
+- Hours, holidays, and “are you open right now?” buried three taps deep
 
-- Generic “lawyer template” design that signals nothing distinctive
+- Great food photographed badly — or not shown at all
 
-### What turns a visitor into a consultation
-Authority and accessibility, balanced — and built to convert intake.
+### What a restaurant site actually needs
+Designed phone-first, around the two or three actions that fill your dining room.
 
-- Clear practice areas
-Plain-language pages for each area you practice, so the right clients self-identify fast.
+- Live HTML menus
+Real text menus that load instantly, update in seconds, and let Google read every dish — no PDF, no app.
 
-- Attorney credibility
-Substantial bios — credentials, bar admissions, results, and the human behind them.
+- Reservations built in
+OpenTable, Resy, or Tock embedded so a table is two taps away, with covers flowing straight to your host stand.
 
-- Frictionless intake
-Consultation requests, click-to-call, and optional live chat so prospects reach you in the moment.
+- Online ordering
+Toast, Square, or ChowNow wired in for pickup and delivery — steered toward the channels that keep the most margin yours.
 
-- Trust signals
-Awards, ratings (Avvo, Super Lawyers), and testimonials where your jurisdiction permits.
+- Photography-forward
+Layouts that make your food the hero, with art-direction guidance if your photos need a refresh.
 
-- Built to be found
-Local SEO and practice-area content that ranks for high-intent legal searches.
+- Found at dinnertime
+Local SEO, Google Business Profile, and Menu/Restaurant schema so you surface for “near me” and “open now.”
 
-- Confidential by design
-Secure, privacy-minded intake forms with appropriate disclaimers.
+- Events & catering
+Private-dining and catering inquiry flows that capture the high-ticket bookings most sites miss.
 
-### Authority that converts
+### How we build it
 
-From a solo practitioner to a multi-partner firm, we build around credibility and intake. A typical build includes:
+Most independent restaurants do not need a complicated site — they need a fast, focused one that does a handful of things flawlessly. A typical build includes:
 
-- Practice-area and attorney pages written for clients and for search
+- A mobile-first home page with menu, hours, location, and your primary action above the fold
 
-- Consultation intake, click-to-call, and optional live chat or chatbot
+- Menu management you can edit yourself — seasonal specials should not require a developer
 
-- Trust signals — ratings, awards, testimonials — placed to reassure
+- Click-to-call, click-to-map, and one-tap directions for guests on the move
 
-- Local and practice-area SEO for the cases you want
+- Reservation and ordering integrations connected to the tools you already run
 
-- Secure intake forms with the disclaimers your jurisdiction requires
+- Schema markup for menus, hours, and location so search engines show the right details
 
 Platforms we build on & integrate
 
-ClioClio GrowCalendlyAvvoGoogle Business Profile
-
-A note on bar compliance: attorney advertising is governed by your state bar’s rules — on testimonials, results, disclaimers, and more. We build to accommodate those requirements and work from your guidance, but we are your web partner, not your ethics counsel; final review of advertising content should sit with the firm.
+ToastSquareChowNowOpenTableResyTockGoogle Business Profile
 
 FAQ
 
-### Law Firm questions.
+### Restaurant questions.
 
-Q: How do I get more consultations from my site?
+Q: Should my menu be a PDF?
 
-A: Make reaching out effortless and reassuring: clear practice areas, strong attorney bios, prominent click-to-call and consultation requests, and optional live chat. Responding first wins a large share of legal clients, so we build for speed.
+A: No. PDFs are slow on phones, force zooming, and cannot be read by Google. We build menus as real web pages that load instantly and update in seconds, so your specials can change daily without a developer.
 
-Q: Can I show case results and testimonials?
+Q: Can guests reserve and order directly from the site?
 
-A: Often, within limits. Attorney advertising rules vary by state bar — on testimonials, results, and disclaimers. We build the site to accommodate your jurisdiction’s requirements and work from your firm’s guidance.
+A: Yes. We embed reservations (OpenTable, Resy, Tock) and online ordering (Toast, Square, ChowNow) so guests book or order in a couple of taps, with everything flowing to the systems you already use.
 
-Q: Will the intake forms be secure and confidential?
+Q: Which online ordering platform keeps the most money?
 
-A: Yes. We build privacy-minded intake forms with appropriate disclaimers, and can integrate with intake tools like Clio Grow so inquiries reach the right person securely.
+A: It depends on your volume and delivery mix. We walk you through the trade-offs and prioritize the channels with the lowest commissions, including first-party ordering where it makes sense.
 
-Q: Can you help me rank for my practice areas?
+Q: Can you handle multiple locations?
 
-A: Yes. Practice-area pages, local SEO, and high-intent content help you rank for the specific cases and jurisdictions you want.
+A: Yes. We build location pages with their own menus, hours, and ordering links, plus a clean way for guests to pick the right one.
 
-Q: How much does a law firm website cost?
+Q: How much does a restaurant website cost?
 
-A: Most start around $1,500 and scale with the number of practice areas, attorneys, and integrations. You get a fixed quote up front.
+A: Most restaurant sites start around $1,500 and scale with online ordering, multiple locations, and menu complexity. You get a fixed quote up front, with no surprises.
 
-### Let’s turn searches into consultations.
+### Let’s fill more tables.
 
-Tell us about your firm and we’ll send a free, no-pressure quote within one business day.
+Tell us about your restaurant and we’ll send a free, no-pressure quote within one business day.
 
 Get my free quote →
-HealthcareReal estateSmall business
+Small businessSalons & spasRetail & e-commerce
+
+======================================================================
+URL: https://ocarina.digital/content-creator-web-design.html
+# Content Creator & Podcast Web Design | Ocarina
+Web design for creators and podcasters. Ocarina builds fast, branded home bases with episode hubs, email capture, media kits, and monetization — so you own your audience. Get a free quote.
+
+Home/Industries/Content Creator & Podcast Web Design
+Industries / Creators & Podcasts
+
+## A home base your audience actually owns.
+
+Social platforms rent you an audience and can change the rules overnight. A site you own turns followers into an email list, sponsors into revenue, and episodes into searchable content that compounds over time. Ocarina builds fast, branded home bases for podcasters, YouTubers, streamers, and writers.
+
+Get my free quote →
+See our work
+
+### You’re building on rented land
+
+Your reach lives on platforms you don’t control. One algorithm change, one suspended account, and the audience you spent years building can vanish overnight. The creators who last build a home base they own — and route their platform reach back to it.
+
+- Renting your audience on platforms instead of capturing emails you keep forever
+
+- No central, searchable home for your episodes and videos — just scattered feeds
+
+- No media kit, so sponsors can’t size you up without a long email thread
+
+- A generic link-in-bio that looks like everyone else’s and builds no brand
+
+### What a creator site actually needs
+Built to grow your audience, sell to sponsors, and monetize on your terms.
+
+- Episode & video hub
+Embed Spotify, Apple Podcasts, YouTube, and your RSS in a clean, branded archive that updates itself.
+
+- Own your audience
+Email capture wired to ConvertKit, Beehiiv, or Mailchimp — turn followers into subscribers you keep.
+
+- A sponsor-ready media kit
+Audience stats, demographics, rates, and past partners on one shareable page that closes deals.
+
+- Monetization built in
+Memberships (Patreon, Memberful), courses, and merch (Shopify) connected and fully on-brand.
+
+- A link hub that’s yours
+A branded “everything” page that beats a generic link-in-bio and actually builds your brand.
+
+- Found, not just followed
+SEO and show-notes pages so episodes get discovered on Google, not only inside the feed.
+
+### Built to grow and monetize
+
+Whether you run a podcast, a YouTube channel, a newsletter, or all three, we design around the path from a casual viewer to a paying supporter. A typical build includes:
+
+- A branded home and link hub that routes your platform reach back to a site you own
+
+- An episode or video archive with SEO-friendly show-notes pages
+
+- Email capture and a welcome flow so every visit can become a subscriber
+
+- A media kit for sponsors, plus membership, course, and merch links
+
+- Fast, mobile-first build with podcast and video schema for discovery
+
+Platforms we build on & integrate
+
+YouTubeSpotifyApple PodcastsConvertKitBeehiivPatreonMemberfulShopifyTransistor
+
+FAQ
+
+### Creator & podcast questions.
+
+Q: Why do I need a website if I already have YouTube, TikTok, and Spotify?
+
+A: Because you don't own those audiences or the algorithm. A site captures email subscribers (an audience you keep), houses your content in a searchable archive, and gives sponsors a professional home to evaluate you. Platforms are for reach; your own site is for ownership and revenue.
+
+Q: Can you embed my podcast and videos?
+
+A: Yes. We embed Spotify, Apple Podcasts, YouTube, and your RSS feed so new episodes appear automatically, with branded players and show-notes pages that can rank on Google.
+
+Q: Can a website help me get sponsors?
+
+A: Yes. We build a media-kit page with your audience stats, demographics, rates, and past partners, so a sponsor can size you up from a single link instead of a back-and-forth email thread.
+
+Q: Can I sell memberships, courses, or merch?
+
+A: Yes. We connect memberships (Patreon, Memberful), course platforms, and a Shopify merch store, all matched to your brand so monetization feels native, not bolted on.
+
+Q: How much does a creator or podcast website cost?
+
+A: Most creator and podcast sites start around $1,500 and scale with content archives, memberships, and custom features. You get a fixed quote up front.
+
+### Let’s build your home base.
+
+Tell us about your show or channel and we’ll send a free, no-pressure quote within one business day.
+
+Get my free quote →
+
+Startups & SaaS
+Small business
+Education
 
 ======================================================================
 URL: https://ocarina.digital/education-web-design.html

@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Content Creator &amp; Podcast Web Design | Ocarina</title>
+<meta name="description" content="Web design for creators and podcasters. Ocarina builds fast, branded home bases with episode hubs, email capture, media kits, and monetization — so you own your audience. Get a free quote." />
+<meta name="keywords" content="content creator website design, podcast website design, creator web design, youtuber website design, podcast website, media kit website" />
+<link rel="canonical" href="https://ocarina.digital/content-creator-web-design.html" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#05060a" />
+<meta name="author" content="Ocarina" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Ocarina" />
+<meta property="og:title" content="Content Creator &amp; Podcast Web Design | Ocarina" />
+<meta property="og:description" content="Fast, branded home bases for podcasters, YouTubers, and creators — episode hubs, email capture, media kits, and monetization. Get a free quote." />
+<meta property="og:url" content="https://ocarina.digital/content-creator-web-design.html" />
+<meta property="og:image" content="https://ocarina.digital/og-image.png" />
+<meta property="og:image:alt" content="Ocarina · web design studio" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Content Creator &amp; Podcast Web Design | Ocarina" />
+<meta name="twitter:description" content="Fast, branded home bases for podcasters, YouTubers, and creators — own your audience." />
+<meta name="twitter:image" content="https://ocarina.digital/og-image.png" />
+
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" media="print" onload="this.media='all'" />
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" /></noscript>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "serviceType": "Content Creator and Podcast Web Design",
+  "provider": { "@type": "ProfessionalService", "name": "Ocarina", "url": "https://ocarina.digital/" },
+  "areaServed": { "@type": "Country", "name": "United States" },
+  "description": "Web design for content creators and podcasters. Fast, branded home bases with episode and video hubs, email capture, sponsor media kits, and monetization built to help creators own their audience."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ocarina.digital/" },
+    { "@type": "ListItem", "position": 2, "name": "Industries", "item": "https://ocarina.digital/#industries" },
+    { "@type": "ListItem", "position": 3, "name": "Content Creator & Podcast Web Design", "item": "https://ocarina.digital/content-creator-web-design.html" }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Why do I need a website if I already have YouTube, TikTok, and Spotify?", "acceptedAnswer": { "@type": "Answer", "text": "Because you don't own those audiences or the algorithm. A site captures email subscribers (an audience you keep), houses your content in a searchable archive, and gives sponsors a professional home to evaluate you. Platforms are for reach; your own site is for ownership and revenue." } },
+    { "@type": "Question", "name": "Can you embed my podcast and videos?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We embed Spotify, Apple Podcasts, YouTube, and your RSS feed so new episodes appear automatically, with branded players and show-notes pages that can rank on Google." } },
+    { "@type": "Question", "name": "Can a website help me get sponsors?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We build a media-kit page with your audience stats, demographics, rates, and past partners, so a sponsor can size you up from a single link instead of a back-and-forth email thread." } },
+    { "@type": "Question", "name": "Can I sell memberships, courses, or merch?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We connect memberships (Patreon, Memberful), course platforms, and a Shopify merch store, all matched to your brand so monetization feels native, not bolted on." } },
+    { "@type": "Question", "name": "How much does a creator or podcast website cost?", "acceptedAnswer": { "@type": "Answer", "text": "Most creator and podcast sites start around $1,500 and scale with content archives, memberships, and custom features. You get a fixed quote up front." } }
+  ]
+}
+</script>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="field"></div>
+  <canvas id="net"></canvas>
+  <div class="grid-bg"></div>
+  <div class="grain"></div>
+  <div class="progress" id="progress"></div>
+  <div class="cursor" id="cursor"></div>
+
+  <nav id="nav">
+    <a href="index.html" class="logo" data-cursor><span class="gem"></span>ocarina</a>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html" data-cursor>Home</a>
+      <div class="nav-item has-menu">
+        <a href="index.html#services" data-cursor>Services</a>
+        <div class="nav-menu">
+          <a href="landing-page-design.html" data-cursor>Landing Pages</a>
+          <a href="business-website-design.html" data-cursor>Business Websites</a>
+          <a href="enterprise-web-design.html" data-cursor>Enterprise</a>
+          <a href="website-redesign.html" data-cursor>Redesign &amp; Care</a>
+        </div>
+      </div>
+      <div class="nav-item has-menu">
+        <a href="index.html#industries" data-cursor>Industries</a>
+        <div class="nav-menu nav-menu-wide">
+          <a href="small-business-web-design.html" data-cursor>Small Business</a>
+          <a href="law-firm-web-design.html" data-cursor>Law Firms</a>
+          <a href="automotive-web-design.html" data-cursor>Automotive</a>
+          <a href="retail-ecommerce-web-design.html" data-cursor>Retail &amp; E-Commerce</a>
+          <a href="salon-spa-web-design.html" data-cursor>Beauty &amp; Salons</a>
+          <a href="fitness-web-design.html" data-cursor>Fitness</a>
+          <a href="healthcare-web-design.html" data-cursor>Healthcare</a>
+          <a href="contractor-web-design.html" data-cursor>Trades &amp; Contractors</a>
+          <a href="real-estate-web-design.html" data-cursor>Real Estate</a>
+          <a href="restaurant-web-design.html" data-cursor>Restaurants</a>
+          <a href="content-creator-web-design.html" data-cursor>Content Creators &amp; Podcasts</a>
+          <a href="education-web-design.html" data-cursor>Education</a>
+          <a href="nonprofit-web-design.html" data-cursor>Nonprofits</a>
+          <a href="startup-saas-web-design.html" data-cursor>Startups &amp; SaaS</a>
+        </div>
+      </div>
+      <a href="index.html#work" data-cursor>Portfolio</a>
+      <a href="index.html#pricing" data-cursor>Pricing</a>
+      <a href="index.html#faq" data-cursor>FAQ</a>
+    </div>
+    <span class="nav-div" aria-hidden="true"></span>
+    <div class="nav-right">
+      <a href="quote.html" class="nav-cta" data-cursor>Get a quote</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <section class="hero page-hero" id="top">
+    <div class="wrap">
+      <nav class="crumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><a href="index.html#industries">Industries</a><span>/</span>Content Creator &amp; Podcast Web Design</nav>
+      <div class="kick reveal">Industries / Creators &amp; Podcasts</div>
+      <h1 class="reveal">A home base your audience actually owns.</h1>
+      <p class="lede reveal">Social platforms rent you an audience and can change the rules overnight. A site you own turns followers into an email list, sponsors into revenue, and episodes into searchable content that compounds over time. Ocarina builds fast, branded home bases for podcasters, YouTubers, streamers, and writers.</p>
+      <div class="hero-actions reveal">
+        <a href="quote.html" class="btn btn-primary" data-cursor>Get my free quote →</a>
+        <a href="index.html#work" class="btn btn-ghost" data-cursor>See our work</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap prose">
+      <h2 class="reveal">You&rsquo;re building on rented land</h2>
+      <p class="lead reveal">Your reach lives on platforms you don&rsquo;t control. One algorithm change, one suspended account, and the audience you spent years building can vanish overnight. The creators who last build a home base they own &mdash; and route their platform reach back to it.</p>
+      <ul class="reveal">
+        <li>Renting your audience on platforms instead of capturing emails you keep forever</li>
+        <li>No central, searchable home for your episodes and videos &mdash; just scattered feeds</li>
+        <li>No media kit, so sponsors can&rsquo;t size you up without a long email thread</li>
+        <li>A generic link-in-bio that looks like everyone else&rsquo;s and builds no brand</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="head reveal"><h2>What a creator site actually needs</h2><p>Built to grow your audience, sell to sponsors, and monetize on your terms.</p></div>
+      <div class="feature-grid reveal">
+        <div class="feature"><h3>Episode &amp; video hub</h3><p>Embed Spotify, Apple Podcasts, YouTube, and your RSS in a clean, branded archive that updates itself.</p></div>
+        <div class="feature"><h3>Own your audience</h3><p>Email capture wired to ConvertKit, Beehiiv, or Mailchimp &mdash; turn followers into subscribers you keep.</p></div>
+        <div class="feature"><h3>A sponsor-ready media kit</h3><p>Audience stats, demographics, rates, and past partners on one shareable page that closes deals.</p></div>
+        <div class="feature"><h3>Monetization built in</h3><p>Memberships (Patreon, Memberful), courses, and merch (Shopify) connected and fully on-brand.</p></div>
+        <div class="feature"><h3>A link hub that&rsquo;s yours</h3><p>A branded &ldquo;everything&rdquo; page that beats a generic link-in-bio and actually builds your brand.</p></div>
+        <div class="feature"><h3>Found, not just followed</h3><p>SEO and show-notes pages so episodes get discovered on Google, not only inside the feed.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap prose">
+      <h2 class="reveal">Built to grow and monetize</h2>
+      <p class="reveal">Whether you run a podcast, a YouTube channel, a newsletter, or all three, we design around the path from a casual viewer to a paying supporter. A typical build includes:</p>
+      <ul class="reveal">
+        <li>A branded home and link hub that routes your platform reach back to a site you own</li>
+        <li>An episode or video archive with SEO-friendly show-notes pages</li>
+        <li>Email capture and a welcome flow so every visit can become a subscriber</li>
+        <li>A media kit for sponsors, plus membership, course, and merch links</li>
+        <li>Fast, mobile-first build with podcast and video schema for discovery</li>
+      </ul>
+      <p class="reveal" style="margin-top:34px"><strong>Platforms we build on &amp; integrate</strong></p>
+      <div class="toolset reveal"><span>YouTube</span><span>Spotify</span><span>Apple Podcasts</span><span>ConvertKit</span><span>Beehiiv</span><span>Patreon</span><span>Memberful</span><span>Shopify</span><span>Transistor</span></div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="kick reveal">FAQ</div>
+      <div class="head reveal"><h2>Creator &amp; podcast <span class="opal-text">questions.</span></h2></div>
+      <div class="faq reveal">
+        <details><summary>Why do I need a website if I already have YouTube, TikTok, and Spotify?</summary><div class="a">Because you don't own those audiences or the algorithm. A site captures email subscribers (an audience you keep), houses your content in a searchable archive, and gives sponsors a professional home to evaluate you. Platforms are for reach; your own site is for ownership and revenue.</div></details>
+        <details><summary>Can you embed my podcast and videos?</summary><div class="a">Yes. We embed Spotify, Apple Podcasts, YouTube, and your RSS feed so new episodes appear automatically, with branded players and show-notes pages that can rank on Google.</div></details>
+        <details><summary>Can a website help me get sponsors?</summary><div class="a">Yes. We build a media-kit page with your audience stats, demographics, rates, and past partners, so a sponsor can size you up from a single link instead of a back-and-forth email thread.</div></details>
+        <details><summary>Can I sell memberships, courses, or merch?</summary><div class="a">Yes. We connect memberships (Patreon, Memberful), course platforms, and a Shopify merch store, all matched to your brand so monetization feels native, not bolted on.</div></details>
+        <details><summary>How much does a creator or podcast website cost?</summary><div class="a">Most creator and podcast sites start around $1,500 and scale with content archives, memberships, and custom features. You get a fixed quote up front.</div></details>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <h2>Let&rsquo;s build your home base.</h2>
+        <p>Tell us about your show or channel and we&rsquo;ll send a free, no-pressure quote within one business day.</p>
+        <a href="quote.html" class="btn btn-primary" data-cursor>Get my free quote →</a>
+        <div class="related" style="justify-content:center">
+          <a href="startup-saas-web-design.html" data-cursor>Startups &amp; SaaS</a>
+          <a href="small-business-web-design.html" data-cursor>Small business</a>
+          <a href="education-web-design.html" data-cursor>Education</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="index.html" class="logo" data-cursor><span class="gem"></span>ocarina</a>
+        <p class="foot-tag">A U.S. based web design studio crafting bold, high-converting websites for businesses and organizations that refuse to blend in.</p>
+        <span class="foot-status"><span class="d"></span>Available for new projects</span>
+      </div>
+      <div class="foot-nav">
+        <nav class="foot-col">
+          <h4>Services</h4>
+          <a href="landing-page-design.html" data-cursor>Landing Pages</a>
+          <a href="business-website-design.html" data-cursor>Business Websites</a>
+          <a href="enterprise-web-design.html" data-cursor>Enterprise</a>
+          <a href="website-redesign.html" data-cursor>Redesign &amp; Care</a>
+        </nav>
+        <nav class="foot-col foot-col-wide">
+          <h4>Industries</h4>
+          <div class="foot-links2">
+          <a href="small-business-web-design.html" data-cursor>Small Business</a>
+          <a href="law-firm-web-design.html" data-cursor>Law Firms</a>
+          <a href="automotive-web-design.html" data-cursor>Automotive</a>
+          <a href="retail-ecommerce-web-design.html" data-cursor>Retail &amp; E-Commerce</a>
+          <a href="salon-spa-web-design.html" data-cursor>Beauty &amp; Salons</a>
+          <a href="fitness-web-design.html" data-cursor>Fitness</a>
+          <a href="healthcare-web-design.html" data-cursor>Healthcare</a>
+          <a href="contractor-web-design.html" data-cursor>Trades &amp; Contractors</a>
+          <a href="real-estate-web-design.html" data-cursor>Real Estate</a>
+          <a href="restaurant-web-design.html" data-cursor>Restaurants</a>
+          <a href="content-creator-web-design.html" data-cursor>Content Creators &amp; Podcasts</a>
+          <a href="education-web-design.html" data-cursor>Education</a>
+          <a href="nonprofit-web-design.html" data-cursor>Nonprofits</a>
+          <a href="startup-saas-web-design.html" data-cursor>Startups &amp; SaaS</a>
+          </div>
+        </nav>
+        <nav class="foot-col">
+          <h4>Studio</h4>
+          <a href="index.html#work" data-cursor>Portfolio</a>
+          <a href="index.html#pricing" data-cursor>Pricing</a>
+          <a href="index.html#faq" data-cursor>FAQ</a>
+          <a href="quote.html" data-cursor>Get a quote</a>
+        </nav>
+      </div>
+    </div>
+    <div class="foot-word" aria-hidden="true">ocarina</div>
+    <div class="foot-bottom">
+      <span>© 2026 ocarina · ocarina.digital</span>
+      <span>a web design studio</span>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

@@ -15,12 +15,16 @@
   }
   addEventListener('scroll',onScroll,{passive:true});onScroll();
 
-  // mobile menu: hamburger toggle + accordion submenus + dimmed backdrop + scroll lock
+  // mobile menu: hamburger + precise-height accordion + dimmed backdrop + scroll lock
   const navToggle=document.getElementById('navToggle'),navLinks=document.getElementById('navLinks');
   if(navToggle&&navLinks){
     const isMobile=()=>matchMedia('(max-width:760px)').matches;
     let backdrop=null;
-    const collapseAll=()=>nav.querySelectorAll('.nav-item.open').forEach(i=>i.classList.remove('open'));
+    const submenu=item=>item.querySelector('.nav-menu');
+    // measured-height accordion -> buttery-smooth open AND close (no max-height cap jank)
+    const closeItem=item=>{ const m=submenu(item); if(m){ m.style.maxHeight=m.scrollHeight+'px'; void m.offsetHeight; } item.classList.remove('open'); if(m) m.style.maxHeight='0'; };
+    const openItem=item=>{ item.classList.add('open'); const m=submenu(item); if(m){ m.style.maxHeight=m.scrollHeight+'px'; m.addEventListener('transitionend',function te(ev){ if(ev.propertyName==='max-height' && item.classList.contains('open')){ m.style.maxHeight='none'; } m.removeEventListener('transitionend',te); }); } };
+    const collapseAll=()=>nav.querySelectorAll('.nav-item.open').forEach(closeItem);
     const setOpen=o=>{
       nav.classList.toggle('open',o);
       navToggle.setAttribute('aria-expanded',o);
@@ -34,14 +38,14 @@
       }
     };
     navToggle.addEventListener('click',e=>{e.stopPropagation();setOpen(!nav.classList.contains('open'));});
-    // Services / Industries become tap-to-expand accordions on mobile (desktop keeps hover dropdowns + section links)
+    // Services / Industries = tap-to-expand accordions on mobile (desktop keeps hover dropdowns)
     nav.querySelectorAll('.nav-item.has-menu > a').forEach(a=>{
       a.addEventListener('click',e=>{
         if(!isMobile()) return;
         e.preventDefault();
-        const item=a.parentElement, open=item.classList.contains('open');
-        nav.querySelectorAll('.nav-item.open').forEach(i=>{if(i!==item)i.classList.remove('open');});
-        item.classList.toggle('open',!open);
+        const item=a.parentElement, willOpen=!item.classList.contains('open');
+        nav.querySelectorAll('.nav-item.open').forEach(i=>{ if(i!==item) closeItem(i); });
+        willOpen ? openItem(item) : closeItem(item);
       });
     });
     // tapping a real destination link closes the menu (skip the accordion parent labels)
@@ -51,8 +55,27 @@
       a.addEventListener('click',()=>setOpen(false));
     });
     document.addEventListener('click',e=>{if(!nav.contains(e.target) && !(backdrop&&backdrop.contains(e.target))) setOpen(false);});
-    addEventListener('resize',()=>{ if(!isMobile() && nav.classList.contains('open')) setOpen(false); });
+    addEventListener('resize',()=>{
+      if(!isMobile()){
+        if(nav.classList.contains('open')) setOpen(false);
+        nav.querySelectorAll('.nav-menu').forEach(m=>{ m.style.maxHeight=''; });   // clear so desktop hover dropdowns size naturally
+      } else {
+        nav.querySelectorAll('.nav-item.open').forEach(i=>{ const m=submenu(i); if(m) m.style.maxHeight='none'; }); // keep open accordion correct on width change
+      }
+    });
   }
+
+  // premium "you are here": highlight the current page in the nav, and its parent section
+  (function(){
+    const here=(location.pathname.split('/').pop()||'index.html');
+    document.querySelectorAll('#nav a[href]').forEach(a=>{
+      if(a.getAttribute('href')===here && here!=='index.html'){
+        a.classList.add('here');
+        const item=a.closest('.nav-item.has-menu');
+        if(item){ const lbl=item.querySelector(':scope > a'); if(lbl) lbl.classList.add('here-parent'); }
+      }
+    });
+  })();
 
   // scroll-spy: highlight the nav link for the section in view
   const spyLinks=[...document.querySelectorAll('.nav-links a')],spyMap={};
@@ -197,15 +220,32 @@
 
   async function handleSubmit(e){
     e.preventDefault();
-    const form=e.target, btn=form.querySelector('button'), label='Get my free quote →';
-    btn.disabled=true; btn.textContent='Sending…';
+    const form=e.target;
+    if(form.dataset.sending==='1') return false;                                   // no double submits
+    if(typeof form.checkValidity==='function' && !form.checkValidity()){ form.reportValidity(); return false; }
+    const btn=form.querySelector('button[type=submit]')||form.querySelector('button');
+    const label=btn?btn.textContent:'';
+    let status=form.querySelector('.form-status');
+    if(!status){ status=document.createElement('p'); status.className='form-status'; status.setAttribute('role','status'); status.setAttribute('aria-live','polite'); form.appendChild(status); }
+    const fail=msg=>{ form.dataset.sending='0'; if(btn){btn.disabled=false; btn.removeAttribute('aria-busy'); btn.textContent=label;} status.dataset.type='error'; status.textContent=msg; };
+    form.dataset.sending='1';
+    if(btn){ btn.disabled=true; btn.setAttribute('aria-busy','true'); btn.textContent='Sending…'; }
+    status.dataset.type=''; status.textContent='';
+    const ctrl=('AbortController' in window)?new AbortController():null;
+    const to=ctrl?setTimeout(()=>ctrl.abort(),15000):0;                            // never hang forever
     try{
-      const res=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Accept':'application/json'},body:new FormData(form)});
-      const data=await res.json();
-      if(data.success){ btn.textContent='Sent ✦ Talk soon'; form.reset(); }
-      else { btn.textContent="Couldn't send, please try again"; }
-    }catch(err){ btn.textContent='Connection issue, please try again'; }
-    setTimeout(()=>{btn.disabled=false; btn.textContent=label;},3200);
+      const res=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Accept':'application/json'},body:new FormData(form),signal:ctrl?ctrl.signal:undefined});
+      const data=await res.json().catch(()=>({}));
+      if(res.ok && data && data.success){
+        const ok=document.createElement('div'); ok.className='form-success';
+        ok.innerHTML='<div class="form-success-mark" aria-hidden="true">\u2713</div><h3>Message sent \u2014 thank you.</h3><p>We&rsquo;ll get back to you with your free quote within one business day.</p>';
+        form.innerHTML=''; form.appendChild(ok);                                   // premium success state
+      } else {
+        fail((data&&data.message)?data.message:'Something went wrong. Please try again.');
+      }
+    }catch(err){
+      fail((err&&err.name==='AbortError')?'That took too long \u2014 check your connection and try again.':'Could not send right now. Please try again in a moment.');
+    } finally { if(to) clearTimeout(to); }
     return false;
   }
 
